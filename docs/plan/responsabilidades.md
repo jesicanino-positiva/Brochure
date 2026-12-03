@@ -13,7 +13,7 @@
 | **Cata** | Analítica de Negocio y Datos | 1. **Comparativo**<br>2. **Ruta Atención**<br>3. **Data Sets** | Detallar qué información comparativa y qué conjuntos de datos están listos para consumo. |
 | **Nelson** | Plataformas y Gobierno de Datos | 1. **MUSA**<br>2. **GD**<br>3. **Datos P.** | Explicar cobertura de datos, frecuencia de actualización y gerencias beneficiadas. |
 | **Jesi** | Ecosistema de Herramientas | 1. **Looker**<br>2. **Antigravity**<br>3. **Google Skills (G9)**<br>4. **BigQuery**<br>5. **Cloud Storage** | Mostrar capacidades organizacionales y aplicar co-branding (Sección 8 del Manual de Marca). |
-| **Nidia** | Gestión Estratégica y Misional | 1. **BSC - Simple**<br>2. **ATEL** *(prioritario)* | **ATEL** cuenta con prioridad destacada para la presentación a Vicepresidentes. |
+| **Gestión Estratégica y Misional** | Gestión Estratégica y Misional | 1. **BSC - Simple**<br>2. **ATEL** *(prioritario)* | **ATEL** cuenta con prioridad destacada para la presentación a Vicepresidentes. |
 | **Camilo** | Gobierno, IA y Arquitectura | 1. **Política IA**<br>2. **Gestores**<br>3. **Arquitectura** | Incluir vista ejecutiva de gobernanza y diagrama bajo estándar `#FF7500` / `#003145`. |
 
 ---

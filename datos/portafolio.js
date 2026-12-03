@@ -215,33 +215,52 @@ window.PORTAFOLIO_POSITIVA = [
     ficha: "./secciones/jesi/README.md"
   },
 
-  // ================= NIDIA =================
+  // ================= GESTIÓN ESTRATÉGICA Y MISIONAL (GIMI · ATEL · BSC) =================
   {
-    id: "bsc-simple",
+    id: "tableros-gimi",
     grupo: "nidia",
-    responsable: "Nidia",
-    producto: "BSC - Simple",
-    descripcion: "Cuadro de mando integral conectado a la gestión de procesos y planeación (SIMPLE).",
-    utilidad: "Permite monitorear el cumplimiento de metas estratégicas y el avance de planes institucionales.",
-    periodicidad: "Por definir (ej. Mensual / Trimestral)",
-    datos: "Indicadores estratégicos, metas de planeación y reportes de procesos en SIMPLE.",
-    usuarios: "Presidencia, Vicepresidencias, Planeación y Líderes de proceso.",
-    imagen: "./secciones/nidia/imagenes/bsc_simple_tablero.png",
-    ficha: "./secciones/nidia/README.md"
+    responsable: "Gestión de Información · GIMI",
+    producto: "Tableros GIMI (Gestión de Gobierno, Inteligencia y Métricas de Información)",
+    descripcion: "Herramienta oficial en Google Cloud Platform (GCP) donde se alojan los 19 tableros corporativos realizados para consulta (6 de MUSA, Fasecolda, Control Corporativo, Estadísticas Presidenciales, SCG-Afiliaciones, Modelo Predictivo Cartera RL, Seguimiento VT, SIARP-Operador Logístico, Rutas de atención, Call Center médica, Tutelas y ChatBot) más la opción Gemini para tableros específicos de gerencias u oficinas.",
+    utilidad: "Centraliza en un único portal institucional el insumo oficial de análisis para los diferentes procesos estratégicos, técnicos, comerciales, médicos y operativos de la Compañía sobre la bodega BigQuery (020-POSITIVA ANALITDES).",
+    periodicidad: "Diaria / Semanal / Mensual / Bajo demanda (los tableros basados en MUSA se actualizan a los 45 días)",
+    datos: "Bodega corporativa en BigQuery alimentada por SIARP, IAXIS, SISE / SISE1, SAP, SCG Afiliaciones, Gestor Documental / DOCUM, Modelo de Costos y Rentabilidad MUSA y cifras gremiales de Fasecolda.",
+    usuarios: "Todos los usuarios de Positiva que requieran consultar los diferentes tableros para sus procesos (previa solicitud en SGU — aranda.positiva.gov.co/SGU/ con 2 aprobaciones).",
+    preguntas: "¿Cuáles son los 19 tableros publicados en GIMI que puede consultar mi Vicepresidencia o Sucursal? ¿Cómo solicito acceso en SGU para un tablero del catálogo general o para un tablero específico de mi gerencia u oficina mediante la opción Gemini?",
+    imagen: "./secciones/nidia/imagenes/gimi_catalogo_tableros.png",
+    ficha: "./secciones/nidia/README.md",
+    guia: "./secciones/nidia/guia_ejecutiva_bsc_atel.html#sec-gimi"
   },
   {
     id: "atel",
     grupo: "nidia",
-    responsable: "Nidia",
+    responsable: "Gestión Misional ARL",
     prioritario: true,
-    producto: "ATEL",
-    descripcion: "Modelo y tablero especializado en Accidentes de Trabajo y Enfermedad Laboral.",
-    utilidad: "Soporta decisiones críticas de siniestralidad, prevención, reserva y gestión ARL.",
-    periodicidad: "Por definir (ej. Diaria / Mensual)",
-    datos: "Siniestralidad laboral, afiliaciones, prestaciones asistenciales y económicas ATEL.",
-    usuarios: "Vicepresidencias y Gerencias misionales / ARL / Médica.",
+    producto: "Tablero de Informe Estadístico ATEL",
+    descripcion: "Tablero interactivo en GIMI / Looker compuesto por 11 vistas (1 resumen gerencial + 10 sábanas nominales con más de 797.000 registros) que consolida un promedio de 3.683.980,6 trabajadores afiliados y la siniestralidad de Accidentes de Trabajo (83.906 rep. / 78.699 calif.), Enfermedad Laboral (2.219 rep. / 1.503 calif.) y AT Mortales (213 rep. / 155 calif.) al corte del 31 de octubre de 2026.",
+    utilidad: "Habilita decisiones de prevención (P&P), control de siniestralidad, calificación de origen y seguimiento a las 3 tasas de incidencia ATEL del BSC por departamento, municipio, sector económico, actividad económica, empleador y mecanismo (incluyendo Caída de alturas).",
+    periodicidad: "Mensual (corte al último día de cada mes · Último corte: 31 oct 2026) y consulta bajo demanda",
+    datos: "Promedio de trabajadores afiliados (SCG / SIARP), reportes FURAT / FUREP, radicaciones de siniestros y dictámenes de calificación laboral y médica.",
+    usuarios: "Administradores de riesgos, gerentes y líderes BSC de Casa Matriz y Sucursales.",
+    preguntas: "¿Cuál es la siniestralidad ATEL frente al promedio oficial de 3.683.980,6 trabajadores afiliados por departamento y sector económico (ej. Bogotá 1.147.142,8 trab. prom., Agricultura 17.971 AT rep., Administración Pública 597 EL rep., Minas y Canteras 67 mortales rep.)? ¿Con qué 10 sábanas nominales cuenta el tablero y qué oportunidades de mejora existen en su actualización (tamanioEmp en null, fechas de dictamen y días de IT)?",
     imagen: "./secciones/nidia/imagenes/atel_tablero.png",
-    ficha: "./secciones/nidia/README.md"
+    ficha: "./secciones/nidia/README.md",
+    guia: "./secciones/nidia/guia_ejecutiva_bsc_atel.html#sec-atel"
+  },
+  {
+    id: "bsc-simple",
+    grupo: "nidia",
+    responsable: "Gestión Estratégica",
+    producto: "BSC - Simple (36 Corporativos · 14 VP/Oficinas · 499 Sucursales)",
+    descripcion: "Cuadro de Mando Integral en el aplicativo SIMPLE que consolida 549 indicadores activos del Plan Estratégico institucional en tres niveles: 36 indicadores corporativos (BSC-PRESIDENCIA-CORPORATIVO), 14 adicionales de Vicepresidencias y Oficinas (50 en Casa Matriz) y 499 indicadores en los 28 Tableros de Gestión de Sucursales.",
+    utilidad: "Monitorea el cumplimiento de metas estratégicas y Acuerdos de Gestión mediante semaforización dinámica y análisis HCA (Hecho – Causa – Acción) para las RAE (Reuniones de Análisis Estratégico), requiriendo la entrega de bases nominales desde las Vicepresidencias y Gerencias de Casa Matriz hacia las Sucursales.",
+    periodicidad: "Mensual (MUSA a 45 días) · Trimestral · Anual · Bimestral · Semestral",
+    datos: "Estados Financieros, Modelo MUSA (actualización a 45 días), Formato 407 SFC, Valoración de Inversiones, SIARP, IAXIS, SISE, SAP, SCG Afiliaciones, Gestor Documental, Orion y PETI.",
+    usuarios: "Todos los usuarios de Positiva pueden consultar los tableros, pero quienes pueden actualizar y realizar los análisis HCA del tablero BSC son exclusivamente los Líderes BSC.",
+    preguntas: "¿Cuál es el cumplimiento de los 36 indicadores corporativos, los 14 de VP/Oficinas y los 499 de las 28 sucursales por corte (Septiembre 51,7% con MUSA a 45 días, Trimestral T3 Jul-Sep 20,8% incluyendo Disminución Días de IT y Costo Asistencial, Octubre 16,8% ATEL, Agosto 10,0%)? ¿Por qué los análisis HCA de las sucursales requieren que las Vicepresidencias y Gerencias de Casa Matriz compartan las bases nominales que soportan cada corte?",
+    imagen: "./secciones/nidia/imagenes/bsc_simple_tablero.png",
+    ficha: "./secciones/nidia/README.md",
+    guia: "./secciones/nidia/guia_ejecutiva_bsc_atel.html#sec-bsc"
   },
 
   // ================= CAMILO =================

@@ -38,7 +38,7 @@ Detalle completo y guía de redacción ejecutiva en [`docs/plan/responsabilidade
 | **Cata** | Comparativo · Ruta Atención · Data Sets | [`secciones/cata/README.md`](./secciones/cata/README.md) |
 | **Nelson** | MUSA · GD · Datos P. | [`secciones/nelson/README.md`](./secciones/nelson/README.md) |
 | **Jesi** | Herramientas: Looker · Antigravity · Google Skills (G9) · BigQuery · Cloud Storage | [`secciones/jesi/README.md`](./secciones/jesi/README.md) |
-| **Nidia** | BSC - Simple · **ATEL** *(prioritario)* | [`secciones/nidia/README.md`](./secciones/nidia/README.md) |
+| **Gestión Estratégica y Misional** | BSC - Simple · **ATEL** *(prioritario)* | [`secciones/nidia/README.md`](./secciones/nidia/README.md) · [Guía Interactiva](./secciones/nidia/guia_ejecutiva_bsc_atel.html) |
 | **Camilo** | Política IA · Gestores · Arquitectura | [`secciones/camilo/README.md`](./secciones/camilo/README.md) |
 | **Proyectos de Áreas** | OGIR · Inversiones · Médica · VP - Negocios | [`secciones/proyectos-areas/README.md`](./secciones/proyectos-areas/README.md) |
 
