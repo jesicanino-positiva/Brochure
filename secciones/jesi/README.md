@@ -10,8 +10,8 @@
 | Indicador de Adopción y Licenciamiento | Cifra Activa | Detalle Gerencial |
 |---|---:|---|
 | **Usuarios activos en el ecosistema GCP / Analítica** | **314** | **97% de cobertura institucional** (**57 de 59 dependencias**: 32 de 34 en Casa Matriz + **100% de las 25 Sucursales**). |
-| **Licencias Pro activas** | **71** | Asignadas en gerencias misionales, estratégicas y de soporte. |
-| **Licencias Looker Pro** | **30** | OED (8), aliado Wimbu (8), OTI (4), OGIR (3), Negociación (2), Experiencia al Cliente (2), Médica (1), VP Técnica (1), Indemnizaciones (1). |
+| **Tableros corporativos en GIMI** | **19** | Publicados en el portal institucional GIMI (más opción *Gemini* para tableros de gerencias). |
+| **Licencias Looker Pro** | **30** | OEYD (8), aliado Wimbu (8), OTI (4), OGIR (3), Negociación (2), Experiencia al Cliente (2), Médica (1), VP Técnica (1), Indemnizaciones (1). |
 | **Tableros corporativos activos** | **17** | MUSA (7), Fasecolda/Corporativo (3), VP Operaciones (3), VP Técnica (2), VP Negocios (1), Secretaría General (1). |
 
 **Cobertura verificada sobre el organigrama oficial (59 dependencias, integrando los Puntos Tipo D a sus sucursales):** **97% de cobertura institucional (57 de 59)** — Presidencia, Secretaría General, las **5 Oficinas**, las **6 Vicepresidencias**, **20 Gerencias Nacionales** y el **100% de las 25 Sucursales** (Tipo A, B y C). Entre las dependencias con mayor adopción están Gerencia Médica (21), Oficina de Estrategia y Desarrollo (19), Gerencia de Indemnizaciones (19), OTI (12), Gerencia de Canales (11), Sucursal Bogotá (11), OGIR (10), Abastecimiento Estratégico (9), Sucursal Antioquia (9) y Sucursal Santander (9).
@@ -26,7 +26,7 @@
 | **3. Utilidad** | Centraliza la información de todas las áreas con respaldos automáticos, trazabilidad, control de accesos y pago solo por el espacio utilizado. |
 | **4. Periodicidad** | Continua / Diaria (según llegada de insumos) |
 | **5. Qué datos se utilizan** | Insumos diarios de pólizas, afiliaciones, siniestros, cuentas médicas, reportes regulatorios e históricos de áreas. |
-| **6. Usuarios / Gerencias que lo utilizan** | Equipos de datos, OED y gerencias proveedoras de insumos (**314 usuarios activos** en el ecosistema). |
+| **6. Usuarios / Gerencias que lo utilizan** | Equipos de datos, OEYD y gerencias proveedoras de insumos (**314 usuarios activos** en el ecosistema). |
 | **7. Imagen del tablero** | Guardar en `./imagenes/cloud_storage_tablero.svg` |
 
 ![Vista Cloud Storage](./imagenes/cloud_storage_tablero.svg)
@@ -53,7 +53,7 @@
 |---|---|
 | **1. Producto o servicio** | Looker Pro y Portal GIMI *(Gestión de Gobierno, Inteligencia y Métricas de Información)* |
 | **2. Descripción** | *En palabras simples: el tablero de control del negocio en tiempo real.* **Looker Pro** es la plataforma corporativa de visualización y **GIMI** (articulado con el programa de Gobierno de Datos) es el portal institucional en *Herramientas Positiva* donde se publican los tableros transversales de la Compañía. |
-| **3. Utilidad** | Ofrece un único punto de entrada seguro y organizado para consultar **17 tableros corporativos activos** (MUSA, cifras Fasecolda, control corporativo, SCG-Afiliaciones, Cartera RL, Rutas de atención, Call Center Médica y Tutelas), eliminando reportes manuales y enlaces dispersos. |
+| **3. Utilidad** | Ofrece un único punto de entrada seguro y organizado para consultar **19 tableros corporativos activos** (MUSA, cifras Fasecolda, control corporativo, SCG-Afiliaciones, Cartera RL, Rutas de atención, Call Center Médica y Tutelas), eliminando reportes manuales y enlaces dispersos. |
 | **4. Periodicidad** | Disponible 24/7 · Actualización diaria o según cada tablero |
 | **5. Qué datos se utilizan** | Fuentes oficiales validadas en BigQuery para indicadores corporativos, misionales, comerciales, médicos y de riesgo. |
 | **6. Usuarios / Gerencias que lo utilizan** | **30 licencias Looker Pro** activas y acceso al portal **GIMI** con usuario GCP (solicitado en SGU/Aranda) para las **6 Vicepresidencias, Oficinas, Gerencias Nacionales y 25 Sucursales** (**97% de cobertura institucional**). |
@@ -71,7 +71,7 @@
 | **3. Utilidad** | Acelera la creación de aplicaciones, automatizaciones y agentes de IA sobre **más de 130 servicios activos en la nube**, dejando evidencias claras para revisar antes de aprobar. |
 | **4. Periodicidad** | Bajo demanda / Uso continuo |
 | **5. Qué datos se utilizan** | Repositorios autorizados, documentación técnica y lineamientos institucionales (bajo Política de IA). |
-| **6. Usuarios / Gerencias que lo utilizan** | Equipos de Analítica (OED), OTI y áreas técnicas habilitadas (**71 Licencias Pro** activas en el ecosistema). |
+| **6. Usuarios / Gerencias que lo utilizan** | Equipos de Analítica (OEYD), OTI y áreas técnicas habilitadas bajo supervisión humana y Política de IA. |
 | **7. Imagen del tablero** | Guardar en `./imagenes/antigravity_tablero.svg` |
 
 ![Vista Antigravity](./imagenes/antigravity_tablero.svg)
@@ -86,7 +86,7 @@
 | **3. Utilidad** | Fortalece capacidades internas con formación práctica, firma de acta de compromiso, seguimiento semanal, **espacio de apoyo los martes de 2:00 a 4:00 p. m.** e **insignias digitales de Google Skills** *(no equivale a certificación oficial de Google Cloud)*. |
 | **4. Periodicidad** | Convocatorias por cohorte (plazos de 1 a 1,5 meses) + acompañamiento semanal los martes |
 | **5. Qué datos se utilizan** | Registro de postulaciones (**200 postulaciones** / **153 participantes únicos**), distribución por curso (*Looker*: 115, *Data Analyst*: 48, *Cloud Digital Leader*: 37), avance semanal y soportes de finalización. |
-| **6. Usuarios / Gerencias que lo utilizan** | **48 áreas y sucursales participantes** en el primer grupo — encabezadas por Gerencia Médica (18), VP Técnica (12), Indemnizaciones (12), OED (11), Abastecimiento Estratégico (10), Gerencia Técnica de Vida (10), Sucursal Bogotá (9), Gestión Financiera (8), VP Inversiones (7) y Jurídica (7). |
+| **6. Usuarios / Gerencias que lo utilizan** | **48 áreas y sucursales participantes** en el primer grupo — encabezadas por Gerencia Médica (18), VP Técnica (12), Indemnizaciones (12), OEYD (11), Abastecimiento Estratégico (10), Gerencia Técnica de Vida (10), Sucursal Bogotá (9), Gestión Financiera (8), VP Inversiones (7) y Jurídica (7). |
 | **7. Imagen del tablero** | Guardar en `./imagenes/google_skills_tablero.svg` |
 
 ![Tablero Google Skills](./imagenes/google_skills_tablero.svg)

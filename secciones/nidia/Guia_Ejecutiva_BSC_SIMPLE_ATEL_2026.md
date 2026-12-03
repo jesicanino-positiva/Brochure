@@ -37,12 +37,12 @@
 
 | Categoría Analítica | Tableros Disponibles en GIMI | Proceso / Dependencia Asociada |
 | :--- | :--- | :--- |
-| **1. Rentabilidad y Estados de Resultados (Modelo MUSA — 6 Tableros)** | • `Corporativo - MUSA`<br/>• `Sucursales - MUSA`<br/>• `Informe PyG - MUSA`<br/>• `Grupo Empresarial - MUSA`<br/>• `Segmentos - MUSA`<br/>• `MUSA Secretarías Bogotá` | Vicepresidencia Financiera y Administrativa / Oficina de Estrategia y Desarrollo (OED). |
-| **2. Control Estratégico y Estadísticas Presidenciales (2 Tableros)** | • `Tablero de control corporativo`<br/>• `Estadísticas presidenciales` *(base de siniestralidad y afiliación)* | Presidencia / Oficina de Estrategia y Desarrollo (OED). |
-| **3. Mercado Asegurador y Gremial (2 Tableros)** | • `Cifras del mercado: Fasecolda`<br/>• `Ciudades y ramos: Fasecolda` | Vicepresidencia de Negocios / OED. |
+| **1. Rentabilidad y Estados de Resultados (Modelo MUSA — 6 Tableros)** | • `Corporativo - MUSA`<br/>• `Sucursales - MUSA`<br/>• `Informe PyG - MUSA`<br/>• `Grupo Empresarial - MUSA`<br/>• `Segmentos - MUSA`<br/>• `MUSA Secretarías Bogotá` | Vicepresidencia Financiera y Administrativa / Oficina de Estrategia y Desarrollo (OEYD). |
+| **2. Control Estratégico y Estadísticas Presidenciales (2 Tableros)** | • `Tablero de control corporativo`<br/>• `Estadísticas presidenciales` *(base de siniestralidad y afiliación)* | Presidencia / Oficina de Estrategia y Desarrollo (OEYD). |
+| **3. Mercado Asegurador y Gremial (2 Tableros)** | • `Cifras del mercado: Fasecolda`<br/>• `Ciudades y ramos: Fasecolda` | Vicepresidencia de Negocios / OEYD. |
 | **4. Afiliaciones, Recaudo y Cartera (2 Tableros)** | • `SCG - Afiliaciones`<br/>• `Modelo Predictivo de Cartera RL` | Vicepresidencia de Operaciones / Gerencia de Afiliaciones y Gerencia de Recaudo y Cartera. |
 | **5. Vicepresidencia Técnica y Operación en Salud (4 Tableros)** | • `Seguimiento de Indicadores - VT`<br/>• `SIARP - Operador Logístico`<br/>• `Rutas de atención`<br/>• `Indicadores Call Center médica` | Vicepresidencia Técnica / Gerencia Médica / Gerencia de Indemnizaciones. |
-| **6. Canales Digitales, Jurídica y Tableros Específicos (3 Tableros)** | • `ChatBot`<br/>• `Gestión de Tutelas`<br/>• `Gemini` *(opción para tableros internos de oficinas o gerencias específicas no publicados en el catálogo general)* | Secretaría General / Vicepresidencias / Oficina de TI y OED. |
+| **6. Canales Digitales, Jurídica y Tableros Específicos (3 Tableros)** | • `ChatBot`<br/>• `Gestión de Tutelas`<br/>• `Gemini` *(opción para tableros internos de oficinas o gerencias específicas no publicados en el catálogo general)* | Secretaría General / Vicepresidencias / Oficina de TI y OEYD. |
 
 ### 3. Utilidad (para la Toma de Decisiones y la Operación)
 * **Fuente única de consulta analítica:** Provee a los diferentes procesos de Casa Matriz y Sucursales los insumos para evaluar la rentabilidad por ramo, sucursal y segmento (`MUSA`), comparar la participación de mercado frente al sector (`Fasecolda`), monitorear las afiliaciones (`SCG`), predecir el comportamiento de cartera (`Modelo Predictivo de Cartera RL`) y auditar los indicadores técnicos y médicos (`Seguimiento de Indicadores - VT`, `SIARP - Operador Logístico`).
@@ -185,11 +185,11 @@ Como consecuencia, al redactar en SIMPLE los campos de **Causa** y **Acción** (
 
 | # | Código | Indicador Corporativo (`BSC-PRESIDENCIA-CORPORATIVO`) | Periodicidad | Sentido | Corte Actual | Valor | Meta | Estado | Fuente / Insumo Principal | Área / Vicepresidencia |
 | :-: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| 1 | `BSC_OED_001` | % Cumplimiento asegurados asociados a poblaciones vulnerables o segmentos de alto riesgo | Anual | Max | 2025 | **104,70%** | 100,00% | Supera | Reporte Poblaciones / OED | Oficina de Estrategia y Desarrollo |
+| 1 | `BSC_OED_001` | % Cumplimiento asegurados asociados a poblaciones vulnerables o segmentos de alto riesgo | Anual | Max | 2025 | **104,70%** | 100,00% | Supera | Reporte Poblaciones / OEYD | Oficina de Estrategia y Desarrollo |
 | 2 | `BSC_OED_003` | Cumplimiento de las metas de emisiones de CO2 establecidas en el plan de gestión ambiental | Anual | Min | 2026 | **590,36** | 623,24 | Supera | Plan de Gestión Ambiental | Oficina de Estrategia y Desarrollo |
 | 3 | `BSC_OED_006` | % Cumplimiento de proyectos de transformación digital para optimizar el gobierno de procesos corporativos | Mensual | Max | Octubre 2026 | **93,79%** | 100,00% | Alerta | Seguimiento Proyectos TD | Oficina de Estrategia y Desarrollo |
 | 4 | `BSC_OED_008` | Porcentaje de cumplimiento de beneficios de proyectos de transformación digital | Anual | Max | 2025 | **100,00%** | 100,00% | Cumple | Seguimiento Proyectos TD | Oficina de Estrategia y Desarrollo |
-| 5 | `BSC_OED_011` | % De alianzas formalizadas de las proyectadas | Anual | Max | 2025 | **100,00%** | 100,00% | Cumple | Informe de Alianzas / OED | Oficina de Estrategia y Desarrollo |
+| 5 | `BSC_OED_011` | % De alianzas formalizadas de las proyectadas | Anual | Max | 2025 | **100,00%** | 100,00% | Cumple | Informe de Alianzas / OEYD | Oficina de Estrategia y Desarrollo |
 | 6 | `BSC_OED_012` | Seguimiento de proyectos de inversión (SPI) o nivel de cumplimiento a iniciativas regulatorias | Anual | Max | 2025 | **100,00%** | 100,00% | Cumple | Portafolio de Proyectos SPI | Oficina de Estrategia y Desarrollo |
 | 7 | `BSC_OGIR_001` | Cumplimiento del Nivel de Riesgo Controlado SARO | Trimestral | Max | Jul-Sep (2026) | **100,00%** | 100,00% | Cumple | ERA / Informes OGIR | Oficina de Gestión Integral de Riesgos |
 | 8 | `BSC_OGIR_002` | Nivel de gestión de Vulnerabilidades | Trimestral | Max | Jul-Sep (2026) | **100,00%** | 100,00% | Cumple | Informes Seguridad / OGIR | Oficina de Gestión Integral de Riesgos |
@@ -229,8 +229,8 @@ Como consecuencia, al redactar en SIMPLE los campos de **Causa** y **Acción** (
 | 37 | `BSC_OED_002` | `BSC-PRESIDENCIA-CORPORATIVO` | Cumplimiento de las metas establecidas en el plan de gestión ambiental | Bimestral | Sep-Oct (2026) | **100,00%** | 100,00% | Plan de Gestión Ambiental | Oficina de Estrategia y Desarrollo |
 | 38 | `BSC_OED_004` | `BSC-PRESIDENCIA-CORPORATIVO` | Cumplimiento en la implementación del plan de sostenibilidad | Trimestral | Jul-Sep (2026) | **80,00%** | 75,00% | Cronograma Plan Sostenibilidad | Oficina de Estrategia y Desarrollo |
 | 39 | `BSC_OED_005` | `BSC-PRESIDENCIA-CORPORATIVO` | % de proveedores seleccionados que participan en escuelas de sostenibilidad | Anual | 2025 | **100,00%** | 100,00% | Programa Escuelas Sostenibilidad | Oficina de Estrategia y Desarrollo |
-| 40 | `BSC_OED_007` | `BSC-OFICINA DE ESTRATEGIA Y DESARROLLO` | Generación de valor en los proyectos de innovación terminados | Anual | 2025 | **36,05%** | 20,00% | Portafolio de Innovación / OED | Oficina de Estrategia y Desarrollo |
-| 41 | `BSC_OED_009` | `BSC-PRESIDENCIA-CORPORATIVO` | Proyectos de innovación ejecutados | Anual | 2025 | **100,00%** | 100,00% | Portafolio de Innovación / OED | Oficina de Estrategia y Desarrollo |
+| 40 | `BSC_OED_007` | `BSC-OFICINA DE ESTRATEGIA Y DESARROLLO` | Generación de valor en los proyectos de innovación terminados | Anual | 2025 | **36,05%** | 20,00% | Portafolio de Innovación / OEYD | Oficina de Estrategia y Desarrollo |
+| 41 | `BSC_OED_009` | `BSC-PRESIDENCIA-CORPORATIVO` | Proyectos de innovación ejecutados | Anual | 2025 | **100,00%** | 100,00% | Portafolio de Innovación / OEYD | Oficina de Estrategia y Desarrollo |
 | 42 | `BSC_OED_010` | `BSC-PRESIDENCIA-CORPORATIVO` | % Retorno por reducción de costos al implementar modelos analíticos | Anual | 2025 | **26,71%** | 16,00% | Evaluación Modelos Analíticos | Oficina de Estrategia y Desarrollo |
 | 43 | `BSC_OTI_005` | `BSC-OFICINA DE TECNOLOGÍAS DE LA INFORMACION` | % Disponibilidad al Usuario Final de los Sistemas Core (`Iaxis, SAP, SIARP, SISE1`) | Mensual | Octubre 2026 | **99,99%** | 99,50% | Orion | Oficina de Tecnologías de la Información |
 | 44 | `BSC_VPN_002` | `BSC-VICEPRESIDENCIA DE NEGOCIOS` | Cumplimiento de Presupuesto de Primas Emitidas Ramo de RL | Mensual | Octubre 2026 | **92,06%** | 100,00% | Presupuesto y producción (`SISE`) | VP de Negocios |
