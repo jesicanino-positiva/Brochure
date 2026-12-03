@@ -923,6 +923,15 @@
         }
       });
     });
+
+    function applyHash() {
+      const map = { '#sec-musa': 'musa', '#sec-gd': 'gd', '#sec-dp': 'dp' };
+      const topic = map[window.location.hash];
+      if (topic) setFilter(topic);
+    }
+
+    window.addEventListener('hashchange', applyHash);
+    applyHash();
   </script>
 </body>
 </html>
