@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MUSA, Gobierno de Datos y Datos Personales — Resumen Ejecutivo | Positiva</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../docs/marca/positiva_brand.css" />
+  <style>
+    /* Respaldo de tokens oficiales MIS_4_1_3_MA06 V04 para visualización autónoma */
+    :root {
+      --positiva-orange: #FF7500;
+      --positiva-orange-800: #FF5500;
+      --positiva-orange-100: #FF9500;
+      --positiva-navy: #003145;
+      --positiva-white: #FFFFFF;
+      --positiva-slate-50: #EDEFF2;
+      --positiva-slate-100: #E1E5EA;
+      --positiva-slate-200: #B3C0C9;
+      --positiva-slate-400: #627887;
+      --positiva-slate-500: #496271;
+      --positiva-slate-700: #224459;
+      --positiva-slate-900: #1B3B51;
+      --font-corporate: 'Montserrat', Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-corporate);
+      background-color: var(--positiva-slate-50);
+      color: var(--positiva-slate-900);
+      line-height: 1.55;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* Encabezado institucional limpio — tinta plana, área de reserva */
+    .topbar {
+      background-color: var(--positiva-white);
+      border-bottom: 4px solid var(--positiva-orange);
+      padding: 18px 32px;
+    }
+
+    .topbar__inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 4px 0;
+    }
+
+    /* Marca en bloque plano, ancho mínimo >= 144px */
+    .brand__mark {
+      display: inline-flex;
+      flex-direction: column;
+      justify-content: center;
+      min-width: 152px;
+      padding: 8px 16px;
+      background-color: var(--positiva-orange);
+      color: var(--positiva-white);
+      border-radius: 6px;
+    }
+
+    .brand__name {
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      line-height: 1.1;
+    }
+
+    .brand__sub {
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    .brand__divider {
+      width: 1px;
+      height: 36px;
+      background-color: var(--positiva-slate-100);
+    }
+
+    .brand__context {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--positiva-navy);
+      line-height: 1.25;
+    }
+
+    .brand__context span {
+      display: block;
+      font-size: 0.76rem;
+      font-weight: 400;
+      color: var(--positiva-slate-400);
+    }
+
+    .topbar__actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      font-family: var(--font-corporate);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 9px 16px;
+      border-radius: 6px;
+      border: 1px solid var(--positiva-slate-200);
+      background-color: var(--positiva-white);
+      color: var(--positiva-navy);
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background-color: var(--positiva-slate-50);
+    }
+
+    .btn--primary {
+      background-color: var(--positiva-orange);
+      border-color: var(--positiva-orange);
+      color: var(--positiva-white);
+    }
+
+    .btn--primary:hover {
+      background-color: var(--positiva-orange-800);
+      border-color: var(--positiva-orange-800);
+    }
+
+    /* Portada ligera — Azul Positiva plano */
+    .hero {
+      background-color: var(--positiva-navy);
+      color: var(--positiva-white);
+      padding: 40px 0 36px;
+    }
+
+    .hero__tag {
+      display: inline-block;
+      background-color: var(--positiva-orange);
+      color: var(--positiva-white);
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      color: var(--positiva-white);
+      font-size: clamp(1.6rem, 3vw, 2.25rem);
+      font-weight: 800;
+      margin: 0 0 10px;
+      line-height: 1.2;
+    }
+
+    .hero h1 span {
+      color: var(--positiva-orange);
+    }
+
+    .hero__lead {
+      color: var(--positiva-slate-50);
+      font-size: 0.96rem;
+      max-width: 720px;
+      margin: 0;
+      font-weight: 400;
+    }
+
+    /* Resumen de 3 pilares (KPIs ligeros) */
+    .pillars-bar {
+      margin-top: -20px;
+      margin-bottom: 28px;
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .pillar-kpi {
+      background-color: var(--positiva-white);
+      border: 1px solid var(--positiva-slate-100);
+      border-top: 4px solid var(--positiva-orange);
+      border-radius: 12px;
+      padding: 18px 20px;
+      cursor: pointer;
+      transition: border-color 0.15s ease;
+    }
+
+    .pillar-kpi--navy {
+      border-top-color: var(--positiva-navy);
+    }
+
+    .pillar-kpi__eyebrow {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--positiva-slate-400);
+      margin-bottom: 4px;
+    }
+
+    .pillar-kpi__value {
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--positiva-navy);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.15;
+    }
+
+    .pillar-kpi__desc {
+      font-size: 0.8rem;
+      color: var(--positiva-slate-500);
+      margin-top: 4px;
+    }
+
+    /* Pestañas de navegación ligera */
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .tab-btn {
+      font-family: var(--font-corporate);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 9px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--positiva-slate-200);
+      background-color: var(--positiva-white);
+      color: var(--positiva-navy);
+      cursor: pointer;
+    }
+
+    .tab-btn.is-active {
+      background-color: var(--positiva-orange);
+      border-color: var(--positiva-orange);
+      color: var(--positiva-white);
+    }
+
+    /* Tarjeta de tema ejecutiva */
+    .topics {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      padding-bottom: 48px;
+    }
+
+    .topic-card {
+      background-color: var(--positiva-white);
+      border: 1px solid var(--positiva-slate-100);
+      border-left: 5px solid var(--positiva-navy);
+      border-radius: 12px;
+      padding: 28px 32px;
+    }
+
+    .topic-card--accent {
+      border-left-color: var(--positiva-orange);
+    }
+
+    .topic-card.is-hidden {
+      display: none;
+    }
+
+    .topic-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--positiva-slate-100);
+      margin-bottom: 22px;
+    }
+
+    .topic-num {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--positiva-slate-400);
+      margin-bottom: 4px;
+    }
+
+    .topic-title {
+      margin: 0;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--positiva-navy);
+      line-height: 1.2;
+    }
+
+    .topic-subtitle {
+      margin: 6px 0 0;
+      font-size: 0.92rem;
+      color: var(--positiva-slate-500);
+      max-width: 720px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .badge--orange {
+      background-color: var(--positiva-orange);
+      color: var(--positiva-white);
+    }
+
+    .badge--navy {
+      background-color: var(--positiva-navy);
+      color: var(--positiva-white);
+    }
+
+    /* Cuerpo en 2 columnas limpias */
+    .topic-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .points-title {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--positiva-slate-400);
+      margin: 0 0 12px;
+    }
+
+    .value-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .value-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.88rem;
+      color: var(--positiva-slate-900);
+    }
+
+    .dot {
+      flex-shrink: 0;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--positiva-orange);
+      margin-top: 7px;
+    }
+
+    .dot--navy {
+      background-color: var(--positiva-navy);
+    }
+
+    .value-list strong {
+      color: var(--positiva-navy);
+    }
+
+    /* Caja visual para diagrama SVG */
+    .visual-box {
+      background-color: var(--positiva-slate-50);
+      border: 1px solid var(--positiva-slate-100);
+      border-radius: 10px;
+      padding: 18px;
+    }
+
+    .visual-box__caption {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--positiva-slate-400);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 10px;
+    }
+
+    .visual-box svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Franja ejecutiva de metadatos */
+    .meta-strip {
+      margin-top: 22px;
+      padding-top: 16px;
+      border-top: 1px solid var(--positiva-slate-100);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .meta-item__label {
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--positiva-slate-400);
+      margin-bottom: 3px;
+    }
+
+    .meta-item__val {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--positiva-navy);
+    }
+
+    /* Pie institucional — Sección 4.5 */
+    footer {
+      background-color: var(--positiva-white);
+      border-top: 2px solid var(--positiva-slate-100);
+      padding: 22px 0;
+      font-size: 0.74rem;
+      color: var(--positiva-slate-400);
+    }
+
+    .footer__inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer__brand strong {
+      color: var(--positiva-navy);
+    }
+
+    @media (max-width: 860px) {
+      .pillars-grid,
+      .topic-grid,
+      .meta-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .topic-card {
+        padding: 22px 20px;
+      }
+
+      .brand__divider {
+        display: none;
+      }
+    }
+
+    @media print {
+      .topbar__actions,
+      .tabs,
+      .positiva-vigilado {
+        display: none !important;
+      }
+
+      body {
+        background-color: #FFFFFF;
+      }
+
+      .topic-card.is-hidden {
+        display: block !important;
+      }
+
+      .topic-card {
+        break-inside: avoid;
+        border: 1px solid #B3C0C9;
+        border-left: 5px solid #003145;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Elemento institucional obligatorio: Vigilado SFC vertical a la izquierda -->
+  <div class="positiva-vigilado">Vigilado Superintendencia Financiera de Colombia</div>
+
+  <!-- Encabezado corporativo -->
+  <header class="topbar">
+    <div class="topbar__inner">
+      <div class="brand">
+        <div class="brand__mark" aria-label="Positiva Compañía de Seguros">
+          <span class="brand__name">POSITIVA</span>
+          <span class="brand__sub">Compañía de Seguros</span>
+        </div>
+        <div class="brand__divider" aria-hidden="true"></div>
+        <div class="brand__context">
+          Plataformas, Gobierno y Protección de Datos
+          <span>Resumen Ejecutivo para Vicepresidencias · Oficina de Estrategia y Desarrollo</span>
+        </div>
+      </div>
+
+      <nav class="topbar__actions" aria-label="Acciones rápidas">
+        <a class="btn" href="../../index.html">← Volver al Brochure</a>
+        <button class="btn btn--primary" type="button" onclick="window.print()">Exportar PDF</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Portada ejecutiva -->
+  <section class="hero">
+    <div class="container">
+      <span class="hero__tag">Vista Ejecutiva · 3 Pilares Clave</span>
+      <h1>Datos Confiables para <span>Decisiones Estratégicas</span></h1>
+      <p class="hero__lead">
+        Síntesis gerencial de cómo <strong>MUSA</strong>, el <strong>Gobierno de Datos (GIMI)</strong> y la
+        <strong>Protección de Datos Personales</strong> se articulan para generar rentabilidad, confiabilidad y cumplimiento normativo.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contenido principal -->
+  <main class="container">
+    <!-- 3 Tarjetas KPI resumen -->
+    <section class="pillars-bar" aria-label="Resumen de los tres temas">
+      <div class="pillars-grid">
+        <article class="pillar-kpi" data-jump="musa" tabindex="0">
+          <div class="pillar-kpi__eyebrow">01 · Analítica ARL</div>
+          <div class="pillar-kpi__value">MUSA</div>
+          <div class="pillar-kpi__desc">Segmentación de empresas por PyG · Histórico 5 años</div>
+        </article>
+
+        <article class="pillar-kpi pillar-kpi--navy" data-jump="gd" tabindex="0">
+          <div class="pillar-kpi__eyebrow">02 · Marco GIMI</div>
+          <div class="pillar-kpi__value">Gobierno de Datos</div>
+          <div class="pillar-kpi__desc">Calidad, roles RACI y fuentes únicas · DAMA-DMBOK2</div>
+        </article>
+
+        <article class="pillar-kpi" data-jump="dp" tabindex="0">
+          <div class="pillar-kpi__eyebrow">03 · Habeas Data</div>
+          <div class="pillar-kpi__value">Datos Personales</div>
+          <div class="pillar-kpi__desc">Cumplimiento Ley 1581, Ley 2300 y protección sensible</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Selector ligero por tema -->
+    <div class="tabs" role="tablist" aria-label="Filtrar tema">
+      <button class="tab-btn is-active" type="button" data-filter="all" role="tab" aria-selected="true">Ver los 3 temas</button>
+      <button class="tab-btn" type="button" data-filter="musa" role="tab" aria-selected="false">1. MUSA</button>
+      <button class="tab-btn" type="button" data-filter="gd" role="tab" aria-selected="false">2. Gobierno de Datos</button>
+      <button class="tab-btn" type="button" data-filter="dp" role="tab" aria-selected="false">3. Datos Personales</button>
+    </div>
+
+    <!-- Fichas ejecutivas -->
+    <section class="topics">
+      <!-- ==================== 1. MUSA ==================== -->
+      <article class="topic-card topic-card--accent" id="sec-musa" data-topic="musa">
+        <div class="topic-header">
+          <div>
+            <div class="topic-num">01 · Modelo Unificado de Segmentación Analítica</div>
+            <h2 class="topic-title">MUSA</h2>
+            <p class="topic-subtitle">
+              Segmenta las empresas activas de Riesgos Laborales (ARL) a partir de su PyG, resultado técnico, recaudo, cartera y siniestralidad, alineado con estados financieros.
+            </p>
+          </div>
+          <span class="badge badge--orange">Actualización Mensual</span>
+        </div>
+
+        <div class="topic-grid">
+          <div>
+            <h3 class="points-title">Valor para la toma de decisiones</h3>
+            <ul class="value-list">
+              <li>
+                <span class="dot" aria-hidden="true"></span>
+                <div><strong>Rentabilidad por cliente:</strong> Visibiliza el PyG real de cada empresa y grupo empresarial con 5 años de historia.</div>
+              </li>
+              <li>
+                <span class="dot" aria-hidden="true"></span>
+                <div><strong>Modelos de atención:</strong> Diferencia el servicio según tamaño, comportamiento de recaudo y cartera.</div>
+              </li>
+              <li>
+                <span class="dot" aria-hidden="true"></span>
+                <div><strong>Negociación y prospección:</strong> Respalda decisiones comerciales con cifras técnicas y de mercado.</div>
+              </li>
+              <li>
+                <span class="dot" aria-hidden="true"></span>
+                <div><strong>Control de siniestralidad:</strong> Prioriza planes de prevención con indicadores de AT, EL y eventos mortales.</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Diagrama plano 100% estándar Positiva -->
+          <div class="visual-box">
+            <div class="visual-box__caption">Cómo funciona MUSA (GCP)</div>
+            <svg viewBox="0 0 540 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Flujo ejecutivo del modelo MUSA">
+              <!-- Caja 1: Insumos -->
+              <rect x="8" y="18" width="152" height="122" rx="8" fill="#FFFFFF" stroke="#003145" stroke-width="1.5"/>
+              <rect x="8" y="18" width="152" height="28" rx="8" fill="#003145"/>
+              <rect x="8" y="38" width="152" height="8" fill="#003145"/>
+              <text x="84" y="36" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-size="11" font-weight="700">INSUMOS ARL</text>
+              <text x="20" y="66" fill="#1B3B51" font-family="Montserrat, Arial, sans-serif" font-size="10.5" font-weight="600">• Prima y PyG técnico</text>
+              <text x="20" y="85" fill="#1B3B51" font-family="Montserrat, Arial, sans-serif" font-size="10.5" font-weight="600">• Siniestralidad (SOA/IBNR)</text>
+              <text x="20" y="104" fill="#1B3B51" font-family="Montserrat, Arial, sans-serif" font-size="10.5" font-weight="600">• Recaudo y cartera</text>
+              <text x="20" y="123" fill="#1B3B51" font-family="Montserrat, Arial, sans-serif" font-size="10.5" font-weight="600">• Empleados, AT, EL</text>
+
+              <!-- Flecha 1 -->
+              <line x1="164" y1="79" x2="188" y2="79" stroke="#FF7500" stroke-width="2.5"/>
+              <polygon points="186,73 196,79 186,85" fill="#FF7500"/>
+
+              <!-- Caja 2: Motor GCP -->
+              <rect x="198" y="18" width="144" height="122" rx="8" fill="#FFFFFF" stroke="#FF7500" stroke-width="2"/>
+              <rect x="198" y="18" width="144" height="28" rx="8" fill="#FF7500"/>
+              <rect x="198" y="38" width="144" height="8" fill="#FF7500"/>
+              <text x="270" y="36" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-size="11" font-weight="700">MOTOR MUSA (GCP)</text>
+              <text x="270" y="72" text-anchor="middle" fill="#003145" font-family="Montserrat, Arial, sans-serif" font-size="12" font-weight="800">Histórico 5 años</text>
+              <text x="270" y="92" text-anchor="middle" fill="#496271" font-family="Montserrat, Arial, sans-serif" font-size="10">Alineado con EE.FF.</text>
+              <text x="270" y="112" text-anchor="middle" fill="#496271" font-family="Montserrat, Arial, sans-serif" font-size="10">Empresas activas ARL</text>
+              <text x="270" y="129" text-anchor="middle" fill="#627887" font-family="Montserrat, Arial, sans-serif" font-size="9.5" font-weight="600">Carga mensual (-1 mes)</text>
+
+              <!-- Flecha 2 -->
+              <line x1="346" y1="79" x2="370" y2="79" stroke="#FF7500" stroke-width="2.5"/>
+              <polygon points="368,73 378,79 368,85" fill="#FF7500"/>
+
+              <!-- Caja 3: Impacto -->
+              <rect x="380" y="18" width="152" height="122" rx="8" fill="#FFFFFF" stroke="#003145" stroke-width="1.5"/>
+              <rect x="380" y="18" width="152" height="28" rx="8" fill="#003145"/>
+              <rect x="380" y="38" width="152" height="8" fill="#003145"/>
+              <text x="456" y="36" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-size="11" font-weight="700">DECISIONES</text>
+              <text x="392" y="66" fill="#1B3B51" font-family="Montserrat, Arial, sans-serif" font-size="10.5" font-weight="600">• Segmento empresarial</text>
+              <text x="392" y="85" fill="#1B3B51" font-family="Montserrat, Arial, sans-serif" font-size="10.5" font-weight="600">• Modelo de atención</text>
+              <text x="392" y="104" fill="#1B3B51" font-family="Montserrat, Arial, sans-serif" font-size="10.5" font-weight="600">• Negociación comercial</text>
+              <text x="392" y="123" fill="#1B3B51" font-family="Montserrat, Arial, sans-serif" font-size="10.5" font-weight="600">• Planes de prevención</text>
+
+              <!-- Franja fórmula Resultado Técnico -->
+              <rect x="8" y="158" width="524" height="48" rx="8" fill="#003145"/>
+              <text x="270" y="177" text-anchor="middle" fill="#FF9500" font-family="Montserrat, Arial, sans-serif" font-size="10" font-weight="700">RESULTADO TÉCNICO (PyG)</text>
+              <text x="270" y="195" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-size="10.5" font-weight="600">(+) Prima Emitida  (−) Siniestralidad  (−) Comisiones  (−) PYP  (−) Gastos  (−) Fondo ARL 1%</text>
+            </svg>
+          </div>
+        </div>
+
+        <div class="meta-strip">
+          <div>
+            <div class="meta-item__label">Periodicidad</div>
+            <div class="meta-item__val">Mensual (rezago de 1 mes)</div>
+          </div>
+          <div>
+            <div class="meta-item__label">Gerencias Usuarias</div>
+            <div class="meta-item__val">VP Negocios, VP Técnica, Comercial, Médica y Sucursales</div>
+          </div>
+          <div>
+            <div class="meta-item__label">Alcance</div>
+            <div class="meta-item__val">Ramo Riesgos Laborales (ARL) · Empresas y grupos</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ==================== 2. GOBIERNO DE DATOS ==================== -->
+      <article class="topic-card" id="sec-gd" data-topic="gd">
+        <div class="topic-header">
+          <div>
+            <div class="topic-num">02 · Gobierno, Inteligencia y Métricas de la Información (GIMI)</div>
+            <h2 class="topic-title">Gobierno de Datos</h2>
+            <p class="topic-subtitle">
+              Programa continuo que define políticas, roles y controles para gestionar los datos como un activo estratégico confiable, seguro y sin silos en toda la Compañía.
+            </p>
+          </div>
+          <span class="badge badge--navy">Programa Continuo · EST_2_1_MA04</span>
+        </div>
+
+        <div class="topic-grid">
+          <div>
+            <h3 class="points-title">Cómo genera valor institucional</h3>
+            <ul class="value-list">
+              <li>
+                <span class="dot dot--navy" aria-hidden="true"></span>
+                <div><strong>Fuente única de verdad:</strong> Elimina cifras duplicadas entre áreas mediante un modelo unificado y catálogo corporativo.</div>
+              </li>
+              <li>
+                <span class="dot dot--navy" aria-hidden="true"></span>
+                <div><strong>Calidad medible:</strong> Evalúa precisión, completitud, consistencia, unicidad y validez con planes de remediación.</div>
+              </li>
+              <li>
+                <span class="dot dot--navy" aria-hidden="true"></span>
+                <div><strong>Responsables claros (RACI):</strong> Articula Dueños de Información, Gestores de Datos, OTI, Seguridad y Analítica.</div>
+              </li>
+              <li>
+                <span class="dot dot--navy" aria-hidden="true"></span>
+                <div><strong>Base para Analítica e IA:</strong> Alinea el ciclo de vida del dato con DAMA-DMBOK2, ISO 27001, TOGAF y MinTIC.</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Diagrama 4 pilares GIMI -->
+          <div class="visual-box">
+            <div class="visual-box__caption">Pilares del Modelo GIMI (Manual EST_2_1_MA04)</div>
+            <svg viewBox="0 0 540 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pilares del Gobierno de Datos GIMI">
+              <!-- Centro -->
+              <rect x="190" y="76" width="160" height="68" rx="8" fill="#003145"/>
+              <text x="270" y="103" text-anchor="middle" fill="#FF9500" font-family="Montserrat, Arial, sans-serif" font-size="10" font-weight="700">NÚCLEO GIMI</text>
+              <text x="270" y="122" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-size="12" font-weight="800">Gobierno de Datos</text>
+              <text x="270" y="136" text-anchor="middle" fill="#EDEFF2" font-family="Montserrat, Arial, sans-serif" font-size="9">DAMA-DMBOK2 · ISO 27001</text>
+
+              <!-- Conectores planos -->
+              <line x1="168" y1="54" x2="190" y2="92" stroke="#B3C0C9" stroke-width="2"/>
+              <line x1="372" y1="54" x2="350" y2="92" stroke="#B3C0C9" stroke-width="2"/>
+              <line x1="168" y1="166" x2="190" y2="128" stroke="#B3C0C9" stroke-width="2"/>
+              <line x1="372" y1="166" x2="350" y2="128" stroke="#B3C0C9" stroke-width="2"/>
+
+              <!-- Pilar 1 -->
+              <rect x="8" y="16" width="160" height="76" rx="8" fill="#FFFFFF" stroke="#FF7500" stroke-width="1.5"/>
+              <rect x="8" y="16" width="6" height="76" rx="3" fill="#FF7500"/>
+              <text x="24" y="40" fill="#003145" font-family="Montserrat, Arial, sans-serif" font-size="11" font-weight="700">Calidad del Dato</text>
+              <text x="24" y="58" fill="#496271" font-family="Montserrat, Arial, sans-serif" font-size="10">Reglas, indicadores y</text>
+              <text x="24" y="73" fill="#496271" font-family="Montserrat, Arial, sans-serif" font-size="10">remediación continua</text>
+
+              <!-- Pilar 2 -->
+              <rect x="372" y="16" width="160" height="76" rx="8" fill="#FFFFFF" stroke="#003145" stroke-width="1.5"/>
+              <rect x="372" y="16" width="6" height="76" rx="3" fill="#003145"/>
+              <text x="388" y="40" fill="#003145" font-family="Montserrat, Arial, sans-serif" font-size="11" font-weight="700">Arquitectura y Catálogo</text>
+              <text x="388" y="58" fill="#496271" font-family="Montserrat, Arial, sans-serif" font-size="10">Metadatos, linaje en GCP</text>
+              <text x="388" y="73" fill="#496271" font-family="Montserrat, Arial, sans-serif" font-size="10">/ Dataplex e inventario</text>
+
+              <!-- Pilar 3 -->
+              <rect x="8" y="128" width="160" height="76" rx="8" fill="#FFFFFF" stroke="#003145" stroke-width="1.5"/>
+              <rect x="8" y="128" width="6" height="76" rx="3" fill="#003145"/>
+              <text x="24" y="152" fill="#003145" font-family="Montserrat, Arial, sans-serif" font-size="11" font-weight="700">Seguridad y Acceso</text>
+              <text x="24" y="170" fill="#496271" font-family="Montserrat, Arial, sans-serif" font-size="10">Mínimo privilegio, cifrado,</text>
+              <text x="24" y="185" fill="#496271" font-family="Montserrat, Arial, sans-serif" font-size="10">RBAC / ABAC y Aranda</text>
+
+              <!-- Pilar 4 -->
+              <rect x="372" y="128" width="160" height="76" rx="8" fill="#FFFFFF" stroke="#FF7500" stroke-width="1.5"/>
+              <rect x="372" y="128" width="6" height="76" rx="3" fill="#FF7500"/>
+              <text x="388" y="152" fill="#003145" font-family="Montserrat, Arial, sans-serif" font-size="11" font-weight="700">Cultura y Roles RACI</text>
+              <text x="388" y="170" fill="#496271" font-family="Montserrat, Arial, sans-serif" font-size="10">Comité, Dueños, Gestores</text>
+              <text x="388" y="185" fill="#496271" font-family="Montserrat, Arial, sans-serif" font-size="10">y formación continua</text>
+            </svg>
+          </div>
+        </div>
+
+        <div class="meta-strip">
+          <div>
+            <div class="meta-item__label">Periodicidad</div>
+            <div class="meta-item__val">Continua · Inventario anual EST_2_1_FR14</div>
+          </div>
+          <div>
+            <div class="meta-item__label">Instancias Clave</div>
+            <div class="meta-item__val">Comité de Presidencia, Comité de Datos, Dueños y Gestores</div>
+          </div>
+          <div>
+            <div class="meta-item__label">Estándares</div>
+            <div class="meta-item__val">DAMA-DMBOK2 · ISO 27001 · TOGAF · MinTIC · SFC</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ==================== 3. DATOS PERSONALES ==================== -->
+      <article class="topic-card topic-card--accent" id="sec-dp" data-topic="dp">
+        <div class="topic-header">
+          <div>
+            <div class="topic-num">03 · Cumplimiento Normativo y Habeas Data</div>
+            <h2 class="topic-title">Protección de Datos Personales</h2>
+            <p class="topic-subtitle">
+              Garantiza el tratamiento lícito, confidencial y seguro de la información personal y sensible de asegurados, afiliados ACCAI, colaboradores y terceros.
+            </p>
+          </div>
+          <span class="badge badge--orange">Manual EST_2_1_MA03 V05</span>
+        </div>
+
+        <div class="topic-grid">
+          <div>
+            <h3 class="points-title">Controles clave para la Alta Dirección</h3>
+            <ul class="value-list">
+              <li>
+                <span class="dot" aria-hidden="true"></span>
+                <div><strong>Autorización y finalidad:</strong> Todo tratamiento exige consentimiento previo y registro auditable (Ley 1581 / Decreto 1377).</div>
+              </li>
+              <li>
+                <span class="dot" aria-hidden="true"></span>
+                <div><strong>Protección reforzada:</strong> Salvaguarda historias clínicas (conservación 20 años), datos biométricos y datos de menores.</div>
+              </li>
+              <li>
+                <span class="dot" aria-hidden="true"></span>
+                <div><strong>Intimidad del consumidor (Ley 2300):</strong> Regula canales autorizados y horarios de contacto comercial y cobranza.</div>
+              </li>
+              <li>
+                <span class="dot" aria-hidden="true"></span>
+                <div><strong>Respaldo ante SIC y SFC:</strong> Mantiene actualizado el RNBD, protocolos ante incidentes y tiempos de respuesta legal.</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Diagrama de controles y tiempos legales -->
+          <div class="visual-box">
+            <div class="visual-box__caption">Ciclo de Protección y Tiempos Legales</div>
+            <svg viewBox="0 0 540 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Controles y tiempos legales de Protección de Datos Personales">
+              <!-- Fila superior: 3 frentes -->
+              <rect x="8" y="14" width="166" height="86" rx="8" fill="#FFFFFF" stroke="#003145" stroke-width="1.5"/>
+              <rect x="8" y="14" width="166" height="24" rx="8" fill="#003145"/>
+              <rect x="8" y="30" width="166" height="8" fill="#003145"/>
+              <text x="91" y="30" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-size="10.5" font-weight="700">1. RECOLECCIÓN</text>
+              <text x="91" y="57" text-anchor="middle" fill="#1B3B51" font-family="Montserrat, Arial, sans-serif" font-size="10.5" font-weight="600">Autorización expresa</text>
+              <text x="91" y="74" text-anchor="middle" fill="#496271" font-family="Montserrat, Arial, sans-serif" font-size="9.5">Aviso de privacidad y</text>
+              <text x="91" y="88" text-anchor="middle" fill="#496271" font-family="Montserrat, Arial, sans-serif" font-size="9.5">finalidad informada</text>
+
+              <rect x="187" y="14" width="166" height="86" rx="8" fill="#FFFFFF" stroke="#FF7500" stroke-width="1.8"/>
+              <rect x="187" y="14" width="166" height="24" rx="8" fill="#FF7500"/>
+              <rect x="187" y="30" width="166" height="8" fill="#FF7500"/>
+              <text x="270" y="30" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-size="10.5" font-weight="700">2. CUSTODIA Y USO</text>
+              <text x="270" y="57" text-anchor="middle" fill="#003145" font-family="Montserrat, Arial, sans-serif" font-size="10.5" font-weight="600">Datos sensibles + RNBD</text>
+              <text x="270" y="74" text-anchor="middle" fill="#496271" font-family="Montserrat, Arial, sans-serif" font-size="9.5">Seguridad física/lógica</text>
+              <text x="270" y="88" text-anchor="middle" fill="#496271" font-family="Montserrat, Arial, sans-serif" font-size="9.5">y anonimización analítica</text>
+
+              <rect x="366" y="14" width="166" height="86" rx="8" fill="#FFFFFF" stroke="#003145" stroke-width="1.5"/>
+              <rect x="366" y="14" width="166" height="24" rx="8" fill="#003145"/>
+              <rect x="366" y="30" width="166" height="8" fill="#003145"/>
+              <text x="449" y="30" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-size="10.5" font-weight="700">3. INTIMIDAD (LEY 2300)</text>
+              <text x="449" y="57" text-anchor="middle" fill="#1B3B51" font-family="Montserrat, Arial, sans-serif" font-size="10.5" font-weight="600">Canal autorizado</text>
+              <text x="449" y="74" text-anchor="middle" fill="#496271" font-family="Montserrat, Arial, sans-serif" font-size="9.5">L–V 7:00–19:00 · Sáb 8–15h</text>
+              <text x="449" y="88" text-anchor="middle" fill="#496271" font-family="Montserrat, Arial, sans-serif" font-size="9.5">Sin domingos ni festivos</text>
+
+              <!-- Fila inferior: SLAs legales -->
+              <rect x="8" y="118" width="524" height="88" rx="8" fill="#FFFFFF" stroke="#E1E5EA" stroke-width="1.5"/>
+              <text x="24" y="139" fill="#627887" font-family="Montserrat, Arial, sans-serif" font-size="9.5" font-weight="700">ATENCIÓN DE DERECHOS DE LOS TITULARES (TIEMPOS MÁXIMOS LEGALES)</text>
+
+              <rect x="24" y="150" width="152" height="44" rx="6" fill="#EDEFF2"/>
+              <text x="100" y="169" text-anchor="middle" fill="#003145" font-family="Montserrat, Arial, sans-serif" font-size="13" font-weight="800">10 días hábiles</text>
+              <text x="100" y="185" text-anchor="middle" fill="#496271" font-family="Montserrat, Arial, sans-serif" font-size="9.5" font-weight="600">Consultas (+5 prórroga)</text>
+
+              <rect x="194" y="150" width="152" height="44" rx="6" fill="#EDEFF2"/>
+              <text x="270" y="169" text-anchor="middle" fill="#003145" font-family="Montserrat, Arial, sans-serif" font-size="13" font-weight="800">15 días hábiles</text>
+              <text x="270" y="185" text-anchor="middle" fill="#496271" font-family="Montserrat, Arial, sans-serif" font-size="9.5" font-weight="600">Reclamos (+8 prórroga)</text>
+
+              <rect x="364" y="150" width="152" height="44" rx="6" fill="#FF7500"/>
+              <text x="440" y="169" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-size="13" font-weight="800">3 a 10 días hábiles</text>
+              <text x="440" y="185" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-size="9.5" font-weight="600">Supresión con cert. OTI</text>
+            </svg>
+          </div>
+        </div>
+
+        <div class="meta-strip">
+          <div>
+            <div class="meta-item__label">Gobernanza</div>
+            <div class="meta-item__val">Oficial y Equipo de Datos Personales · Comité Seguridad</div>
+          </div>
+          <div>
+            <div class="meta-item__label">Áreas Críticas</div>
+            <div class="meta-item__val">Servicio al Cliente, Jurídica, OTI, OGIR y todas las VPs</div>
+          </div>
+          <div>
+            <div class="meta-item__label">Marco Legal</div>
+            <div class="meta-item__val">Ley 1581/2012 · Dec. 1377 · Ley 2300/2023 · SIC / SFC</div>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- Pie institucional -->
+  <footer>
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <strong>Positiva Compañía de Seguros S.A.</strong> · Redes oficiales:
+        FB Positiva Compañía de Seguros · X @Positivacol · IG @Positivacol · LinkedIn Positiva · YT Positiva Colombia · TikTok @positivaseguros
+      </div>
+      <div>
+        Estándar de marca <code>MIS_4_1_3_MA06</code> V04 · Sujeto a Visto Bueno de Gerencia de Mercadeo y Comunicaciones.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const tabButtons = document.querySelectorAll('.tab-btn');
+    const topicCards = document.querySelectorAll('.topic-card');
+    const kpiShortcuts = document.querySelectorAll('.pillar-kpi');
+
+    function setFilter(topic) {
+      tabButtons.forEach((btn) => {
+        const active = btn.dataset.filter === topic;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-selected', String(active));
+      });
+
+      topicCards.forEach((card) => {
+        const show = topic === 'all' || card.dataset.topic === topic;
+        card.classList.toggle('is-hidden', !show);
+      });
+    }
+
+    tabButtons.forEach((btn) => {
+      btn.addEventListener('click', () => setFilter(btn.dataset.filter));
+    });
+
+    kpiShortcuts.forEach((kpi) => {
+      const go = () => {
+        const target = kpi.dataset.jump;
+        setFilter(target);
+        const el = document.getElementById('sec-' + target);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      };
+      kpi.addEventListener('click', go);
+      kpi.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          go();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
