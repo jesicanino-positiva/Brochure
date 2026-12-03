@@ -12,9 +12,9 @@
 | **4. Periodicidad** | Mensual *(carga mensual con rezago de un mes e histórico de 5 años)*. |
 | **5. Qué datos se utilizan** | Estados financieros y PyG ARL (prima emitida, siniestralidad incurrida —reserva SOA, reserva matemática, IBNR, reembolsos y reservas especiales—, comisiones, inversión PYP, gastos administrativos y Fondo ARL 1%), recaudo, cartera y atributos empresariales (tamaño, empleados, AT, EL y mortales) procesados en GCP. |
 | **6. Usuarios / Gerencias que lo utilizan** | Vicepresidencia de Negocios, Vicepresidencia Técnica, Gerencias Comerciales, Gerencia Médica / Prevención, Sucursales y Oficina de Estrategia y Desarrollo. |
-| **7. Imagen del tablero** | `./imagenes/musa_tablero.svg` *(formato 16:9, estándar visual V04)* |
+| **7. Imagen del tablero** | `./imagenes/musa_tablero.png` *(formato 16:9, estándar visual V04)* |
 
-![Tablero MUSA](./imagenes/musa_tablero.svg)
+![Tablero MUSA](./imagenes/musa_tablero.png)
 
 ---
 

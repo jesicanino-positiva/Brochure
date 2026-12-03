@@ -14,7 +14,7 @@ window.PORTAFOLIO_POSITIVA = [
     periodicidad: "Mensual (actualización el 5.º día hábil de cada mes; recaudo con rezago de 2 meses)",
     datos: "GRAL_MA_EMPRESA, AFI_WF_NOVEDAD_EMPRESA (tipos 50 y 51), IG_GRAL_MV_RELACION_LABORAL, IG_GRAL_MA_PERSONA, IG_SCG_MA_POLIZAS, Modelo Recaudo, Modelo Inventario Empresas (PyP) y Modelo MUSA.",
     usuarios: "Alta Dirección, Vicepresidencias, Sucursales, Gerencia de Afiliaciones, Promoción y Prevención (P&P), Oficina de Estrategia y Desarrollo y OTI (acceso vía GIMI con usuario GCP previa solicitud en ARANDA).",
-    imagen: "./secciones/salin/imagenes/scg_tablero.svg",
+    imagen: "./secciones/salin/imagenes/scg_tablero.jpg",
     ficha: "./secciones/salin/README.md",
     guia: "./secciones/salin/scg-poblacion.html"
   },
@@ -102,7 +102,7 @@ window.PORTAFOLIO_POSITIVA = [
     periodicidad: "Mensual (con rezago de 1 mes e histórico de 5 años)",
     datos: "Estados financieros y PyG ARL (prima emitida, siniestralidad incurrida —SOA, reserva matemática, IBNR, reembolsos—, comisiones, inversión PYP, gastos administrativos y Fondo ARL 1%), recaudo, cartera y atributos de empresa (tamaño, empleados, AT, EL y mortales) en GCP.",
     usuarios: "VP de Negocios, VP Técnica, Gerencias Comerciales, Gerencia Médica / Prevención, Sucursales y Oficina de Estrategia y Desarrollo.",
-    imagen: "./secciones/nelson/imagenes/musa_tablero.svg",
+    imagen: "./secciones/nelson/imagenes/musa_tablero.png",
     ficha: "./secciones/nelson/README.md",
     guia: "./secciones/nelson/resumen_ejecutivo.html#sec-musa"
   },

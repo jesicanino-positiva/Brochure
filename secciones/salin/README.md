@@ -12,9 +12,9 @@
 | **4. Periodicidad** | **Mensual** — Se actualiza el 5.º día hábil de cada mes (el recaudo presenta rezago de dos meses; para tendencias se usa el promedio de 12 meses). |
 | **5. Qué datos se utilizan** | `GRAL_MA_EMPRESA` (estado y fecha de afiliación), `AFI_WF_NOVEDAD_EMPRESA` (nuevas tipo 50 y trasladadas tipo 51), `IG_GRAL_MV_RELACION_LABORAL` (relaciones laborales activas), `IG_GRAL_MA_PERSONA` (perfil sociodemográfico), `IG_SCG_MA_POLIZAS` (pólizas RL), **Modelo Recaudo**, **Modelo Inventario Empresas (PyP)** y **Modelo MUSA** (segmento). |
 | **6. Usuarios / Gerencias que lo utilizan** | Alta Dirección, Vicepresidencias, Sucursales, Gerencia de Afiliaciones, Promoción y Prevención (P&P), Oficina de Estrategia y Desarrollo y OTI. Se consulta en **GIMI** con usuario corporativo GCP (previa solicitud en **ARANDA** a la Oficina de Estrategia y Desarrollo). |
-| **7. Imagen del tablero** | Vista esquemática en `./imagenes/scg_tablero.svg` (o captura `./imagenes/scg_tablero.png`) y guía interactiva en [`./scg-poblacion.html`](./scg-poblacion.html) |
+| **7. Imagen del tablero** | Captura real en `./imagenes/scg_tablero.jpg` y guía interactiva en [`./scg-poblacion.html`](./scg-poblacion.html) |
 
-![Tablero SCG Población](./imagenes/scg_tablero.svg)
+![Tablero SCG Población](./imagenes/scg_tablero.jpg)
 
 ---
 
