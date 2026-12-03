@@ -1,7 +1,23 @@
+# Archivos del sistema
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Temporales
 *.tmp
 *.log
 
+# Imagenes del brochure: nunca se ignoran
+!*.png
+!*.PNG
+!*.jpg
+!*.JPG
+!*.jpeg
+!*.JPEG
+!*.svg
+!*.gif
+!*.webp
+!*.pdf
+
+# Excepcion: capturas temporales del editor (van despues para que sigan ignoradas)
 *.tmp.png
