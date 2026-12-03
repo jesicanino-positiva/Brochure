@@ -153,7 +153,7 @@ window.PORTAFOLIO_POSITIVA = [
     utilidad: "Integra toda la operación aseguradora en una única fuente de verdad, limpia y gobernada, para responder preguntas estratégicas sin instalaciones manuales.",
     periodicidad: "Tiempo real / Diaria",
     datos: "93 conjuntos de datos activos: seguros, afiliaciones, siniestros ATEL, fraude, cuentas médicas, riesgos, inversiones y experiencia del cliente.",
-    usuarios: "Equipos de analítica y motor base de los tableros ejecutivos para las 7 Vicepresidencias.",
+    usuarios: "Equipos de analítica y motor base de los tableros ejecutivos para las 6 Vicepresidencias, Oficinas y 25 Sucursales.",
     imagen: "./secciones/jesi/imagenes/bigquery_tablero.png",
     ficha: "./secciones/jesi/brochure_herramientas.html"
   },
@@ -187,14 +187,27 @@ window.PORTAFOLIO_POSITIVA = [
     id: "google-skills",
     grupo: "jesi",
     responsable: "Jesi",
-    producto: "Google Skills (G9) (05 · Aprender · 314 Usuarios · 99 Áreas)",
-    descripcion: "En palabras simples: la escuela en línea de Google para dominar nube, analítica e IA con cursos cortos y laboratorios prácticos.",
-    utilidad: "Impulsa la adopción práctica en los 314 usuarios activos de las distintas gerencias y certifica capacidades por rol.",
-    periodicidad: "Seguimiento mensual / Acceso continuo",
-    datos: "Avance de rutas de aprendizaje por rol, laboratorios completados, insignias y certificaciones.",
-    usuarios: "314 usuarios activos distribuidos en 99 áreas y sucursales a nivel nacional.",
+    producto: "Google Skills (G9) (05 · Aprender · 1.ª Convocatoria: 200 Postulaciones)",
+    descripcion: "En palabras simples: la escuela en línea de Google para dominar nube, analítica e IA. Primera convocatoria en marcha con 3 rutas: Introduction to Looker (115 · básico), Data Analyst (48 · intermedio) y Cloud Digital Leader (37 · básico).",
+    utilidad: "Desarrolla capacidades prácticas con acta de compromiso, seguimiento semanal, espacio de apoyo los martes (2:00 a 4:00 p. m.) e insignias digitales de Google Skills.",
+    periodicidad: "Cohortes de 1 a 1,5 meses · Apoyo semanal (martes)",
+    datos: "200 postulaciones (153 participantes únicos), avance por curso, actas de compromiso e insignias digitales completadas.",
+    usuarios: "48 áreas y sucursales en el primer grupo (Médica, VP Técnica, Indemnizaciones, OED, Abastecimiento, Vida, Sucursal Bogotá, Financiera, VP Inversiones y Jurídica).",
     imagen: "./secciones/jesi/imagenes/google_skills_tablero.png",
     ficha: "./secciones/jesi/brochure_herramientas.html"
+  },
+  {
+    id: "solicitud-usuarios-sgu",
+    grupo: "jesi",
+    responsable: "Jesi",
+    producto: "Solicitud de Usuarios y Accesos (SGU · GIMI y GCP)",
+    descripcion: "Procedimiento institucional (EST_1_4_4_FR05) para gestionar de forma controlada el acceso a Tableros GIMI y herramientas de Google Cloud desde el Sistema de Gestión de Usuarios (SGU).",
+    utilidad: "Garantiza accesos gobernados según las funciones de cada cargo (con 2 aprobaciones), activación segura en 48 horas y acompañamiento de la Oficina de Estrategia y Desarrollo.",
+    periodicidad: "Bajo demanda · Activación en 48 h tras aprobaciones",
+    datos: "Solicitudes en SGU (aranda.positiva.gov.co/SGU/), tableros GIMI o perfiles GCP requeridos y aprobaciones.",
+    usuarios: "Todas las Vicepresidencias, Gerencias y colaboradores que requieran acceso (soporte: jesica.nino@positiva.gov.co).",
+    imagen: "./secciones/jesi/imagenes/solicitud_usuarios_sgu.png",
+    ficha: "./secciones/jesi/README.md"
   },
 
   // ================= NIDIA =================

@@ -9,12 +9,12 @@
 
 | Indicador de Adopción y Licenciamiento | Cifra Activa | Detalle Gerencial |
 |---|---:|---|
-| **Usuarios activos en el ecosistema GCP / Analítica** | **314** | Distribuidos en **99 áreas y sucursales** a nivel nacional. |
+| **Usuarios activos en el ecosistema GCP / Analítica** | **314** | **97% de cobertura institucional** (**57 de 59 dependencias**: 32 de 34 en Casa Matriz + **100% de las 25 Sucursales**). |
 | **Licencias Pro activas** | **71** | Asignadas en gerencias misionales, estratégicas y de soporte. |
 | **Licencias Looker Pro** | **30** | OED (8), aliado Wimbu (8), OTI (4), OGIR (3), Negociación (2), Experiencia al Cliente (2), Médica (1), VP Técnica (1), Indemnizaciones (1). |
 | **Tableros corporativos activos** | **17** | MUSA (7), Fasecolda/Corporativo (3), VP Operaciones (3), VP Técnica (2), VP Negocios (1), Secretaría General (1). |
 
-**Áreas con mayor adopción actual:** Oficina de Estrategia y Desarrollo (19), Gerencia de Indemnizaciones (19), Gerencia Médica (15), Gerencia de Canales (11), Abastecimiento Estratégico (9), OGIR (9), VP Promoción y Prevención (7), OTI (7), Afiliaciones y Novedades (7) y sucursales regionales (Santander, Cauca, Antioquia, entre otras).
+**Cobertura verificada sobre el organigrama oficial (59 dependencias, integrando los Puntos Tipo D a sus sucursales):** **97% de cobertura institucional (57 de 59)** — Presidencia, Secretaría General, las **5 Oficinas**, las **6 Vicepresidencias**, **20 Gerencias Nacionales** y el **100% de las 25 Sucursales** (Tipo A, B y C). Entre las dependencias con mayor adopción están Gerencia Médica (21), Oficina de Estrategia y Desarrollo (19), Gerencia de Indemnizaciones (19), OTI (12), Gerencia de Canales (11), Sucursal Bogotá (11), OGIR (10), Abastecimiento Estratégico (9), Sucursal Antioquia (9) y Sucursal Santander (9).
 
 ---
 
@@ -41,7 +41,7 @@
 | **3. Utilidad** | Integra toda la operación aseguradora en una única fuente de verdad, limpia, gobernada y con controles de protección de datos, sin instalaciones manuales. |
 | **4. Periodicidad** | Tiempo real / Diaria |
 | **5. Qué datos se utilizan** | Seguros, afiliaciones, siniestros ATEL, fraude, cuentas médicas, riesgos, inversiones y experiencia del cliente. |
-| **6. Usuarios / Gerencias que lo utilizan** | Equipos de Analítica y motor base de los tableros ejecutivos para las **7 Vicepresidencias**. |
+| **6. Usuarios / Gerencias que lo utilizan** | Equipos de Analítica y motor base de los tableros ejecutivos para las **6 Vicepresidencias, Oficinas y Sucursales**. |
 | **7. Imagen del tablero** | Guardar en `./imagenes/bigquery_tablero.png` |
 
 ![Vista BigQuery](./imagenes/bigquery_tablero.png)
@@ -78,15 +78,29 @@
 
 ---
 
-## 5. Google Skills (G9) *(05 · Aprender · 314 Usuarios en 99 Áreas)*
+## 5. Google Skills (G9) *(05 · Aprender · 1.ª Convocatoria: 200 Postulaciones)*
 | Campo | Detalle gerencial |
 |---|---|
-| **1. Producto o servicio** | Google Skills (G9) |
-| **2. Descripción** | *En palabras simples: la escuela en línea de Google para dominar nube, analítica e IA con práctica real.* Plataforma de cursos cortos, laboratorios guiados y rutas según el cargo sobre las herramientas que Positiva ya opera. |
-| **3. Utilidad** | Impulsa la adopción práctica en los **314 usuarios activos** de las distintas gerencias y certifica capacidades internas con insignias oficiales. |
-| **4. Periodicidad** | Seguimiento mensual / Acceso continuo |
-| **5. Qué datos se utilizan** | Avance de rutas de aprendizaje por rol, laboratorios completados, insignias y certificaciones obtenidas. |
-| **6. Usuarios / Gerencias que lo utilizan** | **314 usuarios activos distribuidos en 99 áreas y sucursales** (perfiles directivos, funcionales y técnicos). |
+| **1. Producto o servicio** | Google Skills (G9) — Primera Convocatoria Oficial |
+| **2. Descripción** | *En palabras simples: la escuela en línea de Google para dominar nube, analítica e IA con práctica real.* Ya lanzamos la **primera convocatoria** con **3 cursos oficiales**: *Introduction to Looker* (Nivel Básico, 6–8 h, 1 mes), *Cloud Digital Leader* (Nivel Básico, 15–20 h, 1 mes y 15 días) y *Data Analyst* (Nivel Intermedio, 40–50 h, 1 mes y 15 días). |
+| **3. Utilidad** | Fortalece capacidades internas con formación práctica, firma de acta de compromiso, seguimiento semanal, **espacio de apoyo los martes de 2:00 a 4:00 p. m.** e **insignias digitales de Google Skills** *(no equivale a certificación oficial de Google Cloud)*. |
+| **4. Periodicidad** | Convocatorias por cohorte (plazos de 1 a 1,5 meses) + acompañamiento semanal los martes |
+| **5. Qué datos se utilizan** | Registro de postulaciones (**200 postulaciones** / **153 participantes únicos**), distribución por curso (*Looker*: 115, *Data Analyst*: 48, *Cloud Digital Leader*: 37), avance semanal y soportes de finalización. |
+| **6. Usuarios / Gerencias que lo utilizan** | **48 áreas y sucursales participantes** en el primer grupo — encabezadas por Gerencia Médica (18), VP Técnica (12), Indemnizaciones (12), OED (11), Abastecimiento Estratégico (10), Gerencia Técnica de Vida (10), Sucursal Bogotá (9), Gestión Financiera (8), VP Inversiones (7) y Jurídica (7). |
 | **7. Imagen del tablero** | Guardar en `./imagenes/google_skills_tablero.png` |
 
 ![Tablero Google Skills](./imagenes/google_skills_tablero.png)
+
+---
+
+## 6. Solicitud de Usuarios y Accesos *(Instructivo `EST_1_4_4_FR05`)*
+
+Guía general para que cualquier colaborador o gerencia solicite acceso a **Tableros GIMI** o a **Herramientas de Google Cloud (GCP)**:
+
+1. **Ingreso a SGU:** Entrar a la Intranet institucional → *Herramientas Positiva* → **Sistema de Gestión de Usuarios (SGU)** (`https://aranda.positiva.gov.co/SGU/`) → *Nueva Solicitud* (con cédula y clave del equipo).
+2. **Tipo de solicitud:**
+   - **Tableros GIMI:** seleccionar únicamente los tableros con injerencia directa del cargo. Si el tablero es específico de una gerencia y no aparece en la lista, especificar nombre, gerencia y enlace en la descripción.
+   - **Herramientas GCP:** seleccionar el perfil requerido (*Analista de inteligencia de datos, Creador de trabajos de BigQuery, Gobierno de datos, Supervisor de BigQuery, Ingeniero de datos senior* o *Arquitecto de datos*) e indicar el proyecto.
+3. **Aprobación y activación (48 horas):** Una vez aprobada la solicitud (**2 aprobaciones**), llega un correo para crear la contraseña. El enlace tiene **vigencia de 48 horas** (si se presenta bloqueo, reportar por Aranda).
+4. **Configuración e ingreso:** Crear el perfil institucional en **Google Chrome** e ingresar por **GIMI** (tableros) o `https://console.cloud.google.com/` (organización `positiva.gov.co`).
+5. **Acompañamiento y soporte:** Oficina de Estrategia y Desarrollo — `jesica.nino@positiva.gov.co`.
