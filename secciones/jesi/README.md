@@ -50,7 +50,7 @@
 ## 3. Looker Pro y Portal GIMI
 | Campo | Detalle gerencial |
 |---|---|
-| **1. Producto o servicio** | Looker Studio Pro (hoy *Data Studio Pro*) y Portal GIMI *(Gestión de Gobierno, Inteligencia y Métricas de Información)* |
+| **1. Producto o servicio** | Looker Pro y Portal GIMI *(Gestión de Gobierno, Inteligencia y Métricas de Información)* |
 | **2. Descripción** | *En palabras simples: el tablero de control del negocio, con el último corte disponible de cada modelo.* **Looker Pro** es la plataforma corporativa de visualización y **GIMI** (articulado con el programa de Gobierno de Datos) es el portal institucional en *Herramientas Positiva* donde se publican los tableros transversales de la Compañía. |
 | **3. Utilidad** | Ofrece un único punto de entrada seguro y organizado para consultar **12 tableros corporativos activos** (cifras Fasecolda, control corporativo, MUSA, Informe Estadístico ATEL, ChatBot, Cartera RL, SIARP - Operador Logístico, SCG - Afiliaciones, Rutas de atención, Call Center médica y Tutelas), eliminando reportes manuales y enlaces dispersos. |
 | **4. Periodicidad** | Disponible 24/7 · Actualización diaria o según cada tablero |
