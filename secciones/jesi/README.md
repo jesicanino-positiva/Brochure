@@ -36,7 +36,7 @@
 | Campo | Detalle gerencial |
 |---|---|
 | **1. Producto o servicio** | BigQuery |
-| **2. Descripción** | *En palabras simples: una calculadora gigante, como un Excel sin límites capaz de cruzar millones de registros en segundos.* Consolida **93 conjuntos de datos** y **aproximadamente 2.900 tablas de información organizadas**. |
+| **2. Descripción** | *En palabras simples: una calculadora gigante, como un Excel sin límites capaz de cruzar millones de registros en segundos.* Consolida **93 conjuntos de datos** y **más de 1.400 tablas de información organizadas**. |
 | **3. Utilidad** | Integra toda la operación aseguradora en una única fuente de verdad, limpia y gobernada, respaldando los **4 procesos diarios** y **17 modelos mensuales oficiales** (100% de cumplimiento en corte). |
 | **4. Periodicidad** | Diaria (4 procesos automáticos) · Mensual (17 modelos corporativos) |
 | **5. Qué datos se utilizan** | Seguros, afiliaciones, siniestros ATEL, fraude, cuentas médicas, riesgos, inversiones y experiencia del cliente. |

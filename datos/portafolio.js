@@ -159,7 +159,7 @@ window.PORTAFOLIO_POSITIVA = [
     grupo: "jesi",
     responsable: "Jesi",
     producto: "BigQuery",
-    descripcion: "En palabras simples: una calculadora gigante, como un Excel sin límites capaz de cruzar millones de registros en segundos sobre aproximadamente 2.900 tablas organizadas.",
+    descripcion: "En palabras simples: una calculadora gigante, como un Excel sin límites capaz de cruzar millones de registros en segundos sobre más de 1.400 tablas organizadas.",
     utilidad: "Integra toda la operación aseguradora en una única fuente de verdad, limpia y gobernada, respaldando los 4 procesos diarios y los 17 modelos mensuales oficiales (100% de cumplimiento en corte).",
     periodicidad: "Diaria (4 procesos automáticos) · Mensual (17 modelos corporativos)",
     datos: "93 conjuntos de datos activos: seguros, afiliaciones, siniestros ATEL, fraude, cuentas médicas, riesgos, inversiones y experiencia del cliente.",
