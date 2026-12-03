@@ -22,14 +22,15 @@ window.PORTAFOLIO_POSITIVA = [
     id: "fraude",
     grupo: "salin",
     responsable: "Salin",
-    producto: "Fraude",
-    descripcion: "Modelo analítico y tablero de alertas tempranas para la detección y prevención de fraude.",
-    utilidad: "Permite priorizar investigaciones, mitigar pérdidas económicas y fortalecer el control preventivo.",
-    periodicidad: "Por definir (ej. Diaria / Semanal)",
-    datos: "Por completar — Siniestros, reclamaciones, prestadores y alertas históricas.",
-    usuarios: "Por completar — Gerencias de control, riesgos y operaciones.",
-    imagen: "./secciones/salin/imagenes/fraude_tablero.png",
-    ficha: "./secciones/salin/README.md"
+    producto: "Proyecto de Fraude · Visión 360",
+    descripcion: "Solución de analítica avanzada que articula dos rutas complementarias sobre el ciclo del siniestro (Afiliación, Siniestros, Incapacidades y Medicamentos): un Modelo de Anomalías con Machine Learning (predicción de origen, CIE-10 y PCL) y un Modelo de Reglas Funcionales trazables (consultas de tablero y reglas 1A, 1B, 2A, 3, 4 y 5), más estudios exploratorios focalizados.",
+    utilidad: "Convierte grandes volúmenes transaccionales en una lista corta, priorizada y justificada de alertas para la Oficina de Fraude, protegiendo los recursos financieros ante pagos atípicos de incapacidades o medicamentos y orientando controles preventivos en afiliación y radicación.",
+    periodicidad: "Por corte actualizado (corte 2026 en reglas y estudios focalizados; operación continua en repositorio y tablero de anomalías)",
+    datos: "SIARP y FURAT: afiliaciones (variaciones de IBC, profesión vs. salario, cercanía al siniestro), siniestros (origen, diagnóstico CIE-10, PCL), prestaciones económicas (incapacidades pagadas excluyendo tutelas) y prestaciones asistenciales (medicamentos e IPS).",
+    usuarios: "Oficina de Fraude, Vicepresidencias, Gerencia Médica, Operaciones ARL y áreas de Control y Riesgos.",
+    imagen: "./secciones/salin/imagenes/fraude_tablero.svg",
+    ficha: "./secciones/salin/README.md",
+    guia: "./secciones/salin/fraude-vision360.html"
   },
   {
     id: "agentes",

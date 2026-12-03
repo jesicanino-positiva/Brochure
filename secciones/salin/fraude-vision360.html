@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proyecto de Fraude · Visión 360 · Guía para directivos — Positiva Compañía de Seguros</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../docs/marca/positiva_brand.css">
+<style>
+  :root{
+    --naranja: var(--positiva-orange, #FF7500);
+    --naranja-oscuro: var(--positiva-orange-900, #FF4500);
+    --naranja-suave: #FFF3E8;
+    --naranja-borde: var(--positiva-orange-100, #FF9500);
+    --azul: var(--positiva-navy, #003145);
+    --azul-2: var(--positiva-slate-700, #224459);
+    --azul-3: var(--positiva-slate-500, #496271);
+    --azul-suave: var(--positiva-slate-50, #EDEFF2);
+    --texto: var(--positiva-slate-900, #1B3B51);
+    --texto-2: var(--positiva-slate-500, #496271);
+    --linea: var(--positiva-slate-100, #E1E5EA);
+    --fondo: var(--positiva-slate-50, #EDEFF2);
+    --blanco: var(--positiva-white, #FFFFFF);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--font-corporate, "Montserrat", Arial, sans-serif);color:var(--texto);background:var(--fondo);line-height:1.6;font-size:16px}
+  a{color:var(--azul-2)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+  /* Navegación institucional */
+  nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:3px solid var(--naranja)}
+  nav .wrap{display:flex;align-items:center;gap:16px;height:60px;overflow-x:auto;white-space:nowrap}
+  nav .volver{display:inline-flex;align-items:center;gap:6px;background:var(--azul-suave);color:var(--azul);font-weight:700;font-size:12.5px;padding:6px 12px;border-radius:6px;text-decoration:none;border:1px solid var(--linea)}
+  nav .volver:hover{background:var(--naranja);color:var(--blanco);border-color:var(--naranja)}
+  nav .marca{font-weight:800;color:var(--azul);margin-right:auto;font-size:15.5px;display:flex;align-items:center;gap:8px}
+  nav .marca-pill{background:var(--naranja);color:#fff;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;letter-spacing:.04em}
+  nav .marca span{color:var(--naranja)}
+  nav a{text-decoration:none;color:var(--texto-2);font-size:13px;font-weight:600}
+  nav a:hover{color:var(--naranja)}
+
+  /* Portada (tintas planas según Manual de Marca V04 MIS_4_1_3_MA06) */
+  header.hero{background:var(--azul);color:#fff;padding:60px 0 52px;position:relative;overflow:hidden;border-bottom:4px solid var(--naranja)}
+  header.hero::after{content:"";position:absolute;right:-140px;top:-140px;width:400px;height:400px;border-radius:50%;background:var(--naranja)}
+  header.hero::before{content:"";position:absolute;right:130px;bottom:-60px;width:160px;height:160px;border-radius:50%;border:2px solid rgba(255,255,255,.3)}
+  .hero .wrap{position:relative;z-index:1}
+  .etiqueta{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--naranja);color:#fff;padding:5px 12px;border-radius:999px;margin-bottom:16px}
+  .hero h1{color:#fff;font-size:clamp(28px,4.2vw,46px);font-weight:800;line-height:1.12;margin:0 0 14px;max-width:760px}
+  .hero h1 span{color:var(--naranja)}
+  .hero p{font-size:17.5px;max-width:680px;margin:0;color:var(--positiva-slate-100, #E1E5EA)}
+
+  /* Franja ejecutiva de KPIs */
+  .kpi-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:28px;margin-bottom:8px}
+
+  section{padding:60px 0;border-bottom:1px solid var(--linea)}
+  section:nth-of-type(even){background:var(--blanco)}
+  h2{font-size:28px;color:var(--azul);margin:0 0 8px;font-weight:800}
+  .sub{color:var(--texto-2);font-size:16.5px;margin:0 0 32px;max-width:780px}
+  h3{color:var(--azul);font-size:18px;margin:0 0 8px;font-weight:700}
+  .kicker{color:var(--naranja);font-weight:700;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+
+  .grid{display:grid;gap:20px}
+  .g2{grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr))}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .card{background:var(--blanco);border:1px solid var(--linea);border-top:4px solid var(--naranja);border-radius:12px;padding:22px;box-shadow:var(--shadow-card)}
+  section:nth-of-type(even) .card{background:var(--fondo)}
+  .card--navy{border-top-color:var(--azul)}
+  .card p{margin:0;color:var(--texto-2);font-size:15px}
+  .card ul{margin:8px 0 0;padding-left:18px;color:var(--texto-2);font-size:15px}
+  .card li{margin:5px 0}
+  .card li b{color:var(--texto)}
+
+  .destacado{background:var(--naranja-suave);border-left:4px solid var(--naranja);border-radius:8px;padding:18px 22px;margin:28px 0 0;font-size:15.5px}
+  .destacado strong{color:var(--azul)}
+
+  /* Objetivo */
+  .objetivo{background:var(--azul);color:#fff;border-radius:14px;padding:30px 32px;margin-bottom:28px;border-left:6px solid var(--naranja)}
+  .objetivo .kicker{color:var(--naranja)}
+  .objetivo p{font-size:19.5px;line-height:1.48;margin:0}
+  .obj-lista{counter-reset:o;list-style:none;padding:0;margin:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr))}
+  .obj-lista li{counter-increment:o;background:var(--blanco);border:1px solid var(--linea);border-radius:10px;padding:16px 18px 16px 60px;position:relative;font-size:15px}
+  .obj-lista li::before{content:counter(o);position:absolute;left:16px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--naranja);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+
+  /* Dos Rutas */
+  .rutas{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  @media (max-width:820px){.rutas{grid-template-columns:1fr}}
+  .ruta{border-radius:14px;padding:26px;border:1px solid var(--linea);background:var(--blanco);box-shadow:var(--shadow-card)}
+  section:nth-of-type(even) .ruta{background:var(--fondo)}
+  .ruta.r1{border-top:5px solid var(--azul)}
+  .ruta.r2{border-top:5px solid var(--naranja)}
+  .ruta .num{font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--naranja)}
+  .ruta.r1 .num{color:var(--azul)}
+  .ruta h3{font-size:22px;margin:4px 0 8px}
+  .ruta p{margin:0;color:var(--texto-2);font-size:15px}
+  .ruta dl{margin:16px 0 0;display:grid;grid-template-columns:120px 1fr;gap:10px 14px;font-size:14.5px;border-top:1px solid var(--linea);padding-top:14px}
+  .ruta dt{font-weight:700;color:var(--azul)}
+  .ruta dd{margin:0;color:var(--texto-2)}
+  .estado{display:inline-block;font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px;background:var(--azul);color:#fff}
+
+  /* Flujo 7 módulos Visión 360 */
+  .flujo{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:12px;counter-reset:f}
+  @media (max-width:860px){.flujo{grid-template-columns:1fr}}
+  .flujo .paso{background:var(--blanco);border:1px solid var(--linea);border-top:4px solid var(--azul);border-radius:12px;padding:18px 16px;position:relative;box-shadow:var(--shadow-card)}
+  section:nth-of-type(even) .flujo .paso{background:var(--fondo)}
+  .flujo .paso::before{counter-increment:f;content:counter(f);display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--azul);color:#fff;font-weight:800;font-size:13.5px;margin-bottom:10px}
+  .flujo .paso.humano{background:var(--naranja-suave);border-color:var(--naranja-borde);border-top:4px solid var(--naranja);grid-column:span 2}
+  @media (max-width:860px){.flujo .paso.humano{grid-column:span 1}}
+  .flujo .paso.humano::before{background:var(--naranja)}
+  .flujo h3{font-size:16px;margin-bottom:4px}
+  .flujo p{margin:0;font-size:14px;color:var(--texto-2)}
+
+  /* Tarjetas de Consultas y Reglas */
+  .regla-card{background:var(--blanco);border:1px solid var(--linea);border-radius:12px;padding:18px 20px;box-shadow:var(--shadow-card)}
+  section:nth-of-type(even) .regla-card{background:var(--fondo)}
+  .regla-card .cod{display:inline-block;font-weight:800;font-size:12px;background:var(--naranja);color:#fff;padding:4px 10px;border-radius:999px;margin-bottom:8px;letter-spacing:.03em}
+  .regla-card .cod.az{background:var(--azul)}
+  .regla-card h3{font-size:16.5px;margin-bottom:6px}
+  .regla-card p{margin:0;color:var(--texto-2);font-size:14.5px}
+  .regla-card .nota{margin-top:8px;font-size:12.5px;color:var(--azul-2);font-weight:600;background:var(--azul-suave);padding:6px 10px;border-radius:6px}
+  .sub-tit{margin:36px 0 14px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .sub-tit h3{margin:0;font-size:20px}
+  .sub-tit span{color:var(--texto-2);font-size:14px}
+  .tag{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:10px;background:var(--azul-suave);color:var(--texto-2);margin-left:6px;border:1px solid var(--linea)}
+
+  /* Preguntas / Utilidad */
+  .pregunta{display:flex;gap:14px;align-items:flex-start}
+  .pregunta .ico{flex:0 0 40px;height:40px;border-radius:10px;background:var(--naranja);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:18px}
+  .pregunta h3{font-size:17px;margin-bottom:4px}
+
+  /* Pasos */
+  .pasos{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+  .pasos li{display:grid;grid-template-columns:54px 1fr;gap:16px;align-items:start;background:var(--blanco);border:1px solid var(--linea);border-radius:12px;padding:18px;box-shadow:var(--shadow-card)}
+  .pasos .n{width:44px;height:44px;border-radius:50%;background:var(--azul);color:#fff;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center}
+  .pasos h3{margin-bottom:4px;font-size:17.5px}
+  .pasos p{margin:0;color:var(--texto-2);font-size:15px}
+
+  /* Reglas de lectura */
+  .regla{display:flex;gap:14px;border-top:1px solid var(--linea)}
+  .regla .marca{flex:0 0 6px;border-radius:3px;background:var(--naranja)}
+
+  /* Glosario */
+  details{background:var(--blanco);border:1px solid var(--linea);border-radius:10px;margin-bottom:10px}
+  summary{cursor:pointer;padding:14px 18px;font-weight:700;color:var(--azul);list-style:none;display:flex;justify-content:space-between;gap:12px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--naranja);font-size:20px;line-height:1;font-weight:800}
+  details[open] summary::after{content:"–"}
+  details .cuerpo{padding:0 18px 16px;color:var(--texto-2);font-size:15px}
+
+  footer{background:var(--azul);color:var(--positiva-slate-200, #B3C0C9);padding:32px 0;font-size:13.5px;border-top:4px solid var(--naranja)}
+  footer b{color:#fff}
+
+  @media print {
+    nav, .positiva-vigilado { display: none !important; }
+    body { background: #fff; }
+    .card, .ruta, .regla-card, .pasos li { break-inside: avoid; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="positiva-vigilado">Vigilado Superintendencia Financiera de Colombia</div>
+
+<nav aria-label="Secciones">
+  <div class="wrap">
+    <a class="volver" href="../../index.html" title="Volver al Resumen Gerencial para Vicepresidentes">← Portafolio VPs</a>
+    <div class="marca">
+      <span class="marca-pill">POSITIVA</span>
+      <div>Fraude · <span>Visión 360</span></div>
+    </div>
+    <a href="#que-es">Qué es</a>
+    <a href="#objetivo">Objetivo</a>
+    <a href="#rutas">Las dos rutas</a>
+    <a href="#anomalias">Modelo de anomalías</a>
+    <a href="#reglas">Modelo de reglas</a>
+    <a href="#estudios">Estudios</a>
+    <a href="#utilidad">Utilidad</a>
+    <a href="#uso">Cómo usarlo</a>
+    <a href="#glosario">Definiciones</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="etiqueta">Proyecto de Fraude · Visión 360 · Responsable: Salin</div>
+    <h1>Detección de posibles irregularidades en el <span>ciclo del siniestro</span></h1>
+    <p>Dos rutas complementarias para encontrar casos que merecen revisión: un modelo de anomalías que detecta lo atípico y un modelo de reglas que aplica criterios definidos por los expertos de la compañía.</p>
+  </div>
+</header>
+
+<!-- QUÉ ES -->
+<section id="que-es">
+  <div class="wrap">
+    <div class="kicker">El producto</div>
+    <h2>¿Qué es el proyecto de Fraude?</h2>
+    <p class="sub">Es una solución de analítica que revisa la información de afiliaciones, siniestros, incapacidades y medicamentos para señalar los casos con patrones inusuales o inconsistentes. Su resultado es una lista priorizada de alertas para la Oficina de Fraude.</p>
+
+    <div class="kpi-strip" aria-label="Indicadores clave del sistema de detección de fraude">
+      <article class="positiva-kpi">
+        <div class="positiva-kpi__label">Rutas Analíticas</div>
+        <div class="positiva-kpi__value">2</div>
+        <div class="positiva-kpi__meta">Modelo de anomalías (ML) + Modelo de reglas</div>
+      </article>
+      <article class="positiva-kpi positiva-kpi--secondary">
+        <div class="positiva-kpi__label">Cobertura del Ciclo (SIARP)</div>
+        <div class="positiva-kpi__value">4</div>
+        <div class="positiva-kpi__meta">Afiliación, Siniestros, Incapacidades y Medicamentos</div>
+      </article>
+      <article class="positiva-kpi">
+        <div class="positiva-kpi__label">Criterios y Reglas</div>
+        <div class="positiva-kpi__value">13</div>
+        <div class="positiva-kpi__meta">7 consultas de tablero + 6 reglas funcionales (1A–5)</div>
+      </article>
+      <article class="positiva-kpi positiva-kpi--secondary">
+        <div class="positiva-kpi__label">Estudios Focalizados</div>
+        <div class="positiva-kpi__value">2</div>
+        <div class="positiva-kpi__meta">Accidentes deportivos y sector minería (2026)</div>
+      </article>
+    </div>
+
+    <div class="grid g3" style="margin-top:24px">
+      <div class="card card--navy"><div class="kicker">Ruta 1</div><h3>Modelo de anomalías</h3>
+        <p>Busca comportamientos que se salen de lo normal en cada proceso del ciclo del siniestro, sin necesidad de saber de antemano cómo luce el fraude.</p></div>
+      <div class="card"><div class="kicker">Ruta 2</div><h3>Modelo de reglas</h3>
+        <p>Aplica criterios funcionales explícitos, definidos con el área de Fraude, que identifican patrones conocidos de radicación, IBC, afiliación y medicamentos.</p></div>
+      <div class="card card--navy"><div class="kicker">Complemento</div><h3>Estudios exploratorios</h3>
+        <p>Análisis puntuales sobre poblaciones específicas (accidentes deportivos e incapacidades en minería) para priorizar casos.</p></div>
+    </div>
+
+    <div class="destacado">
+      <strong>Mensaje clave:</strong> una alerta no es un fraude confirmado. Es una señal para priorizar la revisión. La Oficina de Fraude valida cada caso antes de cualquier acción.
+    </div>
+  </div>
+</section>
+
+<!-- OBJETIVO -->
+<section id="objetivo">
+  <div class="wrap">
+    <div class="objetivo">
+      <div class="kicker">Objetivo</div>
+      <p>Diseñar e implementar un modelo de analítica avanzada que identifique patrones, anomalías e inconsistencias en el ciclo de vida del siniestro laboral, para detectar y prevenir activamente intentos de fraude, proteger los recursos de la administradora y asegurar la integridad del sistema.</p>
+    </div>
+    <h3 style="margin-bottom:16px">Objetivos específicos</h3>
+    <ol class="obj-lista">
+      <li>Detectar anomalías en los procesos de afiliación, siniestros, prestaciones económicas (incapacidades) y prestaciones asistenciales (medicamentos).</li>
+      <li>Aplicar reglas funcionales trazables sobre patrones conocidos de posible irregularidad.</li>
+      <li>Centralizar todas las alertas en un repositorio único y visualizarlas en un tablero de gestión.</li>
+      <li>Priorizar los casos para que la Oficina de Fraude concentre su capacidad de investigación donde el riesgo es mayor.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- RUTAS -->
+<section id="rutas">
+  <div class="wrap">
+    <div class="kicker">Dos rutas</div>
+    <h2>¿Por qué dos modelos?</h2>
+    <p class="sub">Cada ruta ve lo que la otra no ve. Las reglas capturan lo que la compañía ya sabe que es sospechoso; las anomalías descubren lo inusual que todavía no tiene una regla.</p>
+
+    <div class="rutas">
+      <div class="ruta r1">
+        <div class="num">Ruta 1</div>
+        <h3>Modelo de anomalías</h3>
+        <p>Analítica avanzada que aprende el comportamiento habitual de cada proceso y alerta lo que se aparta de él.</p>
+        <dl>
+          <dt>Pregunta</dt><dd>¿Qué casos se comportan distinto al resto?</dd>
+          <dt>Cómo detecta</dt><dd>Modelos de anomalías por proceso y un modelo de machine learning que predice origen, diagnóstico y PCL.</dd>
+          <dt>Fortaleza</dt><dd>Encuentra patrones nuevos o no documentados.</dd>
+          <dt>Salida</dt><dd>Alertas por proceso en un repositorio centralizado y un tablero de mando.</dd>
+          <dt>Estado</dt><dd><span class="estado v">Implementado · operando</span></dd>
+        </dl>
+      </div>
+      <div class="ruta r2">
+        <div class="num">Ruta 2</div>
+        <h3>Modelo de reglas</h3>
+        <p>Consultas y reglas funcionales con criterios explícitos, construidas con la Oficina de Fraude.</p>
+        <dl>
+          <dt>Pregunta</dt><dd>¿Qué casos cumplen un patrón conocido de posible irregularidad?</dd>
+          <dt>Cómo detecta</dt><dd>Consultas del tablero de anomalías y seis reglas funcionales (1A, 1B, 2A, 3, 4 y 5).</dd>
+          <dt>Fortaleza</dt><dd>Criterios trazables y fáciles de explicar.</dd>
+          <dt>Salida</dt><dd>Casos marcados por cada regla, entregados en Excel.</dd>
+          <dt>Estado</dt><dd><span class="estado v">Actualizado · corte 2026</span></dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RUTA 1 -->
+<section id="anomalias">
+  <div class="wrap">
+    <div class="kicker">Ruta 1 · Modelo de anomalías</div>
+    <h2>Visión 360 del ciclo del siniestro</h2>
+    <p class="sub">Cada proceso tiene su propio módulo de detección. Todas las alertas llegan a un almacenamiento único y se visualizan en un tablero. La fuente de información es SIARP.</p>
+
+    <div class="flujo f7">
+      <div class="paso"><h3>Afiliación</h3><p>Alertas sobre afiliaciones: cambios abruptos en el IBC reportado y relación entre profesión y salario.</p></div>
+      <div class="paso"><h3>Siniestros</h3><p>Alertas por tipo de accidente o enfermedad frente al cargo u ocupación, e incrementos injustificados de salario.</p></div>
+      <div class="paso"><h3>Analítica avanzada</h3><p>Modelo de machine learning que predice el origen, el diagnóstico y la PCL para contrastarlos con lo registrado.</p></div>
+      <div class="paso"><h3>Incapacidades</h3><p>Prestaciones económicas: incapacidades sin asistencia médica y radicaciones masivas de desvinculados en un mismo día.</p></div>
+      <div class="paso"><h3>Medicamentos</h3><p>Prestaciones asistenciales: medicamentos no asociados al diagnóstico ni a su severidad.</p></div>
+      <div class="paso"><h3>Almacenamiento</h3><p>Repositorio centralizado donde se consolidan las alertas de todos los módulos.</p></div>
+      <div class="paso humano"><h3>Visualización · Tablero de Mando</h3><p>Tablero gerencial y operativo para gestionar, cruzar y hacer seguimiento a las alertas de presunto fraude priorizadas para la Oficina de Fraude.</p></div>
+    </div>
+
+    <h3 style="margin:40px 0 14px">Entregables de la solución</h3>
+    <div class="grid g2">
+      <div class="card"><div class="kicker">A</div><h3>Módulos de detección de anomalías</h3><p>Uno por proceso: afiliación, siniestros, prestaciones económicas y prestaciones asistenciales.</p></div>
+      <div class="card"><div class="kicker">B</div><h3>Modelo predictivo de clasificación de siniestros</h3><p>Predice origen, diagnóstico y PCL para detectar calificaciones que no corresponden con el patrón esperado.</p></div>
+      <div class="card"><div class="kicker">C</div><h3>Repositorio centralizado de alertas</h3><p>Una sola fuente con todas las alertas, su proceso de origen y su motivo.</p></div>
+      <div class="card"><div class="kicker">D</div><h3>Tablero de mando</h3><p>Visualización para gestionar y hacer seguimiento a las alertas de presunto fraude.</p></div>
+    </div>
+
+    <h3 style="margin:40px 0 14px">Fases siguientes</h3>
+    <div class="grid g2">
+      <div class="card card--navy"><h3>Afiliaciones</h3><ul>
+        <li>Empresas tercerizadoras con empleados que presentan variaciones abruptas en el IBC.</li>
+        <li>Empresas irregulares.</li></ul></div>
+      <div class="card card--navy"><h3>Siniestros</h3><ul>
+        <li>Afiliados nuevos con siniestro en los días siguientes a la afiliación.</li>
+        <li>Enfermedades inactivas por más de un año que vuelven a demandar prestación asistencial (excepto pensionados).</li>
+        <li>Siniestros extemporáneos (más de 2 días hábiles) con prestaciones económicas o asistenciales.</li></ul></div>
+      <div class="card card--navy"><h3>Incapacidades</h3><ul>
+        <li>Incapacidades que crecen en el tiempo sin que el diagnóstico lo justifique.</li>
+        <li>Desvinculados o independientes con incapacidad dentro del periodo de cotización.</li>
+        <li>Radicaciones acumuladas de 90 días o más en un mismo día, sin pago por tutela.</li>
+        <li>Primeras incapacidades pagadas sin tutela más de 120 días después del accidente.</li></ul></div>
+      <div class="card card--navy"><h3>Medicamentos y diagnósticos</h3><ul>
+        <li>IA generativa para validar historias clínicas frente a los medicamentos formulados.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- RUTA 2 -->
+<section id="reglas">
+  <div class="wrap">
+    <div class="kicker">Ruta 2 · Modelo de reglas</div>
+    <h2>Criterios explícitos, resultados trazables</h2>
+    <p class="sub">En el cierre de 2026 se revisaron las consultas existentes, se actualizó el corte, se reconstruyeron las reglas 1A, 1B, 2A y 3, y se conservaron los criterios originales de las reglas 4 y 5.</p>
+
+    <div class="sub-tit"><h3>Consultas del tablero de anomalías</h3><span>Se conservó la numeración original; no se agregaron reglas nuevas.</span></div>
+    <div class="grid g3">
+      <div class="regla-card"><span class="cod az">SIN · R1</span><h3>Siniestros</h3><p>Accidentes no marcados como propios del trabajo.</p></div>
+      <div class="regla-card"><span class="cod az">SIN · R2</span><h3>Siniestros</h3><p>Accidentes laborales de empresas cuyo documento es distinto de NIT.</p></div>
+      <div class="regla-card"><span class="cod az">SIN · R4</span><h3>Siniestros</h3><p>Accidentes laborales de empresa con NIT y trabajador con documento distinto de cédula.</p></div>
+      <div class="regla-card"><span class="cod az">SIN · R5</span><h3>Siniestros</h3><p>Accidente fuera de la labor habitual, con aportante NIT y trabajador con cédula.</p></div>
+      <div class="regla-card"><span class="cod az">IT · R1</span><h3>Incapacidades</h3><p>Solicitante distinto de E/T y empresa con NIT.</p></div>
+      <div class="regla-card"><span class="cod az">IT · R2</span><h3>Incapacidades <span class="tag">Sin registros 2026</span></h3><p>Solicitante empleador, empresa con NIT y pago sin tipo de cuenta.</p></div>
+      <div class="regla-card"><span class="cod az">MED · R1</span><h3>Medicamentos <span class="tag">Sin registros 2026</span></h3><p>Autorizador que no es de primer nivel, servicio no pendiente y solicitud anulada.</p></div>
+    </div>
+
+    <div class="sub-tit"><h3>Reglas funcionales</h3><span>Patrones de radicación, duración, IBC, afiliación y medicamentos.</span></div>
+    <div class="grid g3">
+      <div class="regla-card"><span class="cod">Regla 1A</span><h3>Incapacidad tras más de un año</h3>
+        <p>Más de un año desde la incapacidad anterior, más de 120 días sumados en la solicitud y solicitante diferente del empleador.</p>
+        <div class="nota">Usa acumulación por solicitud, no por incapacidad individual.</div></div>
+      <div class="regla-card"><span class="cod">Regla 1B</span><h3>Incapacidad tras más de seis meses</h3>
+        <p>Más de seis meses desde la radicación pagada anterior, más de 120 días de incapacidad en la misma solicitud pagada y solicitante no empleador.</p></div>
+      <div class="regla-card"><span class="cod">Regla 2A</span><h3>90 días o más en una fecha</h3>
+        <p>Un trabajador registra en una misma fecha una o más incapacidades pagadas que suman 90 días o más.</p></div>
+      <div class="regla-card"><span class="cod">Regla 3</span><h3>Incremento del IBC de 300 % o más</h3>
+        <p>En incapacidades pagadas, compara el IBC más reciente con el valor anterior del mismo trabajador, empleador y siniestro, en una ventana de 180 días.</p>
+        <div class="nota">El IBC es una señal sustituta, no un salario validado.</div></div>
+      <div class="regla-card"><span class="cod">Regla 4</span><h3>Afiliación cercana al siniestro</h3>
+        <p>Diferencia de días entre la fecha del siniestro reportado y la fecha de afiliación.</p></div>
+      <div class="regla-card"><span class="cod">Regla 5</span><h3>Medicamentos de alto valor</h3>
+        <p>Reclamaciones de medicamentos con valor representativo para la compañía.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ESTUDIOS -->
+<section id="estudios">
+  <div class="wrap">
+    <div class="kicker">Complemento</div>
+    <h2>Estudios exploratorios</h2>
+    <p class="sub">Análisis específicos para priorizar casos en poblaciones puntuales. Complementan las dos rutas, pero no hacen parte de las reglas funcionales.</p>
+
+    <div class="grid g2">
+      <div class="card">
+        <div class="kicker">Agosto 2026</div>
+        <h3>Accidentes de origen deportivo</h3>
+        <ul>
+          <li><b>Universo:</b> accidentes deportivos de enero a julio de 2026.</li>
+          <li><b>Método:</b> FURAT y siniestros con reglas heurísticas e Isolation Forest (detección de anomalías).</li>
+          <li><b>Salida:</b> prioridad de riesgo bajo, medio, alto o muy alto, con el motivo de cada alerta.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kicker">Septiembre 2026</div>
+        <h3>Incapacidades en minería</h3>
+        <ul>
+          <li><b>Universo:</b> siniestros de siete empresas mineras con incapacidades efectivamente pagadas.</li>
+          <li><b>Método:</b> recurrencia, duración, diagnóstico, médico, IPS y agrupamiento (clustering).</li>
+          <li><b>Salida:</b> semáforo por persona y siniestro, con los factores que justifican la revisión.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- UTILIDAD -->
+<section id="utilidad">
+  <div class="wrap">
+    <div class="kicker">Utilidad para la dirección</div>
+    <h2>Qué gana la compañía</h2>
+    <p class="sub">El proyecto convierte grandes volúmenes de datos en una lista corta y justificada de casos para investigar.</p>
+
+    <div class="grid g2">
+      <div class="card pregunta"><div class="ico">$</div><div><h3>Protección de los recursos</h3><p>Identifica a tiempo pagos de incapacidades, prestaciones y medicamentos que no corresponden con el patrón esperado.</p></div></div>
+      <div class="card pregunta"><div class="ico">↕</div><div><h3>Investigación priorizada</h3><p>La Oficina de Fraude dedica su capacidad a los casos con más señales de riesgo, en lugar de revisar muestras al azar.</p></div></div>
+      <div class="card pregunta"><div class="ico">◎</div><div><h3>Visión de todo el ciclo</h3><p>Conecta afiliación, siniestro, incapacidades y medicamentos, de modo que las irregularidades que cruzan procesos se ven completas.</p></div></div>
+      <div class="card pregunta"><div class="ico">✓</div><div><h3>Criterios trazables</h3><p>Cada alerta tiene un motivo explícito, la regla o el módulo que la generó y un corte de datos identificado.</p></div></div>
+      <div class="card pregunta"><div class="ico">!</div><div><h3>Prevención, no solo detección</h3><p>Los patrones encontrados orientan controles en afiliación y radicación que evitan pagos indebidos futuros.</p></div></div>
+      <div class="card pregunta"><div class="ico">⚖</div><div><h3>Integridad del sistema</h3><p>Fortalece la confianza en la administradora frente a afiliados, empresas y entes de control.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- USO -->
+<section id="uso">
+  <div class="wrap">
+    <div class="kicker">Cómo usarlo</div>
+    <h2>De la alerta a la investigación</h2>
+    <p class="sub">Los resultados de ambas rutas se entregan en Excel a la Oficina de Fraude, que los valida antes de cualquier uso operativo.</p>
+
+    <ol class="pasos">
+      <li><div class="n">1</div><div><h3>Reciba el Excel de resultados</h3>
+        <p>La Oficina de Fraude recibe los casos marcados por el modelo de anomalías, las consultas, las reglas funcionales y los estudios, con el corte de datos correspondiente.</p></div></li>
+      <li><div class="n">2</div><div><h3>Priorice</h3>
+        <p>Empiece por los casos con más alertas simultáneas o con prioridad alta y muy alta en los estudios. Un caso señalado por ambas rutas merece atención primero.</p></div></li>
+      <li><div class="n">3</div><div><h3>Lea el motivo de la alerta</h3>
+        <p>Cada caso indica qué regla o módulo lo marcó y por qué. Eso define qué documentos revisar.</p></div></li>
+      <li><div class="n">4</div><div><h3>Valide e investigue</h3>
+        <p>El área de Fraude confirma o descarta la irregularidad con la evidencia del expediente. Solo esa validación habilita una acción.</p></div></li>
+      <li><div class="n">5</div><div><h3>Retroalimente los modelos</h3>
+        <p>Los casos confirmados y descartados ajustan los umbrales de las reglas y mejoran el modelo de anomalías.</p></div></li>
+    </ol>
+
+    <h3 style="margin:40px 0 14px">Reglas de lectura y límites</h3>
+    <div class="grid g2">
+      <div class="card regla"><div class="marca"></div><div><h3>Una alerta no es un fraude</h3><p>Ninguna de las rutas confirma fraude por sí sola. Señalan casos priorizados para revisión.</p></div></div>
+      <div class="card regla"><div class="marca"></div><div><h3>Validación antes de actuar</h3><p>Las alertas deben validarse con la Oficina de Fraude antes de usarlas en decisiones operativas.</p></div></div>
+      <div class="card regla"><div class="marca"></div><div><h3>El IBC no es el salario</h3><p>El ingreso base de cotización es una señal sustituta; un cambio abrupto no prueba un salario falso.</p></div></div>
+      <div class="card regla"><div class="marca"></div><div><h3>Las tutelas se excluyen</h3><p>Varias reglas de incapacidades descartan pagos ordenados por tutela, porque responden a decisión judicial.</p></div></div>
+      <div class="card regla"><div class="marca"></div><div><h3>Todo responde al corte</h3><p>Los resultados corresponden al corte de datos de 2026. Una consulta sin registros en el corte no significa que el riesgo haya desaparecido.</p></div></div>
+      <div class="card regla"><div class="marca"></div><div><h3>Depende de la calidad del dato</h3><p>Errores de captura en SIARP pueden generar alertas falsas o esconder casos reales.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- GLOSARIO -->
+<section id="glosario">
+  <div class="wrap">
+    <div class="kicker">Definiciones</div>
+    <h2>Términos clave</h2>
+    <p class="sub">Lo que conviene tener claro para leer los resultados.</p>
+
+    <details><summary>Anomalía</summary><div class="cuerpo">Caso cuyo comportamiento se aparta de forma significativa del patrón habitual de su proceso. No implica por sí mismo una irregularidad.</div></details>
+    <details><summary>Regla funcional</summary><div class="cuerpo">Criterio explícito, definido con el área de Fraude, que marca los casos que cumplen un patrón conocido de posible irregularidad.</div></details>
+    <details><summary>Isolation Forest</summary><div class="cuerpo">Técnica de machine learning para detectar anomalías: identifica los registros que se aíslan más fácilmente del resto porque son atípicos.</div></details>
+    <details><summary>Clustering (agrupamiento)</summary><div class="cuerpo">Técnica que agrupa casos parecidos entre sí para identificar grupos con comportamiento inusual.</div></details>
+    <details><summary>IBC</summary><div class="cuerpo">Ingreso base de cotización: el valor sobre el que se calculan los aportes y las prestaciones económicas.</div></details>
+    <details><summary>IT (incapacidad temporal)</summary><div class="cuerpo">Periodo en que el trabajador no puede laborar por el accidente o la enfermedad y recibe una prestación económica.</div></details>
+    <details><summary>Prestaciones económicas y asistenciales</summary><div class="cuerpo">Económicas: pagos en dinero, como las incapacidades. Asistenciales: servicios de salud, como consultas, procedimientos y medicamentos.</div></details>
+    <details><summary>Tutela</summary><div class="cuerpo">Acción judicial que puede ordenar el pago de una prestación. Los pagos por tutela se excluyen de varias reglas.</div></details>
+    <details><summary>NIT / CC</summary><div class="cuerpo">Tipos de documento: NIT (NI) identifica a la empresa; CC es la cédula de ciudadanía del trabajador.</div></details>
+    <details><summary>SIARP</summary><div class="cuerpo">Sistema de información de la compañía del que se toma la información de afiliaciones, siniestros y prestaciones.</div></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <b>Proyecto de Fraude · Visión 360</b> · Positiva Compañía de Seguros S.A.<br>
+    Ruta 1: modelo de anomalías · Ruta 2: modelo de reglas · Estudios exploratorios complementarios.<br>
+    Los resultados priorizan casos para revisión de la Oficina de Fraude; no constituyen fraude confirmado · Estándar visual <code>MIS_4_1_3_MA06</code> V04.
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('.tabs button').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-selected','false')});
+      document.querySelectorAll('.vista').forEach(function(v){v.classList.remove('activa')});
+      b.setAttribute('aria-selected','true');
+      document.getElementById(b.dataset.v).classList.add('activa');
+    });
+  });
+</script>
+</body>
+</html>

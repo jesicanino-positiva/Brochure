@@ -18,18 +18,18 @@
 
 ---
 
-## 2. Fraude
+## 2. Proyecto de Fraude · Visión 360
 | Campo | Detalle gerencial |
 |---|---|
-| **1. Producto o servicio** | Fraude |
-| **2. Descripción** | *(Describir qué es y qué información muestra en 2–3 líneas ejecutivas)* |
-| **3. Utilidad** | *(Qué decisiones de control, prevención o mitigación habilita)* |
-| **4. Periodicidad** | *(Tiempo real / Diaria / Semanal / Mensual / Trimestral)* |
-| **5. Qué datos se utilizan** | *(Principales fuentes, sistemas origen o tablas)* |
-| **6. Usuarios / Gerencias que lo utilizan** | *(Vicepresidencias, gerencias o equipos usuarios)* |
-| **7. Imagen del tablero** | Guardar en `./imagenes/fraude_tablero.png` |
+| **1. Producto o servicio** | Proyecto de Fraude · Visión 360 del ciclo del siniestro — [Abrir guía interactiva para directivos](./fraude-vision360.html) |
+| **2. Descripción** | Solución analítica con dos rutas complementarias sobre **Afiliación, Siniestros, Incapacidades y Medicamentos**: **Ruta 1 (Modelo de anomalías)** que detecta comportamientos atípicos por proceso y contrasta origen, diagnóstico y PCL con un modelo de Machine Learning en un repositorio y tablero centralizado; y **Ruta 2 (Modelo de reglas)** con 7 consultas del tablero (`SIN`, `IT`, `MED`) y 6 reglas funcionales explícitas (`1A, 1B, 2A, 3, 4 y 5`), complementadas con estudios exploratorios (*accidentes deportivos con Isolation Forest* e *incapacidades en minería con Clustering*). |
+| **3. Utilidad** | Protege los recursos de la administradora priorizando la capacidad investigativa de la **Oficina de Fraude** hacia los casos con mayores señales de riesgo y cruce entre procesos, con motivos trazables por alerta y exclusión de pagos por tutela. *(Una alerta prioriza la revisión; no constituye un fraude confirmado sin validación de la Oficina de Fraude).* |
+| **4. Periodicidad** | **Operación continua / Por corte actualizado** — Modelo de anomalías operando con repositorio centralizado y tablero de mando; modelo de reglas funcionales y estudios exploratorios actualizados a **corte 2026** (entrega en Excel trazable). |
+| **5. Qué datos se utilizan** | **SIARP** y **FURAT**: registros de afiliaciones (IBC, actividad, fechas de afiliación y tipos de documento NIT/CC), siniestros (origen, diagnóstico CIE-10, PCL, cargo/labor), prestaciones económicas (incapacidades temporales pagadas, duración acumulada y solicitante) y prestaciones asistenciales (medicamentos, IPS y autorizadores). |
+| **6. Usuarios / Gerencias que lo utilizan** | **Oficina de Fraude** (usuaria principal y responsable de validar e investigar cada alerta), Vicepresidencias, Gerencia Médica, Gerencia de Afiliaciones, Operaciones ARL y áreas de Control. |
+| **7. Imagen del tablero** | Vista esquemática en `./imagenes/fraude_tablero.svg` (o captura `./imagenes/fraude_tablero.png`) y guía interactiva en [`./fraude-vision360.html`](./fraude-vision360.html) |
 
-![Tablero Fraude](./imagenes/fraude_tablero.png)
+![Proyecto de Fraude · Visión 360](./imagenes/fraude_tablero.svg)
 
 ---
 

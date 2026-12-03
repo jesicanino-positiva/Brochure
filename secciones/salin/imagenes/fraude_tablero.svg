@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Montserrat, Arial, sans-serif">
+  <!-- Fondo general -->
+  <rect width="1280" height="720" fill="#EDEFF2"/>
+
+  <!-- Encabezado Institucional -->
+  <rect x="0" y="0" width="1280" height="68" fill="#003145"/>
+  <rect x="0" y="68" width="1280" height="4" fill="#FF7500"/>
+  <rect x="28" y="16" width="96" height="36" rx="6" fill="#FF7500"/>
+  <text x="76" y="40" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle">POSITIVA</text>
+  <text x="142" y="36" fill="#FFFFFF" font-size="20" font-weight="700">Proyecto de Fraude · Visión 360 del Ciclo del Siniestro</text>
+  <text x="142" y="54" fill="#B3C0C9" font-size="12" font-weight="600">Ruta 1: Modelo de Anomalías (ML) · Ruta 2: Modelo de Reglas · Estudios Focalizados · Fuente: SIARP</text>
+  <rect x="1014" y="18" width="238" height="32" rx="16" fill="#FF7500"/>
+  <text x="1133" y="38" fill="#FFFFFF" font-size="11" font-weight="700" text-anchor="middle">Validación Oficina de Fraude</text>
+
+  <!-- Flujo Superior Visión 360 (SIARP -> 4 Módulos + ML -> Repositorio -> Tablero/Excel) -->
+  <g transform="translate(28, 90)">
+    <rect x="0" y="0" width="164" height="86" rx="10" fill="#FFFFFF" stroke="#E1E5EA"/>
+    <rect x="0" y="0" width="164" height="4" rx="2" fill="#003145"/>
+    <text x="16" y="28" fill="#003145" font-size="13" font-weight="800">1. Afiliación</text>
+    <text x="16" y="48" fill="#496271" font-size="11" font-weight="600">Saltos abruptos IBC</text>
+    <text x="16" y="64" fill="#496271" font-size="11" font-weight="600">Profesión vs. salario</text>
+
+    <rect x="176" y="0" width="164" height="86" rx="10" fill="#FFFFFF" stroke="#E1E5EA"/>
+    <rect x="176" y="0" width="164" height="4" rx="2" fill="#003145"/>
+    <text x="192" y="28" fill="#003145" font-size="13" font-weight="800">2. Siniestros</text>
+    <text x="192" y="48" fill="#496271" font-size="11" font-weight="600">Evento vs. ocupación</text>
+    <text x="192" y="64" fill="#496271" font-size="11" font-weight="600">Afiliación reciente</text>
+
+    <rect x="352" y="0" width="176" height="86" rx="10" fill="#FFFFFF" stroke="#E1E5EA"/>
+    <rect x="352" y="0" width="176" height="4" rx="2" fill="#FF7500"/>
+    <text x="368" y="28" fill="#003145" font-size="13" font-weight="800">3. ML Predictivo</text>
+    <text x="368" y="48" fill="#496271" font-size="11" font-weight="600">Predice Origen, CIE-10</text>
+    <text x="368" y="64" fill="#496271" font-size="11" font-weight="600">y PCL vs. registrado</text>
+
+    <rect x="540" y="0" width="176" height="86" rx="10" fill="#FFFFFF" stroke="#E1E5EA"/>
+    <rect x="540" y="0" width="176" height="4" rx="2" fill="#003145"/>
+    <text x="556" y="28" fill="#003145" font-size="13" font-weight="800">4. Incapacidades</text>
+    <text x="556" y="48" fill="#496271" font-size="11" font-weight="600">IT sin asistencia médica</text>
+    <text x="556" y="64" fill="#496271" font-size="11" font-weight="600">Radicación ≥90 / 120 d</text>
+
+    <rect x="728" y="0" width="176" height="86" rx="10" fill="#FFFFFF" stroke="#E1E5EA"/>
+    <rect x="728" y="0" width="176" height="4" rx="2" fill="#003145"/>
+    <text x="744" y="28" fill="#003145" font-size="13" font-weight="800">5. Medicamentos</text>
+    <text x="744" y="48" fill="#496271" font-size="11" font-weight="600">No asociados a CIE-10</text>
+    <text x="744" y="64" fill="#496271" font-size="11" font-weight="600">Reclamos alto valor</text>
+
+    <text x="918" y="48" fill="#FF7500" font-size="22" font-weight="800" text-anchor="middle">→</text>
+
+    <rect x="932" y="0" width="292" height="86" rx="10" fill="#FFF3E8" stroke="#FF7500" stroke-width="1.5"/>
+    <rect x="932" y="0" width="292" height="4" rx="2" fill="#FF7500"/>
+    <text x="950" y="28" fill="#003145" font-size="13" font-weight="800">Repositorio y Tablero 360</text>
+    <text x="950" y="48" fill="#1B3B51" font-size="11" font-weight="600">Alertas priorizadas + Excel trazable</text>
+    <text x="950" y="64" fill="#FF7500" font-size="11" font-weight="700">Para investigación en Oficina de Fraude</text>
+  </g>
+
+  <!-- Bloque Izquierdo: Ruta 1 · Modelo de Anomalías -->
+  <g transform="translate(28, 196)">
+    <rect x="0" y="0" width="392" height="378" rx="12" fill="#FFFFFF" stroke="#E1E5EA"/>
+    <rect x="0" y="0" width="392" height="6" rx="3" fill="#003145"/>
+    <rect x="22" y="20" width="90" height="24" rx="12" fill="#EDEFF2"/>
+    <text x="67" y="36" fill="#003145" font-size="11" font-weight="800" text-anchor="middle">RUTA 1</text>
+    <rect x="224" y="20" width="146" height="24" rx="12" fill="#003145"/>
+    <text x="297" y="36" fill="#FFFFFF" font-size="10" font-weight="700" text-anchor="middle">Implementado · Operando</text>
+
+    <text x="22" y="70" fill="#003145" font-size="18" font-weight="800">Modelo de Anomalías</text>
+    <text x="22" y="90" fill="#627887" font-size="12" font-weight="600">¿Qué casos se comportan distinto al resto?</text>
+
+    <rect x="22" y="106" width="348" height="122" rx="8" fill="#EDEFF2"/>
+    <text x="36" y="126" fill="#003145" font-size="11" font-weight="800">4 ENTREGABLES EN OPERACIÓN</text>
+    <text x="36" y="146" fill="#1B3B51" font-size="11" font-weight="600">• A. Módulos de anomalías por proceso (SIARP)</text>
+    <text x="36" y="166" fill="#1B3B51" font-size="11" font-weight="600">• B. Modelo ML de clasificación (Origen, CIE-10, PCL)</text>
+    <text x="36" y="186" fill="#1B3B51" font-size="11" font-weight="600">• C. Repositorio centralizado único de alertas</text>
+    <text x="36" y="206" fill="#1B3B51" font-size="11" font-weight="600">• D. Tablero de mando de gestión de alertas</text>
+
+    <rect x="22" y="240" width="348" height="116" rx="8" fill="#FFF3E8"/>
+    <text x="36" y="260" fill="#FF7500" font-size="11" font-weight="800">EVOLUCIÓN Y FASES SIGUIENTES</text>
+    <text x="36" y="280" fill="#1B3B51" font-size="11" font-weight="600">• Empresas tercerizadoras e irregulares</text>
+    <text x="36" y="298" fill="#1B3B51" font-size="11" font-weight="600">• Siniestros inmediatos tras afiliación o extemporáneos</text>
+    <text x="36" y="316" fill="#1B3B51" font-size="11" font-weight="600">• IT acumuladas ≥90 d o primera IT &gt;120 d sin tutela</text>
+    <text x="36" y="334" fill="#1B3B51" font-size="11" font-weight="700">• IA Generativa: historia clínica vs. medicamentos</text>
+  </g>
+
+  <!-- Bloque Central: Ruta 2 · Modelo de Reglas -->
+  <g transform="translate(444, 196)">
+    <rect x="0" y="0" width="436" height="378" rx="12" fill="#FFFFFF" stroke="#E1E5EA"/>
+    <rect x="0" y="0" width="436" height="6" rx="3" fill="#FF7500"/>
+    <rect x="22" y="20" width="90" height="24" rx="12" fill="#FFF3E8"/>
+    <text x="67" y="36" fill="#FF7500" font-size="11" font-weight="800" text-anchor="middle">RUTA 2</text>
+    <rect x="268" y="20" width="146" height="24" rx="12" fill="#FF7500"/>
+    <text x="341" y="36" fill="#FFFFFF" font-size="10" font-weight="700" text-anchor="middle">Actualizado · Corte 2026</text>
+
+    <text x="22" y="70" fill="#003145" font-size="18" font-weight="800">Modelo de Reglas Funcionales</text>
+    <text x="22" y="90" fill="#627887" font-size="12" font-weight="600">Criterios explícitos acordados con Oficina de Fraude</text>
+
+    <!-- Consultas del tablero -->
+    <rect x="22" y="106" width="392" height="90" rx="8" fill="#EDEFF2"/>
+    <text x="36" y="126" fill="#003145" font-size="11" font-weight="800">7 CONSULTAS DEL TABLERO DE ANOMALÍAS</text>
+    <text x="36" y="146" fill="#1B3B51" font-size="11" font-weight="600">• Siniestros: SIN·R1, SIN·R2, SIN·R4, SIN·R5 (NIT/CC/labor)</text>
+    <text x="36" y="164" fill="#1B3B51" font-size="11" font-weight="600">• Incapacidades: IT·R1 (solicitante ≠ E/T), IT·R2</text>
+    <text x="36" y="182" fill="#1B3B51" font-size="11" font-weight="600">• Medicamentos: MED·R1 (autorizador y estado)</text>
+
+    <!-- 6 Reglas funcionales -->
+    <rect x="22" y="208" width="392" height="148" rx="8" fill="#FFF3E8"/>
+    <text x="36" y="228" fill="#FF7500" font-size="11" font-weight="800">6 REGLAS FUNCIONALES TRAZABLES (EXCEL)</text>
+    <text x="36" y="248" fill="#1B3B51" font-size="11" font-weight="700">• Regla 1A / 1B: IT tras &gt;1 año o &gt;6 meses (&gt;120 días acum.)</text>
+    <text x="36" y="268" fill="#1B3B51" font-size="11" font-weight="700">• Regla 2A: ≥90 días de IT pagadas en una misma fecha</text>
+    <text x="36" y="288" fill="#1B3B51" font-size="11" font-weight="700">• Regla 3: Incremento del IBC ≥300 % (ventana 180 días)</text>
+    <text x="36" y="308" fill="#1B3B51" font-size="11" font-weight="700">• Regla 4: Afiliación cercana a la fecha del siniestro</text>
+    <text x="36" y="328" fill="#1B3B51" font-size="11" font-weight="700">• Regla 5: Reclamaciones de medicamentos de alto valor</text>
+  </g>
+
+  <!-- Bloque Derecho: Estudios Exploratorios -->
+  <g transform="translate(896, 196)">
+    <rect x="0" y="0" width="356" height="378" rx="12" fill="#FFFFFF" stroke="#E1E5EA"/>
+    <rect x="0" y="0" width="356" height="6" rx="3" fill="#003145"/>
+    <rect x="22" y="20" width="120" height="24" rx="12" fill="#EDEFF2"/>
+    <text x="82" y="36" fill="#003145" font-size="11" font-weight="800" text-anchor="middle">COMPLEMENTO</text>
+
+    <text x="22" y="70" fill="#003145" font-size="18" font-weight="800">Estudios Exploratorios</text>
+    <text x="22" y="90" fill="#627887" font-size="12" font-weight="600">Priorización en segmentos específicos</text>
+
+    <rect x="22" y="106" width="312" height="118" rx="8" fill="#EDEFF2"/>
+    <text x="36" y="126" fill="#FF7500" font-size="11" font-weight="800">AGOSTO 2026 · ORIGEN DEPORTIVO</text>
+    <text x="36" y="146" fill="#1B3B51" font-size="11" font-weight="600">• Universo: accidentes deportivos (ene–jul 2026)</text>
+    <text x="36" y="166" fill="#1B3B51" font-size="11" font-weight="600">• Método: heurísticas + Isolation Forest</text>
+    <text x="36" y="186" fill="#1B3B51" font-size="11" font-weight="700">• Salida: Riesgo Bajo, Medio, Alto y Muy Alto</text>
+    <text x="36" y="204" fill="#496271" font-size="10" font-weight="600">  con motivo explícito por alerta</text>
+
+    <rect x="22" y="238" width="312" height="118" rx="8" fill="#FFF3E8"/>
+    <text x="36" y="258" fill="#003145" font-size="11" font-weight="800">SEPTIEMBRE 2026 · SECTOR MINERÍA</text>
+    <text x="36" y="278" fill="#1B3B51" font-size="11" font-weight="600">• Universo: 7 empresas mineras con IT pagadas</text>
+    <text x="36" y="298" fill="#1B3B51" font-size="11" font-weight="600">• Método: recurrencia, CIE-10, médico, IPS y</text>
+    <text x="36" y="314" fill="#1B3B51" font-size="11" font-weight="600">  agrupamiento (Clustering)</text>
+    <text x="36" y="334" fill="#1B3B51" font-size="11" font-weight="700">• Salida: Semáforo por persona y siniestro</text>
+  </g>
+
+  <!-- Franja Inferior: Regla de Oro y Gobernanza -->
+  <rect x="28" y="592" width="1224" height="100" rx="12" fill="#003145"/>
+  <rect x="28" y="592" width="8" height="100" rx="4" fill="#FF7500"/>
+  <text x="54" y="622" fill="#FF7500" font-size="13" font-weight="800">REGLA DE LECTURA Y GOBERNANZA OPERATIVA</text>
+  <text x="54" y="646" fill="#FFFFFF" font-size="12" font-weight="600">• Una alerta no es un fraude confirmado: es una señal técnica priorizada para enfocar la capacidad investigativa de la Oficina de Fraude.</text>
+  <text x="54" y="668" fill="#B3C0C9" font-size="12" font-weight="600">• Excluye pagos ordenados por tutela en reglas de IT, distingue IBC de salario validado y retroalimenta umbrales según casos confirmados/descartados.</text>
+</svg>
