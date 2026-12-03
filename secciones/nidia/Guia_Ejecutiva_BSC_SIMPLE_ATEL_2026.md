@@ -65,13 +65,13 @@
 > *"GIMI: es la herramienta oficial donde se encuentran los tableros realizados para consulta y es el insumo de análisis para los diferentes procesos; es para **todos los usuarios que requieran consultar los diferentes tableros**."*
 
 ### 7. Imagen del Tablero
-* Acceso a GIMI en Herramientas Positiva (`./gimi_portal.png`):
+* Acceso a GIMI en Herramientas Positiva (`./imagenes/gimi_portal.png`):
 
-![Acceso a GIMI en el Portal de Herramientas Positiva](./gimi_portal.png)
+![Acceso a GIMI en el Portal de Herramientas Positiva](./imagenes/gimi_portal.png)
 
-* Catálogo de los 19 Tableros GIMI en el SGU (`./gimi_catalogo_tableros.png`):
+* Catálogo de los 19 Tableros GIMI en el SGU (`./imagenes/gimi_catalogo_tableros.png`):
 
-![Catálogo de los 19 Tableros GIMI en el SGU](./gimi_catalogo_tableros.png)
+![Catálogo de los 19 Tableros GIMI en el SGU](./imagenes/gimi_catalogo_tableros.png)
 
 ---
 
@@ -246,13 +246,13 @@ Como consecuencia, al redactar en SIMPLE los campos de **Causa** y **Acción** (
 > *"BSC: **Todos los usuarios de Positiva pueden consultar los tableros**, pero **quienes pueden actualizar y realizar los HCA del tablero BSC son los líderes BSC**."*
 
 ### 7. Imagen del Tablero
-* Tablero BSC Presidencia Corporativo (`./tableros_simple_corporativo.png`):
+* Tablero BSC Presidencia Corporativo (`./imagenes/bsc_simple_tablero.png`):
 
-![Tablero BSC Presidencia Corporativo en SIMPLE](./tableros_simple_corporativo.png)
+![Tablero BSC Presidencia Corporativo en SIMPLE](./imagenes/bsc_simple_tablero.png)
 
-* Tablero de Gestión de Sucursal — Ejemplo Sucursal Santander (`./_tablero_sucursal.png`):
+* Tablero de Gestión de Sucursal — Ejemplo Sucursal Santander (`./imagenes/bsc_sucursal_tablero.png`):
 
-![Tablero de Gestión de Sucursal Santander en SIMPLE](./_tablero_sucursal.png)
+![Tablero de Gestión de Sucursal Santander en SIMPLE](./imagenes/bsc_sucursal_tablero.png)
 
 ---
 
