@@ -150,9 +150,20 @@
 
   footer{background:var(--azul);color:var(--positiva-slate-200, #B3C0C9);padding:32px 0;font-size:13.5px;border-top:4px solid var(--naranja)}
   footer b{color:#fff}
+  .topbar{background:var(--blanco);border-bottom:4px solid var(--naranja);padding:14px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+  .brand-mark{display:flex;align-items:center;gap:14px}
+  .brand-mark__pill{background:var(--naranja);color:#fff;font-weight:800;font-size:0.92rem;padding:8px 14px;border-radius:6px;letter-spacing:0.04em}
+  .brand-mark__title{font-size:0.98rem;font-weight:700;color:var(--azul);line-height:1.2}
+  .brand-mark__sub{font-size:0.76rem;color:var(--texto-2)}
+  .topbar__links{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .tbtn{display:inline-block;padding:9px 15px;border-radius:6px;font-size:0.8rem;font-weight:600;text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:var(--font-corporate, "Montserrat", Arial, sans-serif)}
+  .tbtn--primary{background:var(--naranja);color:#fff}
+  .tbtn--primary:hover{background:#FF5500}
+  .tbtn--outline{background:#fff;color:var(--azul);border-color:#B3C0C9}
+  .tbtn--outline:hover{background:var(--azul-suave)}
 
   @media print {
-    nav, .positiva-vigilado { display: none !important; }
+    .topbar, nav, .positiva-vigilado { display: none !important; }
     body { background: #fff; }
     .card, .ruta, .regla-card, .pasos li { break-inside: avoid; box-shadow: none; }
   }
@@ -161,13 +172,30 @@
 <body>
 <div class="positiva-vigilado">Vigilado Superintendencia Financiera de Colombia</div>
 
-<nav aria-label="Secciones">
-  <div class="wrap">
-    <a class="volver" href="../../index.html" title="Volver al Resumen Gerencial para Vicepresidentes">← Portafolio VPs</a>
-    <div class="marca">
-      <span class="marca-pill">POSITIVA</span>
-      <div>Fraude · <span>Visión 360</span></div>
+<header class="topbar">
+  <div class="brand-mark">
+    <div class="brand-mark__pill">POSITIVA</div>
+    <div>
+      <div class="brand-mark__title">Proyecto de Fraude · Visión 360</div>
+      <div class="brand-mark__sub">Positiva Compañía de Seguros S.A. · Resumen Gerencial para Vicepresidentes</div>
     </div>
+  </div>
+  <div class="topbar__links">
+    <a class="tbtn tbtn--outline" href="../../index.html">← Volver al Portafolio</a>
+    <button class="tbtn tbtn--primary" type="button" onclick="window.print()">Exportar PDF</button>
+  </div>
+</header>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="etiqueta">Proyecto de Fraude · Visión 360</div>
+    <h1>Detección de posibles irregularidades en el <span>ciclo del siniestro</span></h1>
+    <p>Dos rutas complementarias para encontrar casos que merecen revisión: un modelo de anomalías que detecta lo atípico y un modelo de reglas que aplica criterios definidos por los expertos de la compañía.</p>
+  </div>
+</header>
+
+<nav aria-label="Secciones" style="border-bottom:1px solid var(--linea);">
+  <div class="wrap" style="height:48px;">
     <a href="#que-es">Qué es</a>
     <a href="#objetivo">Objetivo</a>
     <a href="#rutas">Las dos rutas</a>
@@ -179,14 +207,6 @@
     <a href="#glosario">Definiciones</a>
   </div>
 </nav>
-
-<header class="hero">
-  <div class="wrap">
-    <div class="etiqueta">Proyecto de Fraude · Visión 360 · Responsable: Salin</div>
-    <h1>Detección de posibles irregularidades en el <span>ciclo del siniestro</span></h1>
-    <p>Dos rutas complementarias para encontrar casos que merecen revisión: un modelo de anomalías que detecta lo atípico y un modelo de reglas que aplica criterios definidos por los expertos de la compañía.</p>
-  </div>
-</header>
 
 <!-- QUÉ ES -->
 <section id="que-es">

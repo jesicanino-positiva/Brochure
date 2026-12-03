@@ -29,15 +29,25 @@
   a{color:var(--azul-2)}
   .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
 
-  /* Navegación */
-  nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:3px solid var(--naranja)}
-  nav .wrap{display:flex;align-items:center;gap:18px;height:60px;overflow-x:auto;white-space:nowrap}
-  nav .volver{display:inline-flex;align-items:center;gap:6px;background:var(--azul-suave);color:var(--azul);font-weight:700;font-size:13px;padding:6px 12px;border-radius:6px;text-decoration:none;border:1px solid var(--linea)}
-  nav .volver:hover{background:var(--naranja);color:var(--blanco);border-color:var(--naranja)}
-  nav .marca{font-weight:800;color:var(--azul);margin-right:auto;font-size:16px}
-  nav .marca span{color:var(--naranja)}
-  nav a{text-decoration:none;color:var(--texto-2);font-size:13.5px;font-weight:600}
-  nav a:hover{color:var(--naranja)}
+  /* Barra superior institucional unificada */
+  .topbar{background:var(--blanco);border-bottom:4px solid var(--naranja);padding:14px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+  .brand-mark{display:flex;align-items:center;gap:14px}
+  .brand-mark__pill{background:var(--naranja);color:#fff;font-weight:800;font-size:0.92rem;padding:8px 14px;border-radius:6px;letter-spacing:0.04em}
+  .brand-mark__title{font-size:0.98rem;font-weight:700;color:var(--azul);line-height:1.2}
+  .brand-mark__sub{font-size:0.76rem;color:var(--texto-2)}
+  .topbar__links{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .tbtn{display:inline-block;padding:9px 15px;border-radius:6px;font-size:0.8rem;font-weight:600;text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:var(--font-corporate, "Montserrat", Arial, sans-serif)}
+  .tbtn--primary{background:var(--naranja);color:#fff}
+  .tbtn--primary:hover{background:#FF5500}
+  .tbtn--outline{background:#fff;color:var(--azul);border-color:#B3C0C9}
+  .tbtn--outline:hover{background:var(--azul-suave)}
+
+  /* Sub-navegación de secciones */
+  nav.subnav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--linea)}
+  nav.subnav .wrap{display:flex;align-items:center;gap:18px;height:48px;overflow-x:auto;white-space:nowrap}
+  nav.subnav a{text-decoration:none;color:var(--texto-2);font-size:13px;font-weight:600}
+  nav.subnav a:hover{color:var(--naranja)}
+  @media print { .topbar, nav.subnav, .positiva-vigilado { display: none !important; } }
 
   /* Portada (tintas planas según Manual de Marca V04) */
   header.hero{background:var(--azul);color:#fff;padding:64px 0 56px;position:relative;overflow:hidden;border-bottom:4px solid var(--naranja)}
@@ -144,10 +154,30 @@
 <body>
 <div class="positiva-vigilado">Vigilado Superintendencia Financiera de Colombia</div>
 
-<nav aria-label="Secciones">
+<header class="topbar">
+  <div class="brand-mark">
+    <div class="brand-mark__pill">POSITIVA</div>
+    <div>
+      <div class="brand-mark__title">Tablero SCG Población</div>
+      <div class="brand-mark__sub">Positiva Compañía de Seguros S.A. · Resumen Gerencial para Vicepresidentes</div>
+    </div>
+  </div>
+  <div class="topbar__links">
+    <a class="tbtn tbtn--outline" href="../../index.html">← Volver al Portafolio</a>
+    <button class="tbtn tbtn--primary" type="button" onclick="window.print()">Exportar PDF</button>
+  </div>
+</header>
+
+<header class="hero">
   <div class="wrap">
-    <a class="volver" href="../../index.html" title="Volver al Resumen Gerencial para Vicepresidentes">← Portafolio VPs</a>
-    <div class="marca">SCG <span>Población</span></div>
+    <div class="etiqueta">Sistema de Control Gerencial · SCG</div>
+    <h1>Tablero SCG Población</h1>
+    <p>La vista gerencial de quiénes son los afiliados de la compañía: empleadores, trabajadores y recaudo, en un solo lugar, con corte mensual y cifras oficiales.</p>
+  </div>
+</header>
+
+<nav class="subnav" aria-label="Secciones">
+  <div class="wrap">
     <a href="#que-es">Qué es</a>
     <a href="#objetivo">Objetivo</a>
     <a href="#vistas">Qué muestra</a>
@@ -157,14 +187,6 @@
     <a href="#glosario">Definiciones</a>
   </div>
 </nav>
-
-<header class="hero">
-  <div class="wrap">
-    <div class="etiqueta">Sistema de Control Gerencial · SCG · Responsable: Salin</div>
-    <h1>Tablero SCG Población</h1>
-    <p>La vista gerencial de quiénes son los afiliados de la compañía: empleadores, trabajadores y recaudo, en un solo lugar, con corte mensual y cifras oficiales.</p>
-  </div>
-</header>
 
 <!-- QUÉ ES -->
 <section id="que-es">

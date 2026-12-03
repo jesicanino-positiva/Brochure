@@ -32,7 +32,7 @@
       font-family: 'Montserrat', Arial, sans-serif;
       background: #E1E5EA;
       color: var(--slate-body);
-      padding: 28px 20px 48px;
+      padding: 0 0 48px;
       line-height: 1.42;
       -webkit-font-smoothing: antialiased;
     }
@@ -45,36 +45,71 @@
 
     .tabular { font-variant-numeric: tabular-nums; }
 
-    .toolbar {
-      max-width: 1140px;
-      margin: 0 auto 18px;
+    .topbar {
+      background-color: #FFFFFF;
+      border-bottom: 4px solid var(--orange);
+      padding: 14px 32px;
       display: flex;
       flex-wrap: wrap;
-      justify-content: space-between;
       align-items: center;
-      gap: 12px;
-      background: var(--paper);
-      padding: 12px 18px;
-      border-radius: 10px;
-      border-left: 5px solid var(--orange);
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
     }
 
-    .toolbar p { font-size: 13px; color: var(--slate-muted); }
-    .toolbar-actions { display: flex; gap: 10px; }
+    .brand-mark {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-mark__pill {
+      background-color: var(--orange);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 0.92rem;
+      padding: 8px 14px;
+      border-radius: 6px;
+      letter-spacing: 0.04em;
+    }
+
+    .brand-mark__title {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+
+    .brand-mark__sub {
+      font-size: 0.76rem;
+      color: var(--slate-muted);
+    }
+
+    .topbar__links {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
 
     .btn {
       font-family: 'Montserrat', Arial, sans-serif;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 8px 14px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 9px 15px;
       border-radius: 6px;
       text-decoration: none;
       cursor: pointer;
       border: 1px solid transparent;
+      display: inline-block;
     }
 
     .btn-primary { background: var(--orange); color: #FFFFFF; }
+    .btn-primary:hover { background: var(--orange-deep); }
     .btn-outline { background: #FFFFFF; color: var(--navy); border-color: #B3C0C9; }
+    .btn-outline:hover { background: var(--paper-alt); }
+
+    .page-pad { padding: 0 20px; }
 
     .sheet-label {
       max-width: 1140px;
@@ -558,7 +593,8 @@
     @media print {
       @page { size: letter landscape; margin: 0; }
       body { background: none; padding: 0; }
-      .toolbar, .sheet-label, .interactive-hub { display: none !important; }
+      .page-pad { padding: 0; }
+      .topbar, .sheet-label, .interactive-hub { display: none !important; }
       .sheet {
         max-width: none;
         width: 100%;
@@ -575,16 +611,21 @@
 </head>
 <body>
 
-  <div class="toolbar">
-    <p>
-      <strong>Brochure Tríptico + Módulos Interactivos · Sección Jesi</strong> · Manual de Marca V04 (<code>MIS_4_1_3_MA06</code>).
-      Al imprimir (<strong>Ctrl + P</strong>, carta horizontal, doble cara) solo se imprimen las 2 caras del tríptico.
-    </p>
-    <div class="toolbar-actions">
-      <a class="btn btn-outline" href="../../index.html">← Volver al Resumen VP</a>
-      <button class="btn btn-primary" onclick="window.print()">Imprimir / Exportar PDF</button>
+  <header class="topbar">
+    <div class="brand-mark">
+      <div class="brand-mark__pill">POSITIVA</div>
+      <div>
+        <div class="brand-mark__title">Ecosistema de Herramientas, Licencias y Formación</div>
+        <div class="brand-mark__sub">Positiva Compañía de Seguros S.A. · Resumen Gerencial para Vicepresidentes</div>
+      </div>
     </div>
-  </div>
+    <nav class="topbar__links">
+      <a class="btn btn-outline" href="../../index.html">← Volver al Portafolio</a>
+      <button class="btn btn-primary" onclick="window.print()">Exportar PDF</button>
+    </nav>
+  </header>
+
+  <div class="page-pad">
 
   <!-- MÓDULOS INTERACTIVOS EJECUTIVOS PARA VICEPRESIDENTES -->
   <section class="interactive-hub" aria-label="Módulos interactivos del ecosistema de herramientas">
@@ -899,6 +940,8 @@
     </div>
 
   </div>
+
+  </div><!-- /.page-pad -->
 
   <script>
     // Módulo 1: Explorador del Viaje del Dato
