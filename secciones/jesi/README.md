@@ -9,9 +9,9 @@
 
 | Indicador de Adopción y Licenciamiento | Cifra Activa | Detalle Gerencial |
 |---|---:|---|
-| **Usuarios activos en el ecosistema GCP / Analítica** | **314** | **98% de cobertura institucional** (**57 de 58 dependencias**: 32 de 33 en Casa Matriz + **100% de las 25 Sucursales**). |
-| **Tableros corporativos en GIMI** | **12** | Cifras de la industria e indicadores corporativos (3), MUSA (1), Informe Estadístico ATEL (1), VP Negocios (1), VP Operaciones (3), VP Técnica (2) y Secretaría General (1); más la opción *Gemini* para tableros de gerencias. |
-| **Licencias Looker Pro** | **30** | OEYD (8), aliado Wimbu (8), OTI (4), OGIR (3), Negociación (2), Experiencia al Cliente (2), Médica (1), VP Técnica (1), Indemnizaciones (1). |
+| **Usuarios activos en el ecosistema Google Cloud (GCP) / Analítica** | **314** | **98% de cobertura institucional** (**57 de 58 dependencias**: 32 de 33 en Casa Matriz + **100% de las 25 Sucursales**). |
+| **Tableros corporativos en GIMI** | **12** | Cifras de la industria e indicadores corporativos (3), MUSA (1), Informe Estadístico ATEL (1), VP Negocios (1), VP Operaciones (3), VP Técnica (2) y Secretaría General (1); más la opción *Gemini* del formulario SGU para tableros propios de gerencias. |
+| **Licencias Looker Pro** (para crear y editar tableros; consultar está abierto a todos) | **30** | OEYD (8), aliado Wimbu (8), OTI (4), OGIR (3), Negociación (2), Experiencia al Cliente (2), Médica (1), VP Técnica (1), Indemnizaciones (1). |
 
 **Cobertura verificada sobre el organigrama oficial (58 dependencias, integrando los Puntos Tipo D a sus sucursales):** **98% de cobertura institucional (57 de 58)** — Presidencia, Secretaría General, las **5 Oficinas**, las **6 Vicepresidencias**, **20 Gerencias Nacionales** y el **100% de las 25 Sucursales** (Tipo A, B y C). Entre las dependencias con mayor adopción están Gerencia Médica (21), Oficina de Estrategia y Desarrollo (19), Gerencia de Indemnizaciones (19), OTI (12), Gerencia de Canales (11), Sucursal Bogotá (11), OGIR (10), Abastecimiento Estratégico (9), Sucursal Antioquia (9) y Sucursal Santander (9).
 
@@ -25,7 +25,7 @@
 | **3. Utilidad** | Centraliza la información de todas las áreas con respaldos automáticos, trazabilidad, control de accesos y pago solo por el espacio utilizado. |
 | **4. Periodicidad** | Continua / Diaria (según llegada de insumos) |
 | **5. Qué datos se utilizan** | Insumos diarios de pólizas, afiliaciones, siniestros, cuentas médicas, reportes regulatorios e históricos de áreas. |
-| **6. Usuarios / Gerencias que lo utilizan** | Equipos de datos, OEYD y gerencias proveedoras de insumos (**314 usuarios activos** en el ecosistema). |
+| **6. Usuarios / Gerencias que lo utilizan** | Equipos de datos, OEYD y gerencias proveedoras de insumos (forma parte del ecosistema Google Cloud, que suma **314 usuarios activos** entre todas sus herramientas). |
 | **7. Imagen del tablero** | Guardar en `./imagenes/cloud_storage_tablero.svg` |
 
 ![Vista Cloud Storage](./imagenes/cloud_storage_tablero.svg)
@@ -50,12 +50,12 @@
 ## 3. Looker Pro y Portal GIMI
 | Campo | Detalle gerencial |
 |---|---|
-| **1. Producto o servicio** | Looker Pro y Portal GIMI *(Gestión de Gobierno, Inteligencia y Métricas de Información)* |
-| **2. Descripción** | *En palabras simples: el tablero de control del negocio en tiempo real.* **Looker Pro** es la plataforma corporativa de visualización y **GIMI** (articulado con el programa de Gobierno de Datos) es el portal institucional en *Herramientas Positiva* donde se publican los tableros transversales de la Compañía. |
+| **1. Producto o servicio** | Looker Studio Pro (hoy *Data Studio Pro*) y Portal GIMI *(Gestión de Gobierno, Inteligencia y Métricas de Información)* |
+| **2. Descripción** | *En palabras simples: el tablero de control del negocio, con el último corte disponible de cada modelo.* **Looker Pro** es la plataforma corporativa de visualización y **GIMI** (articulado con el programa de Gobierno de Datos) es el portal institucional en *Herramientas Positiva* donde se publican los tableros transversales de la Compañía. |
 | **3. Utilidad** | Ofrece un único punto de entrada seguro y organizado para consultar **12 tableros corporativos activos** (cifras Fasecolda, control corporativo, MUSA, Informe Estadístico ATEL, ChatBot, Cartera RL, SIARP - Operador Logístico, SCG - Afiliaciones, Rutas de atención, Call Center médica y Tutelas), eliminando reportes manuales y enlaces dispersos. |
 | **4. Periodicidad** | Disponible 24/7 · Actualización diaria o según cada tablero |
 | **5. Qué datos se utilizan** | Fuentes oficiales validadas en BigQuery para indicadores corporativos, misionales, comerciales, médicos y de riesgo. |
-| **6. Usuarios / Gerencias que lo utilizan** | **30 licencias Looker Pro** activas y acceso al portal **GIMI** con usuario GCP (solicitado en SGU/Aranda) para las **6 Vicepresidencias, Oficinas, Gerencias Nacionales y 25 Sucursales** (**98% de cobertura institucional**). |
+| **6. Usuarios / Gerencias que lo utilizan** | **Consultar** los tableros en **GIMI** está abierto a todos los colaboradores con usuario aprobado en SGU (**6 Vicepresidencias, Oficinas, Gerencias Nacionales y 25 Sucursales**). Las **30 licencias Looker Pro** son solo para los equipos que **crean y editan** tableros. |
 | **7. Imagen del tablero** | `./imagenes/gimi_portal.jpg` |
 
 ![Portal GIMI — Tableros Looker Pro](./imagenes/gimi_portal.jpg)
@@ -92,16 +92,16 @@
 
 ---
 
-## 6. Solicitud de Usuarios y Accesos (Módulo Unificado SGU)
+## 6. Cómo solicitar acceso: SGU / Aranda (no es una herramienta adicional)
 
-Guía institucional unificada (`EST_1_4_4_FR05`) para que cualquier usuario nuevo, colaborador o gerencia solicite acceso a **Tableros GIMI**, **tableros internos de gerencia (opción Gemini)** o **Herramientas / Datasets de Google Cloud (GCP)** — [Ver resumen en el brochure](./brochure_herramientas.html#sgu):
+Guía institucional unificada (`EST_1_4_4_FR05`) para que cualquier usuario nuevo, colaborador o gerencia solicite acceso a **Tableros GIMI**, **tableros propios de gerencia (opción *Gemini* del formulario SGU, distinta de la IA Gemini de Google)** o **Herramientas / Datasets de Google Cloud (GCP)** — [Ver resumen en el brochure](./brochure_herramientas.html#sgu):
 
 1. **Ingreso a SGU:** Entrar a la Intranet institucional → *Herramientas Positiva* → **Sistema de Gestión de Usuarios (SGU)** (`https://aranda.positiva.gov.co/SGU/`) → *Nueva Solicitud* (con cédula y clave del equipo).
 2. **Tipo de solicitud:**
    - **Tableros GIMI (catálogo de 12 tableros):** seleccionar únicamente los tableros con injerencia directa del cargo.
    - **Tableros internos de gerencia u oficina (opción `Gemini`):** cuando un tablero no aparece en el listado general de los 12 tableros de GIMI, seleccionar la opción **Gemini** e indicar **nombre del tablero, gerencia/oficina y enlace de acceso**.
    - **Herramientas GCP y Datasets BigQuery:** seleccionar el perfil requerido (*Analista de inteligencia de datos, Creador de trabajos de BigQuery, Gobierno de datos, Supervisor de BigQuery, Ingeniero de datos senior, Arquitecto de datos* o *acceso de solo lectura a datasets certificados*) e indicar proyecto y dominio de información.
-3. **Aprobación y activación (48 horas):** Una vez aprobada la solicitud (**2 aprobaciones**), llega un correo para crear la contraseña. El enlace tiene **vigencia de 48 horas** (si se presenta bloqueo de enlace o descarga desde Cloud Storage por *Forcepoint*, reportar por Mesa de Servicio Aranda).
+3. **Aprobación y activación (48 horas):** Una vez aprobada la solicitud (**2 aprobaciones**), llega un correo para crear la contraseña. El enlace tiene **vigencia de 48 horas** (si se presenta bloqueo de enlace o descarga desde Cloud Storage por el filtro de red corporativo (*Forcepoint*), reportar por Mesa de Servicio Aranda).
 4. **Configuración e ingreso:** Crear el perfil institucional en **Google Chrome** e ingresar por **GIMI** (tableros) o `https://console.cloud.google.com/` (organización `positiva.gov.co`).
 5. **Acompañamiento y soporte:** Oficina de Estrategia y Desarrollo — `jesica.nino@positiva.gov.co`.
 
