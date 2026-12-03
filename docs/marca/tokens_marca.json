@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "brand": "Positiva Compañía de Seguros S.A.",
+    "sourceDocument": "Manual de Manejo de Marca V04 (MIS_4_1_3_MA06)",
+    "sourceDate": "2024-11-01",
+    "version": "1.0.0",
+    "approvers": [
+      "yefferson.bonilla@positiva.gov.co",
+      "olver.lopez@positiva.gov.co"
+    ]
+  },
+  "colors": {
+    "primary": {
+      "naranjaPositiva": "#FF7500",
+      "pantone": "2018C",
+      "cmyk": [0, 65, 100, 0],
+      "rgbManual": [225, 117, 0],
+      "rgbDigital": [255, 117, 0]
+    },
+    "complementary": {
+      "azulPositiva": "#003145",
+      "rgb": [0, 49, 69]
+    },
+    "orangeScale": [
+      "#FF4500",
+      "#FF5500",
+      "#FF6500",
+      "#FF7500",
+      "#FF8000",
+      "#FF8500",
+      "#FF9000",
+      "#FF9500"
+    ],
+    "neutralBlueScale": [
+      "#EDEFF2",
+      "#E1E5EA",
+      "#B3C0C9",
+      "#627887",
+      "#496271",
+      "#224459",
+      "#1F4259",
+      "#1B3B51",
+      "#003145"
+    ],
+    "surfaces": {
+      "canvas": "#FFFFFF",
+      "pageBackground": "#EDEFF2",
+      "border": "#E1E5EA",
+      "gridline": "#E1E5EA"
+    },
+    "text": {
+      "primary": "#003145",
+      "body": "#1B3B51",
+      "secondary": "#627887",
+      "onPrimary": "#FFFFFF",
+      "onDark": "#FFFFFF"
+    },
+    "chartPalettes": {
+      "categorical": [
+        "#FF7500",
+        "#003145",
+        "#496271",
+        "#FF9500",
+        "#224459",
+        "#B3C0C9"
+      ],
+      "sequentialNeutral": [
+        "#EDEFF2",
+        "#B3C0C9",
+        "#627887",
+        "#224459",
+        "#003145"
+      ],
+      "sequentialOrange": [
+        "#EDEFF2",
+        "#FF9500",
+        "#FF8000",
+        "#FF7500",
+        "#FF4500"
+      ],
+      "diverging": [
+        "#003145",
+        "#627887",
+        "#EDEFF2",
+        "#FF9000",
+        "#FF4500"
+      ]
+    }
+  },
+  "typography": {
+    "uiAndCharts": {
+      "family": "Montserrat",
+      "fallback": ["Arial", "sans-serif"],
+      "weights": {
+        "regular": 400,
+        "semibold": 600,
+        "bold": 700,
+        "extrabold": 800
+      }
+    },
+    "logoOnly": {
+      "family": "ITC Giovanni Std",
+      "restricted": true,
+      "note": "Uso exclusivo del logotipo POSITIVA COMPAÑÍA DE SEGUROS. Prohibido en textos o gráficos."
+    }
+  },
+  "logoRules": {
+    "minWidthPx": {
+      "horizontal": 144,
+      "vertical": 74
+    },
+    "minWidthCm": {
+      "horizontal": 2.5,
+      "vertical": 1.5
+    },
+    "clearSpaceReference": "Letra 'O' de la palabra Positiva por los 4 lados",
+    "flatInkOnly": true,
+    "allowDropShadow": false,
+    "allowRotation": false,
+    "allowSloganWithoutApproval": false
+  },
+  "socialMedia": {
+    "facebook": ["Positiva Compañía de Seguros", "PositivaPrevención"],
+    "twitter": "@Positivacol",
+    "instagram": ["Positivacol", "Positiva.prevención"],
+    "linkedin": ["Positiva Compañía de Seguros", "Positiva Prevención"],
+    "youtube": "Positiva Colombia",
+    "tiktok": "@positivaseguros"
+  }
+}
+

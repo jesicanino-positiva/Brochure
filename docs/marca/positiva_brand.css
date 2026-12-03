@@ -1,0 +1,188 @@
+/* ==========================================================================
+   Positiva Compañía de Seguros S.A. — Sistema de Diseño y Visualización
+   Basado en: Manual de Manejo de Marca V04 (MIS_4_1_3_MA06, 01/11/2024)
+   ========================================================================== */
+
+:root {
+  /* Colores principales */
+  --positiva-orange: #FF7500;       /* Naranja Positiva — Pantone 2018C */
+  --positiva-navy: #003145;         /* Complementario principal */
+  --positiva-white: #FFFFFF;
+
+  /* Escala oficial Naranja */
+  --positiva-orange-900: #FF4500;
+  --positiva-orange-800: #FF5500;
+  --positiva-orange-700: #FF6500;
+  --positiva-orange-500: #FF7500;
+  --positiva-orange-400: #FF8000;
+  --positiva-orange-300: #FF8500;
+  --positiva-orange-200: #FF9000;
+  --positiva-orange-100: #FF9500;
+
+  /* Escala oficial Azul / Neutros */
+  --positiva-slate-50: #EDEFF2;
+  --positiva-slate-100: #E1E5EA;
+  --positiva-slate-200: #B3C0C9;
+  --positiva-slate-400: #627887;
+  --positiva-slate-500: #496271;
+  --positiva-slate-700: #224459;
+  --positiva-slate-800: #1F4259;
+  --positiva-slate-900: #1B3B51;
+
+  /* Superficies y texto */
+  --bg-page: var(--positiva-slate-50);
+  --bg-card: var(--positiva-white);
+  --border-subtle: var(--positiva-slate-100);
+  --text-heading: var(--positiva-navy);
+  --text-body: var(--positiva-slate-900);
+  --text-muted: var(--positiva-slate-400);
+
+  /* Tipografía corporativa (Sección 6.1) */
+  --font-corporate: 'Montserrat', Arial, sans-serif;
+
+  /* Radios y espaciado */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --shadow-card: 0 2px 10px rgba(0, 49, 69, 0.06);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-corporate);
+  background-color: var(--bg-page);
+  color: var(--text-body);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  color: var(--text-heading);
+  margin-top: 0;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Tarjeta KPI estándar */
+.positiva-kpi {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-top: 4px solid var(--positiva-orange);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  box-shadow: var(--shadow-card);
+}
+
+.positiva-kpi--secondary {
+  border-top-color: var(--positiva-navy);
+}
+
+.positiva-kpi__label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.positiva-kpi__value {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--positiva-navy);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+.positiva-kpi__meta {
+  margin-top: 6px;
+  font-size: 0.82rem;
+  color: var(--positiva-slate-500);
+}
+
+/* Tabla estándar Positiva */
+.positiva-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+}
+
+.positiva-table thead th {
+  background-color: var(--positiva-navy);
+  color: var(--positiva-white);
+  font-weight: 600;
+  font-size: 0.82rem;
+  text-align: left;
+  padding: 12px 16px;
+}
+
+.positiva-table tbody td {
+  padding: 12px 16px;
+  font-size: 0.88rem;
+  border-bottom: 1px solid var(--border-subtle);
+  color: var(--text-body);
+}
+
+.positiva-table tbody tr:nth-child(even) {
+  background-color: var(--positiva-slate-50);
+}
+
+/* Etiquetas / Badges (tinta plana, sin degradados) */
+.positiva-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: var(--positiva-slate-50);
+  color: var(--positiva-navy);
+  border: 1px solid var(--positiva-slate-100);
+}
+
+.positiva-badge--orange {
+  background: var(--positiva-orange);
+  color: var(--positiva-white);
+  border-color: var(--positiva-orange);
+}
+
+.positiva-badge--navy {
+  background: var(--positiva-navy);
+  color: var(--positiva-white);
+  border-color: var(--positiva-navy);
+}
+
+/* Sello Vigilado SFC vertical a la izquierda (Sección 6.5) */
+.positiva-vigilado {
+  position: fixed;
+  left: 8px;
+  top: 50%;
+  transform: translateY(-50%) rotate(180deg);
+  writing-mode: vertical-rl;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--positiva-slate-400);
+  text-transform: uppercase;
+  pointer-events: none;
+  z-index: 20;
+}
+
+@media (max-width: 900px) {
+  .positiva-vigilado {
+    display: none;
+  }
+}
+
