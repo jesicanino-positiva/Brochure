@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bodega de Datos en GCP · Guía para Directivos — Positiva Compañía de Seguros</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../../docs/marca/positiva_brand.css" />
+<style>
+  :root {
+    --naranja: var(--positiva-orange, #FF7500);
+    --naranja-suave: #FFF3E8;
+    --azul: var(--positiva-navy, #003145);
+    --azul-suave: var(--positiva-slate-50, #EDEFF2);
+    --texto: var(--positiva-slate-900, #1B3B51);
+    --texto-2: var(--positiva-slate-500, #496271);
+    --linea: var(--positiva-slate-100, #E1E5EA);
+    --fondo: var(--positiva-slate-50, #EDEFF2);
+    --blanco: var(--positiva-white, #FFFFFF);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: var(--font-corporate, "Montserrat", Arial, sans-serif); color: var(--texto); background: var(--fondo); line-height: 1.6; font-size: 15.5px; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+  nav { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.97); backdrop-filter: blur(6px); border-bottom: 3px solid var(--naranja); }
+  nav .wrap { display: flex; align-items: center; gap: 14px; height: 60px; overflow-x: auto; white-space: nowrap; }
+  .volver { display: inline-flex; align-items: center; gap: 6px; background: var(--azul-suave); color: var(--azul); font-weight: 700; font-size: 12.5px; padding: 6px 12px; border-radius: 6px; text-decoration: none; border: 1px solid var(--linea); }
+  .volver:hover { background: var(--naranja); color: #fff; border-color: var(--naranja); }
+  .marca { font-weight: 800; color: var(--azul); margin-right: auto; font-size: 15px; display: flex; align-items: center; gap: 8px; }
+  .marca-pill { background: var(--naranja); color: #fff; font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 4px; letter-spacing: .04em; }
+  .marca span { color: var(--naranja); }
+  nav a.nav-link { text-decoration: none; color: var(--texto-2); font-size: 13px; font-weight: 600; }
+  nav a.nav-link:hover { color: var(--naranja); }
+  .btn-print { background: var(--azul); color: #fff; border: none; border-radius: 6px; padding: 6px 12px; font-family: inherit; font-size: 12px; font-weight: 700; cursor: pointer; }
+  .btn-print:hover { background: var(--naranja); }
+
+  .subnav-bar { background: var(--blanco); border-bottom: 1px solid var(--linea); padding: 10px 0; }
+  .subnav-bar .wrap { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 12.5px; }
+  .subnav-label { font-weight: 700; color: var(--texto-2); margin-right: 4px; }
+  .pill-nav { text-decoration: none; padding: 5px 12px; border-radius: 999px; font-weight: 600; color: var(--azul); background: var(--azul-suave); border: 1px solid var(--linea); }
+  .pill-nav.is-current { background: var(--naranja); color: #fff; border-color: var(--naranja); }
+  .pill-nav:hover:not(.is-current) { border-color: var(--naranja); color: var(--naranja); }
+
+  header.hero { background: var(--azul); color: #fff; padding: 54px 0 48px; position: relative; overflow: hidden; border-bottom: 4px solid var(--naranja); }
+  header.hero::after { content: ""; position: absolute; right: -130px; top: -130px; width: 370px; height: 370px; border-radius: 50%; background: var(--naranja); }
+  header.hero::before { content: ""; position: absolute; right: 120px; bottom: -55px; width: 150px; height: 150px; border-radius: 50%; border: 2px solid rgba(255,255,255,.28); }
+  .hero .wrap { position: relative; z-index: 1; }
+  .etiqueta { display: inline-block; font-size: 11.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; background: var(--naranja); color: #fff; padding: 5px 12px; border-radius: 999px; margin-bottom: 14px; }
+  .hero h1 { color: #fff; font-size: clamp(26px, 4vw, 42px); font-weight: 800; line-height: 1.14; margin: 0 0 12px; max-width: 800px; }
+  .hero h1 span { color: var(--naranja); }
+  .hero p { font-size: 16.5px; max-width: 750px; margin: 0; color: #E1E5EA; }
+
+  section { padding: 50px 0; border-bottom: 1px solid var(--linea); }
+  section:nth-of-type(even) { background: var(--blanco); }
+  .kicker { color: var(--naranja); font-weight: 700; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 6px; }
+  h2 { font-size: 26px; color: var(--azul); margin: 0 0 8px; font-weight: 800; }
+  .sub { color: var(--texto-2); font-size: 15.5px; margin: 0 0 26px; max-width: 840px; }
+  h3 { color: var(--azul); font-size: 17px; margin: 0 0 8px; font-weight: 700; }
+
+  .kpi-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 24px; }
+  .grid { display: grid; gap: 18px; }
+  .g2 { grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); }
+  .g3 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+
+  .card { background: var(--blanco); border: 1px solid var(--linea); border-top: 4px solid var(--naranja); border-radius: 12px; padding: 20px; box-shadow: var(--shadow-card); }
+  section:nth-of-type(even) .card { background: var(--fondo); }
+  .card--navy { border-top-color: var(--azul); }
+  .card p { margin: 0; color: var(--texto-2); font-size: 14.5px; }
+  .card ul { margin: 8px 0 0; padding-left: 18px; color: var(--texto-2); font-size: 14.5px; }
+  .card li { margin: 6px 0; }
+  .card li b { color: var(--texto); }
+
+  .objetivo { background: var(--azul); color: #fff; border-radius: 14px; padding: 26px 30px; margin-bottom: 24px; border-left: 6px solid var(--naranja); }
+  .objetivo .kicker { color: var(--naranja); }
+  .objetivo p { font-size: 18px; line-height: 1.5; margin: 0; }
+
+  .destacado { background: var(--naranja-suave); border-left: 4px solid var(--naranja); border-radius: 8px; padding: 16px 20px; margin-top: 22px; font-size: 15px; }
+  .destacado strong { color: var(--azul); }
+
+  /* Flujo visual GCP / Dataflow */
+  .gcp-flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; counter-reset: g; }
+  @media (max-width: 880px) { .gcp-flow { grid-template-columns: 1fr; } }
+  .gcp-step { background: var(--blanco); border: 1px solid var(--linea); border-top: 4px solid var(--azul); border-radius: 12px; padding: 18px 16px; }
+  section:nth-of-type(even) .gcp-step { background: var(--fondo); }
+  .gcp-step--accent { border-top-color: var(--naranja); background: var(--naranja-suave) !important; }
+  .gcp-step::before { counter-increment: g; content: counter(g); display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: var(--azul); color: #fff; font-weight: 800; font-size: 13px; margin-bottom: 10px; }
+  .gcp-step--accent::before { background: var(--naranja); }
+  .gcp-step p { margin: 0; font-size: 13.8px; color: var(--texto-2); }
+  .gcp-pill { display: inline-block; margin-top: 10px; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--azul-suave); color: var(--azul); }
+
+  /* Pasos para consultar la bodega */
+  .pasos { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+  .pasos li { display: grid; grid-template-columns: 46px 1fr; gap: 16px; align-items: start; background: var(--blanco); border: 1px solid var(--linea); border-radius: 12px; padding: 18px; box-shadow: var(--shadow-card); }
+  section:nth-of-type(even) .pasos li { background: var(--fondo); }
+  .pasos .n { width: 40px; height: 40px; border-radius: 50%; background: var(--naranja); color: #fff; font-weight: 800; font-size: 16px; display: flex; align-items: center; justify-content: center; }
+  .pasos h3 { margin-bottom: 4px; font-size: 16.5px; }
+  .pasos p { margin: 0; color: var(--texto-2); font-size: 14.5px; }
+
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+  .tab-btn { font-family: inherit; font-size: 13px; font-weight: 700; padding: 8px 16px; border-radius: 999px; border: 1px solid #B3C0C9; background: var(--blanco); color: var(--azul); cursor: pointer; }
+  .tab-btn.is-active { background: var(--naranja); border-color: var(--naranja); color: #fff; }
+  .tab-panel { display: none; }
+  .tab-panel.is-active { display: block; }
+
+  .table-wrap { overflow-x: auto; border-radius: 10px; border: 1px solid var(--linea); background: var(--blanco); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  thead th { background: var(--azul); color: #fff; text-align: left; padding: 11px 14px; font-weight: 700; }
+  tbody td { padding: 10px 14px; border-top: 1px solid var(--linea); color: var(--texto); vertical-align: top; }
+  tbody tr:nth-child(even) { background: var(--azul-suave); }
+  .badge { display: inline-block; font-size: 11.5px; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: var(--azul); color: #fff; white-space: nowrap; }
+  .badge--orange { background: var(--naranja); }
+
+  .pregunta { display: flex; gap: 14px; align-items: flex-start; }
+  .pregunta .ico { flex: 0 0 38px; height: 38px; border-radius: 10px; background: var(--naranja); color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; font-size: 17px; }
+
+  .board-box { background: var(--blanco); border: 1px solid var(--linea); border-radius: 12px; padding: 16px; box-shadow: var(--shadow-card); }
+  .board-box img { width: 100%; border-radius: 8px; border: 1px solid var(--linea); display: block; cursor: zoom-in; }
+  .board-caption { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 10px; font-size: 12.8px; color: var(--texto-2); }
+
+  details { background: var(--blanco); border: 1px solid var(--linea); border-radius: 10px; margin-bottom: 10px; }
+  summary { cursor: pointer; padding: 13px 18px; font-weight: 700; color: var(--azul); list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; color: var(--naranja); font-size: 20px; line-height: 1; font-weight: 800; }
+  details[open] summary::after { content: "–"; }
+  details .cuerpo { padding: 0 18px 14px; color: var(--texto-2); font-size: 14.5px; }
+
+  .modal { display: none; position: fixed; inset: 0; background: rgba(0, 49, 69, 0.9); z-index: 100; align-items: center; justify-content: center; padding: 24px; }
+  .modal.is-open { display: flex; }
+  .modal__box { background: #fff; border-radius: 12px; max-width: 1120px; width: 100%; padding: 16px; border-top: 4px solid var(--naranja); }
+  .modal__top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .modal__img { width: 100%; max-height: 78vh; object-fit: contain; border-radius: 8px; border: 1px solid var(--linea); }
+
+  footer { background: var(--azul); color: #B3C0C9; padding: 28px 0; font-size: 13px; border-top: 4px solid var(--naranja); }
+  footer b { color: #fff; }
+
+  @media print {
+    nav, .subnav-bar, .positiva-vigilado, .modal, .btn-print { display: none !important; }
+    body { background: #fff; font-size: 12.5px; }
+    section { padding: 20px 0; }
+    .card, .gcp-step, .pasos li, .board-box { break-inside: avoid; box-shadow: none; }
+    .tab-panel { display: block !important; margin-bottom: 14px; }
+  }
+</style>
+</head>
+<body>
+<div class="positiva-vigilado">Vigilado Superintendencia Financiera de Colombia</div>
+
+<nav aria-label="Navegación principal">
+  <div class="wrap">
+    <a class="volver" href="../../index.html">← Portafolio VPs</a>
+    <div class="marca">
+      <span class="marca-pill">POSITIVA</span>
+      <div>Bodega de Datos · <span>GCP</span></div>
+    </div>
+    <a class="nav-link" href="#que-es">Qué es</a>
+    <a class="nav-link" href="#flujo">Flujo en GCP</a>
+    <a class="nav-link" href="#como-consultar">Cómo consultarla</a>
+    <a class="nav-link" href="#cadencias">Diario vs. Mensual</a>
+    <a class="nav-link" href="#tablero">Tablero de cortes</a>
+    <button class="btn-print" onclick="window.print()">Imprimir / PDF</button>
+  </div>
+</nav>
+
+<div class="subnav-bar" aria-label="Guías de sección Cata">
+  <div class="wrap">
+    <span class="subnav-label">Guías Directivas · Sección Cata:</span>
+    <a class="pill-nav" href="./comparativo-siarp-bpo.html">1. Comparativo SIARP vs. BALU</a>
+    <a class="pill-nav" href="./rutas-atencion.html">2. Rutas de Atención</a>
+    <a class="pill-nav is-current" href="./datasets-etls.html">3. Bodega de Datos en GCP</a>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Bodega Corporativa de Datos en <span>Google Cloud (GCP)</span></h1>
+    <p>Una única fuente de verdad gobernada en la nube con 11.825 millones de registros listos para que cada Vicepresidencia tome decisiones con cifras consistentes, habilite tableros Looker, modelos predictivos, agentes de IA y reportes oficiales.</p>
+  </div>
+</header>
+
+<!-- 1. QUÉ ES Y CAPACIDAD INSTALADA -->
+<section id="que-es">
+  <div class="wrap">
+    <div class="kicker">Activo estratégico de información</div>
+    <h2>¿Qué tiene Positiva hoy en su Bodega de Datos en GCP?</h2>
+    <p class="sub">En lugar de depender de archivos dispersos o reprocesos manuales en cada área, la Compañía consolida en <strong>Google Cloud Platform (GCP)</strong> la información de sus sistemas misionales (SIARP, SISE, SII-FA, BALU, fuentes actuariales y archivos regulatorios) bajo estándares de gobierno y trazabilidad.</p>
+
+    <div class="objetivo">
+      <div class="kicker">Propósito directivo</div>
+      <p>Garantizar que todas las Vicepresidencias hablen con las mismas cifras oficiales, reduciendo el tiempo de preparación de reportes y habilitando el consumo directo y seguro de datos para gestión diaria, cierres mensuales, analítica avanzada y entes de control.</p>
+    </div>
+
+    <div class="kpi-strip">
+      <article class="positiva-kpi">
+        <div class="positiva-kpi__label">Volumen Consolidado</div>
+        <div class="positiva-kpi__value">11.825 M</div>
+        <div class="positiva-kpi__meta">Registros gobernados en +1.400 tablas en BigQuery</div>
+      </article>
+      <article class="positiva-kpi positiva-kpi--secondary">
+        <div class="positiva-kpi__label">Información Diaria</div>
+        <div class="positiva-kpi__value">101 Tablas</div>
+        <div class="positiva-kpi__meta">Población, Afiliación, Recaudo, Rutas, Producción y SII-FA</div>
+      </article>
+      <article class="positiva-kpi">
+        <div class="positiva-kpi__label">Cierres Mensuales</div>
+        <div class="positiva-kpi__value">17 Modelos</div>
+        <div class="positiva-kpi__meta">570 tablas mensuales · 100% cumplimiento</div>
+      </article>
+      <article class="positiva-kpi positiva-kpi--secondary">
+        <div class="positiva-kpi__label">Tableros Corporativos</div>
+        <div class="positiva-kpi__value">11 Looker</div>
+        <div class="positiva-kpi__meta">Disponibles para todas las Vicepresidencias</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 2. FLUJO DE DATOS EN GCP (DATAFLOW / BIGQUERY / LOOKER) -->
+<section id="flujo">
+  <div class="wrap">
+    <div class="kicker">Arquitectura en lenguaje ejecutivo</div>
+    <h2>¿Cómo viajan los datos en GCP hasta su tablero?</h2>
+    <p class="sub">La bodega opera con flujos automatizados de datos (pipelines de ingesta y procesamiento estilo <strong>Dataflow / Dataform / Cloud Composer</strong>) organizados en 3 capas de calidad —<strong>Bronce, Plata y Oro</strong>— para asegurar confiabilidad de extremo a extremo.</p>
+
+    <div class="gcp-flow">
+      <div class="gcp-step">
+        <h3>Fuentes Corporativas</h3>
+        <p>Sistemas transaccionales SIARP, SISE, SII-FA, operador BALU, insumos de Actuaría y archivos planos regulatorios.</p>
+        <span class="gcp-pill">Origen seguro vía VPN / GCP</span>
+      </div>
+      <div class="gcp-step">
+        <h3>Flujo y Procesamiento</h3>
+        <p>Pipelines automatizados (ingesta incremental diaria y procesamiento escalable en nube) que extraen solo novedades sin afectar los sistemas core.</p>
+        <span class="gcp-pill">Dataflow · Composer · Dataform</span>
+      </div>
+      <div class="gcp-step">
+        <h3>Bodega en BigQuery</h3>
+        <p><strong>Bronce:</strong> dato crudo trazable.<br><strong>Plata:</strong> entidades limpias y estandarizadas.<br><strong>Oro:</strong> indicadores oficiales listos para negocio.</p>
+        <span class="gcp-pill">Única fuente de verdad</span>
+      </div>
+      <div class="gcp-step gcp-step--accent">
+        <h3>Consumo Directivo</h3>
+        <p>Tableros en <strong>Looker Studio</strong>, consultas directas en BigQuery, hojas conectadas, modelos predictivos y agentes de IA.</p>
+        <span class="gcp-pill">Acceso gobernado por rol</span>
+      </div>
+    </div>
+
+    <div class="destacado">
+      <strong>Regla de oro para las Gerencias:</strong> Los equipos de negocio siempre deben consumir la <strong>Capa Oro</strong> (o los tableros oficiales conectados a ella), ya que allí las cifras cuentan con reglas de negocio homologadas, control de calidad y fecha oficial de corte.
+    </div>
+  </div>
+</section>
+
+<!-- 3. CÓMO CONSULTAR LA BODEGA EN GCP -->
+<section id="como-consultar">
+  <div class="wrap">
+    <div class="kicker">Guía práctica para Vicepresidencias y Gerencias</div>
+    <h2>¿Cómo consultar las tablas de la bodega en GCP?</h2>
+    <p class="sub">Cualquier Vicepresidencia puede aprovechar la información de GCP sin necesidad de construir bases paralelas. Existen <strong>3 modalidades de consumo</strong> según el perfil de su equipo:</p>
+
+    <div class="grid g3" style="margin-bottom:26px">
+      <div class="card">
+        <div class="kicker">Para Vicepresidentes y Gerentes</div>
+        <h3>1. Tableros en Looker Studio</h3>
+        <p>Consulta visual, interactiva y sin código sobre los <strong>11 tableros corporativos</strong> con filtros ejecutivos, comparativos y exportación inmediata para comités.</p>
+      </div>
+      <div class="card card--navy">
+        <div class="kicker">Para Analistas y Líderes de Área</div>
+        <h3>2. BigQuery Studio y Hojas Conectadas</h3>
+        <p>Acceso de <strong>solo lectura</strong> a los datasets certificados en BigQuery para cruces a medida o conexión directa con Google Sheets / Excel sin descargar archivos pesados.</p>
+      </div>
+      <div class="card">
+        <div class="kicker">Para Ciencia de Datos e Innovación</div>
+        <h3>3. Modelos Predictivos y Agentes IA</h3>
+        <p>Consumo directo de tablas gobernadas en GCP para entrenar modelos analíticos, automatizar alertas y alimentar agentes conversacionales de negocio.</p>
+      </div>
+    </div>
+
+    <h3 style="margin-bottom:14px">Ruta en 4 pasos para habilitar a su equipo</h3>
+    <ol class="pasos">
+      <li>
+        <div class="n">1</div>
+        <div>
+          <h3>Defina la decisión y la cadencia requerida</h3>
+          <p>Identifique si su necesidad requiere seguimiento operativo <strong>diario</strong> (afiliación, recaudo, rutas médicas, producción) o cifras de <strong>cierre mensual</strong> (reservas, siniestralidad, MUSA, estados técnicos).</p>
+        </div>
+      </li>
+      <li>
+        <div class="n">2</div>
+        <div>
+          <h3>Solicite acceso gobernado por perfil</h3>
+          <p>Gestione el permiso de lectura para su equipo (cuenta corporativa <code>@positiva.com.co</code>) indicando el dominio de información requerido, garantizando seguridad y protección de datos personales.</p>
+        </div>
+      </li>
+      <li>
+        <div class="n">3</div>
+        <div>
+          <h3>Verifique siempre la fecha de corte en las tablas</h3>
+          <p>Todas las tablas de la bodega incorporan su <strong>fecha de corte</strong>; téngala siempre en cuenta al filtrar y analizar los datos para asegurar que las cifras llevadas a comité correspondan al periodo exacto requerido.</p>
+        </div>
+      </li>
+      <li>
+        <div class="n">4</div>
+        <div>
+          <h3>Consulte la Capa Oro o solicite una vista dedicada</h3>
+          <p>Si su Vicepresidencia requiere un cruce nuevo (por ejemplo, combinar recaudo con siniestralidad y afiliación), la Oficina de Estrategia y Desarrollo disponibiliza la vista certificada en BigQuery para evitar reprocesos.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- 4. DIARIO VS MENSUAL (INTERACTIVO) -->
+<section id="cadencias">
+  <div class="wrap">
+    <div class="kicker">Gobierno de cortes</div>
+    <h2>¿Qué información es diaria y cuál es mensual?</h2>
+    <p class="sub">Alterne entre pestañas para saber exactamente qué indicadores están disponibles al día siguiente y cuáles responden al cierre oficial mensual.</p>
+
+    <div class="tabs" role="tablist">
+      <button class="tab-btn is-active" data-tab="diarios">Información Diaria (101 tablas)</button>
+      <button class="tab-btn" data-tab="mensuales">17 Cierres Mensuales (570 tablas)</button>
+    </div>
+
+    <div id="tab-diarios" class="tab-panel is-active">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Dominio de negocio</th><th>Qué información se actualiza cada día</th><th>Decisiones que habilita</th></tr></thead>
+          <tbody>
+            <tr><td><span class="badge badge--orange">Afiliación y Población</span></td><td>Empresas, personas, relaciones laborales, contratos y novedades SIARP vs. BALU.</td><td>Control diario de calidad con el BPO y monitoreo de cobertura activa.</td></tr>
+            <tr><td><span class="badge badge--orange">Recaudo y Cartera</span></td><td>Planillas, pagos, cobranzas, tramos, intereses de mora y cartera de clientes.</td><td>Seguimiento diario de liquidez, recaudo y gestión de mora.</td></tr>
+            <tr><td><span class="badge badge--orange">Rutas Médicas y SII-FA</span></td><td>Siniestros, FURAT/FUREP, origen, gravedad, rehabilitación, CUPS, facturas, glosas y pagos.</td><td>Alertas tempranas de oportunidad médica y control del gasto asistencial.</td></tr>
+            <tr><td><span class="badge">Producción</span></td><td>Movimientos diarios de pólizas y emisión vinculados a la operación comercial.</td><td>Monitoreo continuo del cumplimiento de metas comerciales.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div id="tab-mensuales" class="tab-panel">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Bloque estratégico</th><th>Modelos oficiales del cierre mensual (Tablero Actualización Modelos)</th><th>Ventana habitual</th></tr></thead>
+          <tbody>
+            <tr><td><span class="badge">Base Maestra y Población</span></td><td>Dimensiones Mensuales · Población · Expuestos · Inventario de Empresas · SCG Población</td><td>Días 3 al 11</td></tr>
+            <tr><td><span class="badge badge--orange">Actuarial y Reservas</span></td><td>IBNR · Siniestralidad y Constituciones · LRS · Reserva Matemática · Movimiento Reservas (Circular 035) · Carga Archivos Actuaría</td><td>Días 12 al 24</td></tr>
+            <tr><td><span class="badge">Gestión y Negocio</span></td><td>Producción · MUSA · ALISSTA · Informe Ejecutivo · Estadísticas Presidenciales</td><td>Días 3 al 18</td></tr>
+            <tr><td><span class="badge">Entes de Control</span></td><td>Archivos Planos Regulatorios 532 y 533</td><td>Días 20 al 24</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. TABLERO DE CORTES Y GLOSARIO -->
+<section id="tablero">
+  <div class="wrap">
+    <div class="kicker">Observabilidad para la Alta Dirección</div>
+    <h2>Tablero de Control: <code>Actualización Modelos</code></h2>
+    <p class="sub">Haz clic sobre la imagen para ampliarla. Muestra el porcentaje de cumplimiento del cierre mensual (17/17 = 100,0%), el orden de ejecución y la fecha exacta de actualización de cada modelo.</p>
+    <div class="board-box">
+      <img id="boardImg" src="./imagenes/datasets_tablero.png" alt="Tablero Actualización de Modelos en GCP" />
+      <div class="board-caption">
+        <span><strong>Tablero:</strong> Actualización Modelos · <strong>Último periodo cerrado:</strong> 202610 (100,0% ejecutado)</span>
+        <span>Clic en la imagen para ampliar</span>
+      </div>
+    </div>
+
+    <div style="margin-top:28px">
+      <div class="kicker">Definiciones rápidas de GCP</div>
+      <h3 style="margin-bottom:12px">Glosario para directivos</h3>
+      <details>
+        <summary>¿Qué es BigQuery?</summary>
+        <div class="cuerpo">Es la bodega de datos analítica en Google Cloud donde residen los más de 11.825 millones de registros de Positiva. Permite consultar grandes volúmenes en segundos sin afectar el rendimiento de los sistemas transaccionales.</div>
+      </details>
+      <details>
+        <summary>¿Qué son Dataflow, Cloud Composer y Dataform?</summary>
+        <div class="cuerpo">Son los motores en la nube que <strong>mueven, orquestan y transforman</strong> los datos automáticamente cada madrugada y cada cierre mensual, asegurando que las tablas lleguen limpias, completas y sin intervención manual.</div>
+      </details>
+      <details>
+        <summary>¿Por qué existe un orden de ejecución en los 17 modelos mensuales?</summary>
+        <div class="cuerpo">Porque modelos como Siniestralidad, Producción, MUSA o Reservas dependen de que primero cierren <strong>Dimensiones Mensuales</strong> y <strong>Población</strong>. Respetar ese orden garantiza que las cifras de todas las Vicepresidencias cuadren al peso.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<div id="imgModal" class="modal" role="dialog" aria-modal="true" aria-label="Vista ampliada del tablero">
+  <div class="modal__box">
+    <div class="modal__top">
+      <strong style="color:var(--azul)">Tablero — Actualización de Modelos en GCP</strong>
+      <button class="btn-print" id="closeModal">Cerrar</button>
+    </div>
+    <img id="modalImg" class="modal__img" src="" alt="Vista ampliada" />
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <b>Positiva Compañía de Seguros S.A.</b> · Guía para Vicepresidentes y Gerentes · Sección Cata · Estándar visual <code>MIS_4_1_3_MA06</code> V04.
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('.tab-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach((b) => b.classList.remove('is-active'));
+      document.querySelectorAll('.tab-panel').forEach((p) => p.classList.remove('is-active'));
+      btn.classList.add('is-active');
+      document.getElementById('tab-' + btn.dataset.tab).classList.add('is-active');
+    });
+  });
+
+  const modal = document.getElementById('imgModal');
+  const modalImg = document.getElementById('modalImg');
+  document.getElementById('boardImg').addEventListener('click', (e) => {
+    modalImg.src = e.target.src;
+    modal.classList.add('is-open');
+  });
+  document.getElementById('closeModal').addEventListener('click', () => modal.classList.remove('is-open'));
+  modal.addEventListener('click', (e) => { if (e.target === modal) modal.classList.remove('is-open'); });
+</script>
+</body>
+</html>

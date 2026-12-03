@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Comparativo SIARP vs. BALU · Guía para Directivos — Positiva Compañía de Seguros</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../../docs/marca/positiva_brand.css" />
+<style>
+  :root {
+    --naranja: var(--positiva-orange, #FF7500);
+    --naranja-suave: #FFF3E8;
+    --azul: var(--positiva-navy, #003145);
+    --azul-2: var(--positiva-slate-700, #224459);
+    --azul-suave: var(--positiva-slate-50, #EDEFF2);
+    --texto: var(--positiva-slate-900, #1B3B51);
+    --texto-2: var(--positiva-slate-500, #496271);
+    --linea: var(--positiva-slate-100, #E1E5EA);
+    --fondo: var(--positiva-slate-50, #EDEFF2);
+    --blanco: var(--positiva-white, #FFFFFF);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: var(--font-corporate, "Montserrat", Arial, sans-serif); color: var(--texto); background: var(--fondo); line-height: 1.6; font-size: 15.5px; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+  nav { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.97); backdrop-filter: blur(6px); border-bottom: 3px solid var(--naranja); }
+  nav .wrap { display: flex; align-items: center; gap: 14px; height: 60px; overflow-x: auto; white-space: nowrap; }
+  .volver { display: inline-flex; align-items: center; gap: 6px; background: var(--azul-suave); color: var(--azul); font-weight: 700; font-size: 12.5px; padding: 6px 12px; border-radius: 6px; text-decoration: none; border: 1px solid var(--linea); }
+  .volver:hover { background: var(--naranja); color: #fff; border-color: var(--naranja); }
+  .marca { font-weight: 800; color: var(--azul); margin-right: auto; font-size: 15px; display: flex; align-items: center; gap: 8px; }
+  .marca-pill { background: var(--naranja); color: #fff; font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 4px; letter-spacing: .04em; }
+  .marca span { color: var(--naranja); }
+  nav a.nav-link { text-decoration: none; color: var(--texto-2); font-size: 13px; font-weight: 600; }
+  nav a.nav-link:hover { color: var(--naranja); }
+  .btn-print { background: var(--azul); color: #fff; border: none; border-radius: 6px; padding: 6px 12px; font-family: inherit; font-size: 12px; font-weight: 700; cursor: pointer; }
+  .btn-print:hover { background: var(--naranja); }
+
+  .subnav-bar { background: var(--blanco); border-bottom: 1px solid var(--linea); padding: 10px 0; }
+  .subnav-bar .wrap { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 12.5px; }
+  .subnav-label { font-weight: 700; color: var(--texto-2); margin-right: 4px; }
+  .pill-nav { text-decoration: none; padding: 5px 12px; border-radius: 999px; font-weight: 600; color: var(--azul); background: var(--azul-suave); border: 1px solid var(--linea); }
+  .pill-nav.is-current { background: var(--naranja); color: #fff; border-color: var(--naranja); }
+  .pill-nav:hover:not(.is-current) { border-color: var(--naranja); color: var(--naranja); }
+
+  header.hero { background: var(--azul); color: #fff; padding: 54px 0 48px; position: relative; overflow: hidden; border-bottom: 4px solid var(--naranja); }
+  header.hero::after { content: ""; position: absolute; right: -130px; top: -130px; width: 370px; height: 370px; border-radius: 50%; background: var(--naranja); }
+  header.hero::before { content: ""; position: absolute; right: 120px; bottom: -55px; width: 150px; height: 150px; border-radius: 50%; border: 2px solid rgba(255,255,255,.28); }
+  .hero .wrap { position: relative; z-index: 1; }
+  .etiqueta { display: inline-block; font-size: 11.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; background: var(--naranja); color: #fff; padding: 5px 12px; border-radius: 999px; margin-bottom: 14px; }
+  .hero h1 { color: #fff; font-size: clamp(26px, 4vw, 42px); font-weight: 800; line-height: 1.14; margin: 0 0 12px; max-width: 780px; }
+  .hero h1 span { color: var(--naranja); }
+  .hero p { font-size: 16.5px; max-width: 730px; margin: 0; color: #E1E5EA; }
+
+  section { padding: 50px 0; border-bottom: 1px solid var(--linea); }
+  section:nth-of-type(even) { background: var(--blanco); }
+  .kicker { color: var(--naranja); font-weight: 700; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 6px; }
+  h2 { font-size: 26px; color: var(--azul); margin: 0 0 8px; font-weight: 800; }
+  .sub { color: var(--texto-2); font-size: 15.5px; margin: 0 0 26px; max-width: 820px; }
+  h3 { color: var(--azul); font-size: 17px; margin: 0 0 8px; font-weight: 700; }
+
+  .kpi-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 24px; }
+  .grid { display: grid; gap: 18px; }
+  .g2 { grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); }
+  .g3 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+
+  .card { background: var(--blanco); border: 1px solid var(--linea); border-top: 4px solid var(--naranja); border-radius: 12px; padding: 20px; box-shadow: var(--shadow-card); }
+  section:nth-of-type(even) .card { background: var(--fondo); }
+  .card--navy { border-top-color: var(--azul); }
+  .card p { margin: 0; color: var(--texto-2); font-size: 14.5px; }
+  .card ul { margin: 8px 0 0; padding-left: 18px; color: var(--texto-2); font-size: 14.5px; }
+  .card li { margin: 6px 0; }
+  .card li b { color: var(--texto); }
+
+  .objetivo { background: var(--azul); color: #fff; border-radius: 14px; padding: 26px 30px; margin-bottom: 24px; border-left: 6px solid var(--naranja); }
+  .objetivo .kicker { color: var(--naranja); }
+  .objetivo p { font-size: 18px; line-height: 1.5; margin: 0; }
+
+  .destacado { background: var(--naranja-suave); border-left: 4px solid var(--naranja); border-radius: 8px; padding: 16px 20px; margin-top: 22px; font-size: 15px; }
+  .destacado strong { color: var(--azul); }
+
+  /* Estructura de 6 secciones del tablero */
+  .secciones-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+  .sec-tile { background: var(--blanco); border: 1px solid var(--linea); border-radius: 10px; padding: 16px; border-left: 4px solid var(--azul); }
+  section:nth-of-type(even) .sec-tile { background: var(--fondo); }
+  .sec-tile--orange { border-left-color: var(--naranja); }
+  .sec-tile--muted { border-left-color: #B3C0C9; opacity: .9; }
+  .sec-tile .tag { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--azul-suave); color: var(--azul); margin-bottom: 6px; }
+  .sec-tile--orange .tag { background: var(--naranja-suave); color: var(--naranja); }
+  .sec-tile p { margin: 4px 0 0; font-size: 13.8px; color: var(--texto-2); }
+
+  /* Tabs interactivas */
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+  .tab-btn { font-family: inherit; font-size: 13px; font-weight: 700; padding: 8px 16px; border-radius: 999px; border: 1px solid #B3C0C9; background: var(--blanco); color: var(--azul); cursor: pointer; }
+  .tab-btn.is-active { background: var(--naranja); border-color: var(--naranja); color: #fff; }
+  .tab-panel { display: none; }
+  .tab-panel.is-active { display: block; }
+
+  .table-wrap { overflow-x: auto; border-radius: 10px; border: 1px solid var(--linea); background: var(--blanco); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  thead th { background: var(--azul); color: #fff; text-align: left; padding: 11px 14px; font-weight: 700; }
+  tbody td { padding: 10px 14px; border-top: 1px solid var(--linea); color: var(--texto); vertical-align: top; }
+  tbody tr:nth-child(even) { background: var(--azul-suave); }
+  .badge { display: inline-block; font-size: 11.5px; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: var(--azul); color: #fff; white-space: nowrap; }
+  .badge--orange { background: var(--naranja); }
+
+  /* Pasos de lectura */
+  .pasos { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+  .pasos li { display: grid; grid-template-columns: 46px 1fr; gap: 16px; align-items: start; background: var(--blanco); border: 1px solid var(--linea); border-radius: 12px; padding: 18px; box-shadow: var(--shadow-card); }
+  section:nth-of-type(even) .pasos li { background: var(--fondo); }
+  .pasos .n { width: 40px; height: 40px; border-radius: 50%; background: var(--azul); color: #fff; font-weight: 800; font-size: 16px; display: flex; align-items: center; justify-content: center; }
+  .pasos h3 { margin-bottom: 4px; font-size: 16.5px; }
+  .pasos p { margin: 0; color: var(--texto-2); font-size: 14.5px; }
+
+  .semaforo { display: inline-flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+  .sem-pill { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; }
+  .sem-verde { background: #E6F4EA; color: #137333; }
+  .sem-rojo { background: #FCE8E6; color: #C5221F; }
+
+  .pregunta { display: flex; gap: 14px; align-items: flex-start; }
+  .pregunta .ico { flex: 0 0 38px; height: 38px; border-radius: 10px; background: var(--naranja); color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; font-size: 17px; }
+
+  /* Tablero */
+  .board-box { background: var(--blanco); border: 1px solid var(--linea); border-radius: 12px; padding: 16px; box-shadow: var(--shadow-card); }
+  .board-box img { width: 100%; border-radius: 8px; border: 1px solid var(--linea); display: block; cursor: zoom-in; }
+  .board-caption { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 10px; font-size: 12.8px; color: var(--texto-2); }
+
+  /* Glosario */
+  details { background: var(--blanco); border: 1px solid var(--linea); border-radius: 10px; margin-bottom: 10px; }
+  summary { cursor: pointer; padding: 13px 18px; font-weight: 700; color: var(--azul); list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; color: var(--naranja); font-size: 20px; line-height: 1; font-weight: 800; }
+  details[open] summary::after { content: "–"; }
+  details .cuerpo { padding: 0 18px 14px; color: var(--texto-2); font-size: 14.5px; }
+
+  .modal { display: none; position: fixed; inset: 0; background: rgba(0, 49, 69, 0.9); z-index: 100; align-items: center; justify-content: center; padding: 24px; }
+  .modal.is-open { display: flex; }
+  .modal__box { background: #fff; border-radius: 12px; max-width: 1120px; width: 100%; padding: 16px; border-top: 4px solid var(--naranja); }
+  .modal__top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .modal__img { width: 100%; max-height: 78vh; object-fit: contain; border-radius: 8px; border: 1px solid var(--linea); }
+
+  footer { background: var(--azul); color: #B3C0C9; padding: 28px 0; font-size: 13px; border-top: 4px solid var(--naranja); }
+  footer b { color: #fff; }
+
+  @media print {
+    nav, .subnav-bar, .positiva-vigilado, .modal, .btn-print { display: none !important; }
+    body { background: #fff; font-size: 12.5px; }
+    section { padding: 20px 0; }
+    .card, .sec-tile, .pasos li, .board-box { break-inside: avoid; box-shadow: none; }
+    .tab-panel { display: block !important; margin-bottom: 14px; }
+  }
+</style>
+</head>
+<body>
+<div class="positiva-vigilado">Vigilado Superintendencia Financiera de Colombia</div>
+
+<nav aria-label="Navegación principal">
+  <div class="wrap">
+    <a class="volver" href="../../index.html">← Portafolio VPs</a>
+    <div class="marca">
+      <span class="marca-pill">POSITIVA</span>
+      <div>Comparativo <span>SIARP vs. BALU</span></div>
+    </div>
+    <a class="nav-link" href="#que-es">Qué es</a>
+    <a class="nav-link" href="#estructura">Estructura</a>
+    <a class="nav-link" href="#lectura">Cómo leerlo</a>
+    <a class="nav-link" href="#entidades">Qué valida</a>
+    <a class="nav-link" href="#decisiones">Decisiones</a>
+    <a class="nav-link" href="#tablero">Tablero</a>
+    <button class="btn-print" onclick="window.print()">Imprimir / PDF</button>
+  </div>
+</nav>
+
+<div class="subnav-bar" aria-label="Guías de sección Cata">
+  <div class="wrap">
+    <span class="subnav-label">Guías Directivas · Sección Cata:</span>
+    <a class="pill-nav is-current" href="./comparativo-siarp-bpo.html">1. Comparativo SIARP vs. BALU</a>
+    <a class="pill-nav" href="./rutas-atencion.html">2. Rutas de Atención</a>
+    <a class="pill-nav" href="./datasets-etls.html">3. Bodega de Datos en GCP</a>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Control diario de calidad entre <span>SIARP y el BPO (BALU)</span></h1>
+    <p>Un tablero gerencial de lectura progresiva —de los volúmenes totales al detalle por caso— que garantiza que la información de afiliaciones que opera BALU coincida día a día con el sistema core de Positiva.</p>
+  </div>
+</header>
+
+<!-- 1. QUÉ ES Y OBJETIVO -->
+<section id="que-es">
+  <div class="wrap">
+    <div class="kicker">El producto</div>
+    <h2>¿Qué es el Tablero Comparativo SIARP vs. BALU?</h2>
+    <p class="sub">Es la herramienta oficial de control y seguimiento conjunto entre Positiva y su Operador Logístico (BALU) para validar diariamente que las bases de <strong>Empresas</strong>, <strong>Relaciones Laborales</strong> y <strong>Personas</strong> estén sincronizadas, detectar inconsistencias a tiempo y medir la reducción real de brechas semana a semana.</p>
+
+    <div class="destacado">
+      <strong>Valor para la gestión:</strong> El tablero no solo muestra cuántas diferencias existen hoy; mide si el plan de trabajo conjunto entre Positiva y BALU está logrando <strong>cerrar brechas cada día</strong> o si surgió una nueva desviación que requiere escalamiento.
+    </div>
+  </div>
+</section>
+
+<!-- 2. ESTRUCTURA DEL TABLERO (SEGÚN MANUAL DE USUARIO) -->
+<section id="estructura">
+  <div class="wrap">
+    <div class="kicker">Navegación del tablero (Manual de Usuario)</div>
+    <h2>Estructura progresiva en 6 secciones</h2>
+    <p class="sub">El tablero en Looker Studio está diseñado para leerse de lo general a lo particular mediante botones de navegación superior, acompañados de fecha de última actualización y filtros interactivos.</p>
+
+    <div class="secciones-grid">
+      <div class="sec-tile sec-tile--orange">
+        <span class="tag">Sección 1 · IA Generativa</span>
+        <h3>Resumen semanal con Gemini</h3>
+        <p>Compara automáticamente las cifras frente a la semana anterior para destacar el panorama general y las diferencias con mayor y menor aumento por entidad.</p>
+      </div>
+      <div class="sec-tile sec-tile--orange">
+        <span class="tag">Sección 2 · Vista Macro</span>
+        <h3>Cifras Generales</h3>
+        <p>Compara volúmenes totales activos en SIARP vs. BALU (Empresas, RL, Personas y Sedes) para alertar desbalances de migración o sincronización.</p>
+      </div>
+      <div class="sec-tile">
+        <span class="tag">Sección 3</span>
+        <h3>Diferencias Empresas</h3>
+        <p>Control diario de 11 reglas: estado de afiliación, tarifa, actividad económica, representante legal y fechas clave.</p>
+      </div>
+      <div class="sec-tile sec-tile--orange">
+        <span class="tag">Sección 4</span>
+        <h3>Diferencias Relaciones Laborales</h3>
+        <p>Control diario de 14 reglas: vinculaciones activas, salario mensual, teletrabajo, ocupación y vigencias contractuales.</p>
+      </div>
+      <div class="sec-tile">
+        <span class="tag">Sección 5</span>
+        <h3>Diferencias Personas</h3>
+        <p>Control diario de 16 reglas: identidad del afiliado, EPS, AFP, ubicación y datos de contacto.</p>
+      </div>
+      <div class="sec-tile sec-tile--muted">
+        <span class="tag">Sección 6 · En definición</span>
+        <h3>Diferencias Sede Empresa</h3>
+        <p>En pausa técnica mientras se estandariza la llave de identificación de sucursal entre ambos sistemas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. CÓMO LEERLO EN COMITÉ DIRECTIVO -->
+<section id="lectura">
+  <div class="wrap">
+    <div class="kicker">Guía de lectura para Vicepresidentes y Gerentes</div>
+    <h2>Cómo interpretar cada vista en menos de 2 minutos</h2>
+    <p class="sub">Cada sección de diferencias (Empresas, Relaciones Laborales y Personas) comparte exactamente la misma lectura en 4 bloques:</p>
+
+    <ol class="pasos">
+      <li>
+        <div class="n">1</div>
+        <div>
+          <h3>Encabezado de control y semáforo de “Diferencias solucionadas”</h3>
+          <p>Muestra el total de registros activos en SIARP y en BALU, las diferencias de hoy, las del día anterior y la variación neta.</p>
+          <div class="semaforo">
+            <span class="sem-pill sem-verde">Verde: las diferencias disminuyeron (mejora)</span>
+            <span class="sem-pill sem-rojo">Rojo: las diferencias aumentaron (requiere revisión)</span>
+          </div>
+        </div>
+      </li>
+      <li>
+        <div class="n">2</div>
+        <div>
+          <h3>Evolución histórica diaria (barras y áreas por causa principal)</h3>
+          <p>Permite distinguir en segundos si un aumento de diferencias es una <strong>tendencia sostenida</strong> o un <strong>pico puntual</strong> de un solo día. El gráfico de áreas destaca las 4 causas de mayor volumen más la categoría “Otros”.</p>
+        </div>
+      </li>
+      <li>
+        <div class="n">3</div>
+        <div>
+          <h3>Distribución por año de afiliación y ranking de inconsistencias</h3>
+          <p>Responde una pregunta directiva clave: <strong>¿la brecha viene de registros históricos antiguos o de afiliaciones nuevas de este año?</strong> El ranking lateral ordena las causas de mayor a menor volumen para priorizar esfuerzo.</p>
+        </div>
+      </li>
+      <li>
+        <div class="n">4</div>
+        <div>
+          <h3>Tabla de detalle y filtro rápido por código de diferencia</h3>
+          <p>Permite bajar al registro puntual para validación operativa. Si su equipo desea auditar varias reglas a la vez, basta escribir sus códigos separados por barra vertical en el buscador (ejemplo: <strong><code>412|404|402</code></strong> para revisar Tarifa, Actividad Económica y Estado simultáneamente) y presionar <em>Enter</em>.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- 4. QUÉ VALIDA POR ENTIDAD (INTERACTIVO) -->
+<section id="entidades">
+  <div class="wrap">
+    <div class="kicker">Enfoque de riesgo de negocio</div>
+    <h2>¿Qué inconsistencias críticas protege cada entidad?</h2>
+    <p class="sub">Seleccione una entidad para ver las principales reglas y su impacto directo en la operación de Positiva.</p>
+
+    <div class="tabs" role="tablist">
+      <button class="tab-btn is-active" data-tab="emp">Empresas (11 reglas)</button>
+      <button class="tab-btn" data-tab="rl">Relaciones Laborales (14 reglas)</button>
+      <button class="tab-btn" data-tab="per">Personas (16 reglas)</button>
+    </div>
+
+    <div id="tab-emp" class="tab-panel is-active">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Código</th><th>Qué valida entre SIARP y BALU</th><th>Por qué le importa a la Gerencia</th></tr></thead>
+          <tbody>
+            <tr><td><span class="badge badge--orange">401 · 402 · 403</span></td><td>Empresas activas en un sistema pero ausentes o con distinto estado en el otro.</td><td>Impacto directo en facturación, recaudo, cartera y vigencia de cobertura.</td></tr>
+            <tr><td><span class="badge badge--orange">404 · 412</span></td><td>Diferencias en <strong>Actividad Económica</strong> o <strong>Tarifa</strong> aplicada.</td><td>Riesgo de subvaloración o sobrecobro en liquidación de aportes.</td></tr>
+            <tr><td><span class="badge">408 · 409 · 410</span></td><td>Fechas de radicación, afiliación efectiva y retiro/inactivación.</td><td>Trazabilidad legal ante reclamaciones y reportes regulatorios.</td></tr>
+            <tr><td><span class="badge">405 · 406 · 411</span></td><td>Ubicación (departamento/municipio), dígito de verificación y representante legal.</td><td>Consistencia jurídica y calidad de la base maestra de clientes.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div id="tab-rl" class="tab-panel">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Código</th><th>Qué valida entre SIARP y BALU</th><th>Por qué le importa a la Gerencia</th></tr></thead>
+          <tbody>
+            <tr><td><span class="badge badge--orange">101 · 103</span></td><td>Trabajadores activos en SIARP no registrados en BALU (o viceversa).</td><td>Riesgo crítico de desprotección ante accidentes de trabajo o doble cobro.</td></tr>
+            <tr><td><span class="badge badge--orange">105</span></td><td>Diferencias en <strong>Salario Mensual</strong> reportado.</td><td>Impacta directamente la base de cotización (IBC) y el pago de incapacidades.</td></tr>
+            <tr><td><span class="badge badge--orange">112</span></td><td>Diferente marcador de <strong>Teletrabajo</strong>.</td><td>Clasificación del riesgo laboral y programas de prevención.</td></tr>
+            <tr><td><span class="badge">106 · 108 · 113 · 114</span></td><td>Fechas de inicio/fin de vinculación y de contrato, ocupación y actividad económica.</td><td>Integridad contractual y cálculo exacto de población expuesta.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div id="tab-per" class="tab-panel">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Código</th><th>Qué valida entre SIARP y BALU</th><th>Por qué le importa a la Gerencia</th></tr></thead>
+          <tbody>
+            <tr><td><span class="badge badge--orange">201 · 202</span></td><td>Personas con relación laboral activa en un sistema y ausente en el otro.</td><td>Asegura consistencia total sobre la población asegurada activa.</td></tr>
+            <tr><td><span class="badge badge--orange">205 · 207</span></td><td>Diferencias en <strong>EPS</strong> o <strong>AFP</strong> del trabajador.</td><td>Clave para recobros, articulación clínica y seguridad social.</td></tr>
+            <tr><td><span class="badge">209 · 210 · 211 · 212</span></td><td>Departamento, municipio, dirección y teléfono del afiliado.</td><td>Asegura contactabilidad oportuna en gestión médica y red asistencial.</td></tr>
+            <tr><td><span class="badge">203 · 204 · 213–216</span></td><td>Fecha de nacimiento, sexo, nombres y apellidos.</td><td>Calidad de identidad única del afiliado en toda la compañía.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. PREGUNTAS Y DECISIONES -->
+<section id="decisiones">
+  <div class="wrap">
+    <div class="kicker">Valor en la gestión directiva</div>
+    <h2>Preguntas clave que responde el tablero</h2>
+    <div class="grid g3">
+      <div class="card">
+        <div class="pregunta">
+          <div class="ico">1</div>
+          <div>
+            <h3>¿El BPO está cerrando brechas semana a semana?</h3>
+            <p>El reporte semanal resume el avance neto: por ejemplo, entre el 23 y 30 de noviembre <strong>Empresas</strong> redujo diferencias en <strong>-0,23%</strong> y <strong>Personas</strong> en <strong>-10,53%</strong>, mientras <strong>Relaciones Laborales</strong> alertó un alza de <strong>+7,69%</strong>, permitiendo actuar de inmediato.</p>
+          </div>
+        </div>
+      </div>
+      <div class="card card--navy">
+        <div class="pregunta">
+          <div class="ico">2</div>
+          <div>
+            <h3>¿Los volúmenes globales están sincronizados?</h3>
+            <p>La pestaña <em>Cifras Generales</em> valida en un vistazo que SIARP y BALU mantengan coherencia en el total de empresas activas (~542,8 mil), relaciones laborales (~3,7 M) y personas (~3,3 M).</p>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="pregunta">
+          <div class="ico">3</div>
+          <div>
+            <h3>¿Dónde concentrar al equipo de Afiliaciones y BALU?</h3>
+            <p>El ranking por código permite atacar el 80% del problema: priorizando empresas/afiliados activos faltantes (<strong>401, 101, 201</strong>) y variables financieras críticas como <strong>Salario (105)</strong> y <strong>Tarifa (412)</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. TABLERO Y SOPORTE -->
+<section id="tablero">
+  <div class="wrap">
+    <div class="kicker">Visualización oficial y soporte</div>
+    <h2>Vista del tablero en Looker Studio</h2>
+    <p class="sub">Haz clic sobre la imagen para ampliarla. El acceso al tablero se realiza mediante cuenta corporativa (<code>@positiva.com.co</code>) y las solicitudes de soporte o mejoras se gestionan a través de la <strong>Mesa de Servicio Aranda</strong>.</p>
+    <div class="board-box">
+      <img id="boardImg" src="./imagenes/comparativo_tablero_2.png" alt="Tablero Comparativo SIARP vs. BALU" />
+      <div class="board-caption">
+        <span><strong>Tablero:</strong> Comparativo SIARP vs. BALU · <strong>Frecuencia:</strong> Diario (&lt; 8:00 a.m. COT) + Reporte Semanal</span>
+        <span>Clic en la imagen para ampliar</span>
+      </div>
+    </div>
+
+    <div style="margin-top:28px">
+      <div class="kicker">Definiciones rápidas</div>
+      <h3 style="margin-bottom:12px">Glosario para directivos</h3>
+      <details>
+        <summary>¿Qué significa “Diferencias solucionadas” en verde o rojo?</summary>
+        <div class="cuerpo">Compara las diferencias de hoy contra el día anterior. En <strong>verde</strong> indica que se redujeron las inconsistencias; en <strong>rojo</strong> advierte que crecieron y amerita revisión con el operador logístico.</div>
+      </details>
+      <details>
+        <summary>¿Cómo accede BALU a corregir las diferencias?</summary>
+        <div class="cuerpo">BALU cuenta con acceso controlado de <strong>solo lectura</strong> sobre los resultados consolidados del comparativo en la nube, lo que le permite descargar únicamente los casos con diferencia y subsanarlos sin acceder a bases transaccionales internas de Positiva.</div>
+      </details>
+      <details>
+        <summary>¿Por qué la pestaña de Sedes y Centros de Trabajo aparece pausada?</summary>
+        <div class="cuerpo">Según el Manual de Usuario oficial, está pendiente homologar la llave de identificación de sucursal entre SIARP y BALU para garantizar comparaciones exactas sin falsas alertas.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<div id="imgModal" class="modal" role="dialog" aria-modal="true" aria-label="Vista ampliada del tablero">
+  <div class="modal__box">
+    <div class="modal__top">
+      <strong style="color:var(--azul)">Tablero — Modelo Comparativo SIARP vs. BPO (BALU)</strong>
+      <button class="btn-print" id="closeModal">Cerrar</button>
+    </div>
+    <img id="modalImg" class="modal__img" src="" alt="Vista ampliada" />
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <b>Positiva Compañía de Seguros S.A.</b> · Guía para Vicepresidentes y Gerentes · Sección Cata · Estándar visual <code>MIS_4_1_3_MA06</code> V04.
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('.tab-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach((b) => b.classList.remove('is-active'));
+      document.querySelectorAll('.tab-panel').forEach((p) => p.classList.remove('is-active'));
+      btn.classList.add('is-active');
+      document.getElementById('tab-' + btn.dataset.tab).classList.add('is-active');
+    });
+  });
+
+  const modal = document.getElementById('imgModal');
+  const modalImg = document.getElementById('modalImg');
+  document.getElementById('boardImg').addEventListener('click', (e) => {
+    modalImg.src = e.target.src;
+    modal.classList.add('is-open');
+  });
+  document.getElementById('closeModal').addEventListener('click', () => modal.classList.remove('is-open'));
+  modal.addEventListener('click', (e) => { if (e.target === modal) modal.classList.remove('is-open'); });
+</script>
+</body>
+</html>

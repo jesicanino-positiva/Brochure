@@ -60,7 +60,8 @@ window.PORTAFOLIO_POSITIVA = [
     usuarios: "Gerencia de Afiliaciones y Novedades, Gerencia  Recaudo y Cartera, Gerencia Medica, Oficina de Estrategia y Desarrollo (OEYD), Oficina de Tecnologías de la Información (OTI) y equipo técnico de BALU (acceso de solo lectura en BigQuery para subsanación diaria).",
     preguntas: "¿Estamos reduciendo brechas con BALU? (ej. en Empresas -0,23% y Personas -10,53% semanal, mientras RL alertó +7,69%). ¿Qué empresas/trabajadores activos en SIARP faltan en BALU (reglas 401, 101, 201)? ¿Hay diferencias en salario, tarifa, actividad económica, teletrabajo o fechas de vinculación?",
     imagen: "./secciones/cata/imagenes/comparativo_tablero_2.png",
-    ficha: "./secciones/cata/README.md"
+    ficha: "./secciones/cata/README.md",
+    guia: "./secciones/cata/comparativo-siarp-bpo.html"
   },
   {
     id: "ruta-atencion",
@@ -74,7 +75,8 @@ window.PORTAFOLIO_POSITIVA = [
     usuarios: "Gerencia Médica, Vicepresidencia de Operaciones / ARL, Prestaciones Asistenciales y Económicas, Rehabilitación Integral y OYED.",
     preguntas: "¿Dónde hay cuellos de botella? (ej. 894 casos >3 días sin gravedad, 8.266 sin ingreso a rehabilitación, 12.415 sin cierre). ¿Qué sectores y diagnósticos concentran costo e incapacidad? ¿Existen incapacidades o prestaciones posteriores a PCL (13.740 casos)?",
     imagen: "./secciones/cata/imagenes/ruta_atencion_tablero.png",
-    ficha: "./secciones/cata/README.md"
+    ficha: "./secciones/cata/README.md",
+    guia: "./secciones/cata/rutas-atencion.html"
   },
   {
     id: "datasets",
@@ -88,7 +90,8 @@ window.PORTAFOLIO_POSITIVA = [
     usuarios: "Toda la compañia.",
     preguntas: "¿Puede mi Vicepresidencia usar directamente la información de GCP? Sí: los equipos habilitados consultan datos gobernados en BigQuery (+11.825 M de registros en +1.400 tablas) y 11 tableros en Looker sin reprocesos manuales. ¿Qué puedo hacer con la información de la bodega? Permite cruzar datos de afiliación, recaudo, producción y siniestralidad bajo una única fuente de verdad para decisiones estratégicas, agentes IA, modelos predictivos y reportes a entes de control.",
     imagen: "./secciones/cata/imagenes/datasets_tablero.png",
-    ficha: "./secciones/cata/README.md"
+    ficha: "./secciones/cata/README.md",
+    guia: "./secciones/cata/datasets-etls.html"
   },
 
   // ================= NELSON =================

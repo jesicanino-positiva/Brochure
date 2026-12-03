@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rutas de Atención y Alertas Tempranas · Guía para Directivos — Positiva Compañía de Seguros</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../../docs/marca/positiva_brand.css" />
+<style>
+  :root {
+    --naranja: var(--positiva-orange, #FF7500);
+    --naranja-suave: #FFF3E8;
+    --azul: var(--positiva-navy, #003145);
+    --azul-suave: var(--positiva-slate-50, #EDEFF2);
+    --texto: var(--positiva-slate-900, #1B3B51);
+    --texto-2: var(--positiva-slate-500, #496271);
+    --linea: var(--positiva-slate-100, #E1E5EA);
+    --fondo: var(--positiva-slate-50, #EDEFF2);
+    --blanco: var(--positiva-white, #FFFFFF);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: var(--font-corporate, "Montserrat", Arial, sans-serif); color: var(--texto); background: var(--fondo); line-height: 1.6; font-size: 15.5px; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+  nav { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.97); backdrop-filter: blur(6px); border-bottom: 3px solid var(--naranja); }
+  nav .wrap { display: flex; align-items: center; gap: 14px; height: 60px; overflow-x: auto; white-space: nowrap; }
+  .volver { display: inline-flex; align-items: center; gap: 6px; background: var(--azul-suave); color: var(--azul); font-weight: 700; font-size: 12.5px; padding: 6px 12px; border-radius: 6px; text-decoration: none; border: 1px solid var(--linea); }
+  .volver:hover { background: var(--naranja); color: #fff; border-color: var(--naranja); }
+  .marca { font-weight: 800; color: var(--azul); margin-right: auto; font-size: 15px; display: flex; align-items: center; gap: 8px; }
+  .marca-pill { background: var(--naranja); color: #fff; font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 4px; letter-spacing: .04em; }
+  .marca span { color: var(--naranja); }
+  nav a.nav-link { text-decoration: none; color: var(--texto-2); font-size: 13px; font-weight: 600; }
+  nav a.nav-link:hover { color: var(--naranja); }
+  .btn-print { background: var(--azul); color: #fff; border: none; border-radius: 6px; padding: 6px 12px; font-family: inherit; font-size: 12px; font-weight: 700; cursor: pointer; }
+  .btn-print:hover { background: var(--naranja); }
+
+  .subnav-bar { background: var(--blanco); border-bottom: 1px solid var(--linea); padding: 10px 0; }
+  .subnav-bar .wrap { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 12.5px; }
+  .subnav-label { font-weight: 700; color: var(--texto-2); margin-right: 4px; }
+  .pill-nav { text-decoration: none; padding: 5px 12px; border-radius: 999px; font-weight: 600; color: var(--azul); background: var(--azul-suave); border: 1px solid var(--linea); }
+  .pill-nav.is-current { background: var(--naranja); color: #fff; border-color: var(--naranja); }
+  .pill-nav:hover:not(.is-current) { border-color: var(--naranja); color: var(--naranja); }
+
+  header.hero { background: var(--azul); color: #fff; padding: 54px 0 48px; position: relative; overflow: hidden; border-bottom: 4px solid var(--naranja); }
+  header.hero::after { content: ""; position: absolute; right: -130px; top: -130px; width: 370px; height: 370px; border-radius: 50%; background: var(--naranja); }
+  header.hero::before { content: ""; position: absolute; right: 120px; bottom: -55px; width: 150px; height: 150px; border-radius: 50%; border: 2px solid rgba(255,255,255,.28); }
+  .hero .wrap { position: relative; z-index: 1; }
+  .etiqueta { display: inline-block; font-size: 11.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; background: var(--naranja); color: #fff; padding: 5px 12px; border-radius: 999px; margin-bottom: 14px; }
+  .hero h1 { color: #fff; font-size: clamp(26px, 4vw, 42px); font-weight: 800; line-height: 1.14; margin: 0 0 12px; max-width: 780px; }
+  .hero h1 span { color: var(--naranja); }
+  .hero p { font-size: 16.5px; max-width: 740px; margin: 0; color: #E1E5EA; }
+
+  section { padding: 50px 0; border-bottom: 1px solid var(--linea); }
+  section:nth-of-type(even) { background: var(--blanco); }
+  .kicker { color: var(--naranja); font-weight: 700; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 6px; }
+  h2 { font-size: 26px; color: var(--azul); margin: 0 0 8px; font-weight: 800; }
+  .sub { color: var(--texto-2); font-size: 15.5px; margin: 0 0 26px; max-width: 820px; }
+  h3 { color: var(--azul); font-size: 17px; margin: 0 0 8px; font-weight: 700; }
+
+  .kpi-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 24px; }
+  .grid { display: grid; gap: 18px; }
+  .g2 { grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); }
+  .g3 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+
+  .card { background: var(--blanco); border: 1px solid var(--linea); border-top: 4px solid var(--naranja); border-radius: 12px; padding: 20px; box-shadow: var(--shadow-card); }
+  section:nth-of-type(even) .card { background: var(--fondo); }
+  .card--navy { border-top-color: var(--azul); }
+  .card p { margin: 0; color: var(--texto-2); font-size: 14.5px; }
+  .card ul { margin: 8px 0 0; padding-left: 18px; color: var(--texto-2); font-size: 14.5px; }
+  .card li { margin: 6px 0; }
+  .card li b { color: var(--texto); }
+
+  .objetivo { background: var(--azul); color: #fff; border-radius: 14px; padding: 26px 30px; margin-bottom: 24px; border-left: 6px solid var(--naranja); }
+  .objetivo .kicker { color: var(--naranja); }
+  .objetivo p { font-size: 18px; line-height: 1.5; margin: 0; }
+
+  .destacado { background: var(--naranja-suave); border-left: 4px solid var(--naranja); border-radius: 8px; padding: 16px 20px; margin-top: 22px; font-size: 15px; }
+  .destacado strong { color: var(--azul); }
+
+  /* Ciclo de vida del siniestro */
+  .ciclo { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; counter-reset: c; }
+  @media (max-width: 920px) { .ciclo { grid-template-columns: 1fr; } }
+  .hito { background: var(--blanco); border: 1px solid var(--linea); border-top: 4px solid var(--azul); border-radius: 12px; padding: 16px; }
+  section:nth-of-type(even) .hito { background: var(--fondo); }
+  .hito--accent { border-top-color: var(--naranja); background: var(--naranja-suave) !important; }
+  .hito::before { counter-increment: c; content: counter(c); display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: var(--azul); color: #fff; font-weight: 800; font-size: 13px; margin-bottom: 10px; }
+  .hito--accent::before { background: var(--naranja); }
+  .hito h3 { font-size: 15px; margin-bottom: 5px; }
+  .hito p { margin: 0; font-size: 13.5px; color: var(--texto-2); }
+
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+  .tab-btn { font-family: inherit; font-size: 13px; font-weight: 700; padding: 8px 16px; border-radius: 999px; border: 1px solid #B3C0C9; background: var(--blanco); color: var(--azul); cursor: pointer; }
+  .tab-btn.is-active { background: var(--naranja); border-color: var(--naranja); color: #fff; }
+  .tab-panel { display: none; }
+  .tab-panel.is-active { display: block; }
+
+  .table-wrap { overflow-x: auto; border-radius: 10px; border: 1px solid var(--linea); background: var(--blanco); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  thead th { background: var(--azul); color: #fff; text-align: left; padding: 11px 14px; font-weight: 700; }
+  tbody td { padding: 10px 14px; border-top: 1px solid var(--linea); color: var(--texto); vertical-align: top; }
+  tbody tr:nth-child(even) { background: var(--azul-suave); }
+  .badge { display: inline-block; font-size: 11.5px; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: var(--azul); color: #fff; white-space: nowrap; }
+  .badge--orange { background: var(--naranja); }
+
+  .pregunta { display: flex; gap: 14px; align-items: flex-start; }
+  .pregunta .ico { flex: 0 0 38px; height: 38px; border-radius: 10px; background: var(--naranja); color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; font-size: 17px; }
+
+  .board-box { background: var(--blanco); border: 1px solid var(--linea); border-radius: 12px; padding: 16px; box-shadow: var(--shadow-card); }
+  .board-box img { width: 100%; border-radius: 8px; border: 1px solid var(--linea); display: block; cursor: zoom-in; }
+  .board-caption { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 10px; font-size: 12.8px; color: var(--texto-2); }
+
+  details { background: var(--blanco); border: 1px solid var(--linea); border-radius: 10px; margin-bottom: 10px; }
+  summary { cursor: pointer; padding: 13px 18px; font-weight: 700; color: var(--azul); list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; color: var(--naranja); font-size: 20px; line-height: 1; font-weight: 800; }
+  details[open] summary::after { content: "–"; }
+  details .cuerpo { padding: 0 18px 14px; color: var(--texto-2); font-size: 14.5px; }
+
+  .modal { display: none; position: fixed; inset: 0; background: rgba(0, 49, 69, 0.9); z-index: 100; align-items: center; justify-content: center; padding: 24px; }
+  .modal.is-open { display: flex; }
+  .modal__box { background: #fff; border-radius: 12px; max-width: 1120px; width: 100%; padding: 16px; border-top: 4px solid var(--naranja); }
+  .modal__top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .modal__img { width: 100%; max-height: 78vh; object-fit: contain; border-radius: 8px; border: 1px solid var(--linea); }
+
+  footer { background: var(--azul); color: #B3C0C9; padding: 28px 0; font-size: 13px; border-top: 4px solid var(--naranja); }
+  footer b { color: #fff; }
+
+  @media print {
+    nav, .subnav-bar, .positiva-vigilado, .modal, .btn-print { display: none !important; }
+    body { background: #fff; font-size: 12.5px; }
+    section { padding: 20px 0; }
+    .card, .hito, .board-box { break-inside: avoid; box-shadow: none; }
+    .tab-panel { display: block !important; margin-bottom: 14px; }
+  }
+</style>
+</head>
+<body>
+<div class="positiva-vigilado">Vigilado Superintendencia Financiera de Colombia</div>
+
+<nav aria-label="Navegación principal">
+  <div class="wrap">
+    <a class="volver" href="../../index.html">← Portafolio VPs</a>
+    <div class="marca">
+      <span class="marca-pill">POSITIVA</span>
+      <div>Rutas de <span>Atención</span></div>
+    </div>
+    <a class="nav-link" href="#que-es">Qué es</a>
+    <a class="nav-link" href="#ciclo">Ciclo del siniestro</a>
+    <a class="nav-link" href="#explorador">Vistas, Rutas y Alertas</a>
+    <a class="nav-link" href="#decisiones">Decisiones</a>
+    <a class="nav-link" href="#tablero">Tablero</a>
+    <button class="btn-print" onclick="window.print()">Imprimir / PDF</button>
+  </div>
+</nav>
+
+<div class="subnav-bar" aria-label="Guías de sección Cata">
+  <div class="wrap">
+    <span class="subnav-label">Guías Directivas · Sección Cata:</span>
+    <a class="pill-nav" href="./comparativo-siarp-bpo.html">1. Comparativo SIARP vs. BALU</a>
+    <a class="pill-nav is-current" href="./rutas-atencion.html">2. Rutas de Atención</a>
+    <a class="pill-nav" href="./datasets-etls.html">3. Bodega de Datos en GCP</a>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Gestión integral del siniestro mediante <span>Rutas de Atención</span> y Alertas</h1>
+    <p>Visión 360° de la trayectoria de cada trabajador siniestrado —desde el aviso del accidente hasta su rehabilitación, calificación PCL y cierre— para mejorar la oportunidad clínica, contener el costo médico y priorizar casos críticos.</p>
+  </div>
+</header>
+
+<!-- 1. QUÉ ES Y VALOR DIRECTIVO -->
+<section id="que-es">
+  <div class="wrap">
+    <div class="kicker">El producto</div>
+    <h2>¿Por qué es clave para la Alta Dirección?</h2>
+    <p class="sub">Unifica en un solo tablero ejecutivo (<code>Analítica Rutas</code>) toda la historia asistencial, económica y de rehabilitación de los siniestros AT/EP en Positiva, clasificando automáticamente cada caso en <strong>9 rutas de gestión</strong> y activando <strong>10 alertas tempranas</strong>.</p>
+
+    <div class="objetivo">
+      <div class="kicker">Propósito directivo</div>
+      <p>Pasar de una gestión reactiva del siniestro a un modelo preventivo que detecta demoras en tiempos clínicos, identifica sobrecostos o incapacidades posteriores a la PCL y enfoca la capacidad médica en los casos de mayor severidad e impacto financiero.</p>
+    </div>
+
+    <div class="grid g2">
+      <div class="card">
+        <div class="kicker">Actualización y corte</div>
+        <h3>Información fresca para el comité y la operación</h3>
+        <ul>
+          <li><b>Actualización diaria:</b> siniestros, reportes FURAT/FUREP, calificación de origen, gravedad, incapacidades, rehabilitación y facturación.</li>
+          <li><b>Cierre mensual consolidado:</b> actualización oficial de diagnósticos (CIE-10) y cierres de rehabilitación integral.</li>
+          <li><b>Cobertura:</b> serie histórica completa <strong>2004 – 2026</strong> con filtros por departamento, empresa, origen, gravedad y crónico/vitalicio.</li>
+        </ul>
+      </div>
+      <div class="card card--navy">
+        <div class="kicker">Áreas que toman decisiones con este tablero</div>
+        <h3>Gobierno transversal de siniestralidad</h3>
+        <ul>
+          <li><b>Gerencia Médica y Rehabilitación Integral:</b> seguimiento a tiempos de ingreso, citas, integración laboral y cierres oportunos.</li>
+          <li><b>Vicepresidencia de Operaciones / ARL:</b> focos de siniestralidad por actividad económica, ocupación y territorio.</li>
+          <li><b>Prestaciones Asistenciales y Económicas · OEYD:</b> control de costos médicos, días de incapacidad y alertas post-PCL.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. CICLO DE VIDA DEL SINIESTRO -->
+<section id="ciclo">
+  <div class="wrap">
+    <div class="kicker">Trazabilidad extremo a extremo</div>
+    <h2>Los 5 hitos que vigila el modelo en cada siniestro</h2>
+    <p class="sub">El modelo acompaña el recorrido completo del trabajador y señala en qué hito se presenta un retraso o una desviación de costo:</p>
+
+    <div class="ciclo">
+      <div class="hito">
+        <h3>Aviso del Evento</h3>
+        <p>Radicación de FURAT/FUREP y detección de atenciones sin siniestro formalizado (&gt;3 días).</p>
+      </div>
+      <div class="hito">
+        <h3>Origen y Gravedad</h3>
+        <p>Dictamen profesional vs. común (&gt;30 días) y clasificación de gravedad (&gt;3 días).</p>
+      </div>
+      <div class="hito">
+        <h3>Atención e Incapacidad</h3>
+        <p>Prestaciones asistenciales, facturación, diagnósticos, trastornos mentales y días de IT.</p>
+      </div>
+      <div class="hito hito--accent">
+        <h3>Rehabilitación</h3>
+        <p>Ingreso oportuno (&gt;3 días), plan de readaptación, integración laboral y cierre según gravedad.</p>
+      </div>
+      <div class="hito hito--accent">
+        <h3>PCL y Control Post-Cierre</h3>
+        <p>Calificación de pérdida de capacidad laboral (&gt;30 días) y control de IT o costos posteriores.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. EXPLORADOR INTERACTIVO -->
+<section id="explorador">
+  <div class="wrap">
+    <div class="kicker">Cómo está organizado el tablero</div>
+    <h2>Explore las 6 vistas, las 9 rutas y las 10 alertas tempranas</h2>
+    <p class="sub">Seleccione una pestaña para conocer qué puede consultar su gerencia en cada componente de la solución.</p>
+
+    <div class="tabs" role="tablist">
+      <button class="tab-btn is-active" data-tab="vistas">6 Vistas Gerenciales</button>
+      <button class="tab-btn" data-tab="rutas">9 Rutas de Atención</button>
+      <button class="tab-btn" data-tab="alertas">10 Alertas Tempranas</button>
+    </div>
+
+    <div id="tab-vistas" class="tab-panel is-active">
+      <div class="grid g3">
+        <div class="card"><h3>1. Seguimiento Siniestro</h3><p>Panorama macro: evolución anual 2004–2026, mapa municipal de Colombia, estado empresa/persona, riesgo, origen, gravedad y marca crónico/vitalicio.</p></div>
+        <div class="card card--navy"><h3>2. Control y Cierres</h3><p>Programa de manejo y control: incapacidades posteriores a PCL (13.740 casos), cierres (184.234), citas, integración laboral y costo promedio por gravedad.</p></div>
+        <div class="card"><h3>3. Sector Económico</h3><p>Identifica las actividades económicas (922) y ocupaciones con mayor volumen de siniestros, mayor costo promedio de factura y más días de incapacidad.</p></div>
+        <div class="card card--navy"><h3>4. Diagnósticos y Trastornos</h3><p>Ranking Top 10 de diagnósticos (primer vs. último diagnóstico) y seguimiento focalizado a salud mental (estrés agudo, adaptación, ansiedad y depresión).</p></div>
+        <div class="card"><h3>5. Rutas de Atención</h3><p>Clasificación de la población siniestrada en las 9 rutas para asignar intensidad de acompañamiento clínico y administrativo.</p></div>
+        <div class="card card--navy"><h3>6. Alertas Tempranas</h3><p>Bandeja priorizada de casos que superan tiempos o umbrales críticos para intervención inmediata de los equipos operativos.</p></div>
+      </div>
+    </div>
+
+    <div id="tab-rutas" class="tab-panel">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Ruta</th><th>Perfil del trabajador siniestrado</th><th>Enfoque de gestión</th></tr></thead>
+          <tbody>
+            <tr><td><span class="badge">Rutas 1 y 2</span></td><td>Origen profesional sin PCL, sin condición crónica/vitalicia, incapacidad baja (&lt;15 a &lt;30 días).</td><td>Seguimiento estándar y cierre oportuno.</td></tr>
+            <tr><td><span class="badge badge--orange">Ruta 3</span></td><td>Origen profesional sin PCL, con prestaciones asistenciales e incapacidad prolongada (&gt;30 días).</td><td>Control activo de rehabilitación para evitar cronificación.</td></tr>
+            <tr><td><span class="badge">Ruta 4</span></td><td>Origen profesional (no vitalicio) con PCL y sin incapacidades posteriores.</td><td>Cierre y monitoreo administrativo de estabilidad.</td></tr>
+            <tr><td><span class="badge badge--orange">Rutas 5 y 6</span></td><td>Origen profesional (no vitalicio) con PCL que <strong>continúan generando incapacidades</strong> (activos o no activos laboralmente).</td><td>Auditoría prioritaria de pertinencia médica y contención de costos.</td></tr>
+            <tr><td><span class="badge badge--orange">Ruta 7</span></td><td>Casos <strong>Vitalicios</strong> con demanda continua de prestaciones asistenciales.</td><td>Gestión especializada de alto costo y acompañamiento integral.</td></tr>
+            <tr><td><span class="badge">Monitoreo / Fallecido</span></td><td>Origen común/sin determinar/SOAT sin demanda asistencial, o siniestros mortales.</td><td>Seguimiento de definición de origen o cierre prestacional.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div id="tab-alertas" class="tab-panel">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Foco directivo</th><th>Alertas automáticas activas</th></tr></thead>
+          <tbody>
+            <tr><td><span class="badge badge--orange">Oportunidad inicial</span></td><td><strong>Alerta 0:</strong> Multi-siniestrados (&gt;3 eventos). · <strong>Alerta 1:</strong> Atención sin FURAT/FUREP (&gt;3 días). · <strong>Alerta 2:</strong> Sin determinación de origen (&gt;30 días). · <strong>Alerta 3:</strong> Sin clasificación de gravedad (&gt;3 días).</td></tr>
+            <tr><td><span class="badge badge--orange">Rehabilitación y PCL</span></td><td><strong>Alerta 4:</strong> Sin ingreso a rehabilitación (&gt;3 días). · <strong>Alerta 5:</strong> Sin cierre de rehabilitación (30, 90 o 180 días según gravedad). · <strong>Alerta 6:</strong> Sin calificación PCL (&gt;30 días tras cierre de rehabilitación).</td></tr>
+            <tr><td><span class="badge">Contención de costos</span></td><td><strong>Alerta 7:</strong> Costos asistenciales por encima del umbral esperado por gravedad. · <strong>Alerta 8:</strong> Prestaciones posteriores a PCL con calificación &lt; 5%. · <strong>Alerta 9:</strong> Incapacidades posteriores a la calificación PCL.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. DECISIONES DIRECTIVAS -->
+<section id="decisiones">
+  <div class="wrap">
+    <div class="kicker">Ejemplos reales del tablero</div>
+    <h2>Decisiones estratégicas que habilita</h2>
+    <div class="grid g3">
+      <div class="card">
+        <div class="pregunta">
+          <div class="ico">1</div>
+          <div>
+            <h3>Destrabar cuellos de botella clínicos</h3>
+            <p>Visibiliza de inmediato <strong>894 casos</strong> con retraso en clasificación de gravedad, <strong>8.266</strong> sin ingreso oportuno a rehabilitación y <strong>12.415</strong> pendientes de cierre de rehabilitación.</p>
+          </div>
+        </div>
+      </div>
+      <div class="card card--navy">
+        <div class="pregunta">
+          <div class="ico">2</div>
+          <div>
+            <h3>Focalizar prevención sectorial y salud mental</h3>
+            <p>Identifica sectores críticos (Construcción, Minería de Hulla, Banano/Plátano, Hospitales), diagnósticos líderes (M624, S610, S800) y alertas de salud mental (estrés agudo, adaptación y ansiedad/depresión).</p>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="pregunta">
+          <div class="ico">3</div>
+          <div>
+            <h3>Controlar fugas posteriores a la PCL</h3>
+            <p>Señala <strong>13.740 casos</strong> con incapacidades posteriores a la calificación PCL y compara costo promedio de factura y días de incapacidad por nivel de gravedad.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. TABLERO Y GLOSARIO -->
+<section id="tablero">
+  <div class="wrap">
+    <div class="kicker">Visualización oficial</div>
+    <h2>Vista principal en Looker Studio</h2>
+    <p class="sub">Haz clic sobre la imagen para ampliarla. Muestra indicadores agregados de seguimiento de siniestros sin exposición de datos personales.</p>
+    <div class="board-box">
+      <img id="boardImg" src="./imagenes/ruta_atencion_tablero.png" alt="Tablero Analítica Rutas de Atención" />
+      <div class="board-caption">
+        <span><strong>Tablero:</strong> Analítica Rutas › Seguimiento Siniestro · <strong>Histórico:</strong> 2004–2026</span>
+        <span>Clic en la imagen para ampliar</span>
+      </div>
+    </div>
+
+    <div style="margin-top:28px">
+      <div class="kicker">Definiciones rápidas</div>
+      <h3 style="margin-bottom:12px">Glosario para directivos</h3>
+      <details>
+        <summary>¿Qué diferencia hay entre una Ruta y una Alerta?</summary>
+        <div class="cuerpo">La <strong>Ruta</strong> clasifica en qué etapa o perfil de complejidad se encuentra el trabajador siniestrado (de casos leves a vitalicios). La <strong>Alerta</strong> señala una desviación puntual de tiempo o costo que exige intervención operativa.</div>
+      </details>
+      <details>
+        <summary>¿Qué significa PCL e IT posterior a PCL?</summary>
+        <div class="cuerpo"><strong>PCL</strong> es la calificación de Pérdida de Capacidad Laboral. Cuando un trabajador sigue recibiendo <strong>Incapacidad Temporal (IT)</strong> después de ser calificado, se activa una alerta prioritaria de auditoría médica y financiera.</div>
+      </details>
+      <details>
+        <summary>¿Qué son los casos Crónicos y Vitalicios?</summary>
+        <div class="cuerpo">Son trabajadores cuyas secuelas laborales requieren atención asistencial prolongada o permanente. El tablero permite monitorearlos de manera diferenciada (Ruta 7) por su alto impacto humano y financiero.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<div id="imgModal" class="modal" role="dialog" aria-modal="true" aria-label="Vista ampliada del tablero">
+  <div class="modal__box">
+    <div class="modal__top">
+      <strong style="color:var(--azul)">Tablero — Analítica Rutas de Atención</strong>
+      <button class="btn-print" id="closeModal">Cerrar</button>
+    </div>
+    <img id="modalImg" class="modal__img" src="" alt="Vista ampliada" />
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <b>Positiva Compañía de Seguros S.A.</b> · Guía para Vicepresidentes y Gerentes · Sección Cata · Estándar visual <code>MIS_4_1_3_MA06</code> V04.
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('.tab-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach((b) => b.classList.remove('is-active'));
+      document.querySelectorAll('.tab-panel').forEach((p) => p.classList.remove('is-active'));
+      btn.classList.add('is-active');
+      document.getElementById('tab-' + btn.dataset.tab).classList.add('is-active');
+    });
+  });
+
+  const modal = document.getElementById('imgModal');
+  const modalImg = document.getElementById('modalImg');
+  document.getElementById('boardImg').addEventListener('click', (e) => {
+    modalImg.src = e.target.src;
+    modal.classList.add('is-open');
+  });
+  document.getElementById('closeModal').addEventListener('click', () => modal.classList.remove('is-open'));
+  modal.addEventListener('click', (e) => { if (e.target === modal) modal.classList.remove('is-open'); });
+</script>
+</body>
+</html>
