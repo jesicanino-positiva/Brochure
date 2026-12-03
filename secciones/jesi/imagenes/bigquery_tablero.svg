@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="Montserrat, Arial, sans-serif">
+  <rect width="960" height="540" fill="#EDEFF2"/>
+  <rect width="960" height="72" fill="#003145"/>
+  <rect y="72" width="960" height="5" fill="#FF7500"/>
+  <rect x="32" y="20" width="96" height="32" rx="6" fill="#FF7500"/>
+  <text x="80" y="41" fill="#FFFFFF" font-size="13" font-weight="800" text-anchor="middle" letter-spacing="1">POSITIVA</text>
+  <text x="148" y="34" fill="#FFFFFF" font-size="18" font-weight="800">BigQuery · Bodega Corporativa de Datos</text>
+  <text x="148" y="53" fill="#E1E5EA" font-size="11.5" font-weight="600">02 · Analizar · Millones de registros consultados en segundos como única fuente de verdad</text>
+
+  <!-- 3 KPIs superiores -->
+  <rect x="36" y="102" width="280" height="108" rx="12" fill="#FFFFFF" stroke="#E1E5EA" stroke-width="1.5"/>
+  <rect x="36" y="102" width="280" height="6" rx="3" fill="#FF7500"/>
+  <text x="58" y="132" fill="#627887" font-size="11" font-weight="700" letter-spacing="1">TABLAS ORGANIZADAS</text>
+  <text x="58" y="172" fill="#003145" font-size="34" font-weight="800">~2.900</text>
+  <text x="58" y="194" fill="#496271" font-size="11.5">Información corporativa estructurada</text>
+
+  <rect x="340" y="102" width="280" height="108" rx="12" fill="#FFFFFF" stroke="#E1E5EA" stroke-width="1.5"/>
+  <rect x="340" y="102" width="280" height="6" rx="3" fill="#003145"/>
+  <text x="362" y="132" fill="#627887" font-size="11" font-weight="700" letter-spacing="1">CONJUNTOS DE DATOS</text>
+  <text x="362" y="172" fill="#003145" font-size="34" font-weight="800">93</text>
+  <text x="362" y="194" fill="#496271" font-size="11.5">Dominios activos por área y negocio</text>
+
+  <rect x="644" y="102" width="280" height="108" rx="12" fill="#FFFFFF" stroke="#E1E5EA" stroke-width="1.5"/>
+  <rect x="644" y="102" width="280" height="6" rx="3" fill="#FF7500"/>
+  <text x="666" y="132" fill="#627887" font-size="11" font-weight="700" letter-spacing="1">COBERTURA DIRECTIVA</text>
+  <text x="666" y="172" fill="#FF7500" font-size="34" font-weight="800">6 VPs</text>
+  <text x="666" y="194" fill="#496271" font-size="11.5">Oficinas, Gerencias y 25 Sucursales</text>
+
+  <!-- Flujo de transformación -->
+  <rect x="36" y="232" width="888" height="248" rx="12" fill="#FFFFFF" stroke="#E1E5EA" stroke-width="1.5"/>
+  <text x="60" y="266" fill="#003145" font-size="16" font-weight="800">Cómo convierte los datos en respuestas confiables</text>
+
+  <!-- Paso 1 -->
+  <rect x="60" y="288" width="248" height="164" rx="10" fill="#EDEFF2"/>
+  <rect x="60" y="288" width="248" height="32" rx="8" fill="#496271"/>
+  <text x="76" y="309" fill="#FFFFFF" font-size="11.5" font-weight="700">1. INTEGRACIÓN</text>
+  <text x="76" y="344" fill="#003145" font-size="13.5" font-weight="700">Unifica todas las fuentes</text>
+  <text x="76" y="368" fill="#1B3B51" font-size="11.5">• Seguros y afiliaciones</text>
+  <text x="76" y="388" fill="#1B3B51" font-size="11.5">• Siniestros ATEL y fraude</text>
+  <text x="76" y="408" fill="#1B3B51" font-size="11.5">• Cuentas médicas y riesgos</text>
+  <text x="76" y="428" fill="#1B3B51" font-size="11.5">• Inversiones y clientes</text>
+
+  <polygon points="318,365 340,365 340,356 356,370 340,384 340,375 318,375" fill="#FF7500"/>
+
+  <!-- Paso 2 -->
+  <rect x="364" y="288" width="248" height="164" rx="10" fill="#EDEFF2"/>
+  <rect x="364" y="288" width="248" height="32" rx="8" fill="#003145"/>
+  <text x="380" y="309" fill="#FFFFFF" font-size="11.5" font-weight="700">2. LIMPIEZA Y GOBIERNO</text>
+  <text x="380" y="344" fill="#003145" font-size="13.5" font-weight="700">Calidad y protección</text>
+  <text x="380" y="368" fill="#1B3B51" font-size="11.5">• Estandarización de cifras</text>
+  <text x="380" y="388" fill="#1B3B51" font-size="11.5">• Validación automática</text>
+  <text x="380" y="408" fill="#1B3B51" font-size="11.5">• Catálogo de datos</text>
+  <text x="380" y="428" fill="#1B3B51" font-size="11.5">• Protección de información</text>
+
+  <polygon points="622,365 644,365 644,356 660,370 644,384 644,375 622,375" fill="#FF7500"/>
+
+  <!-- Paso 3 -->
+  <rect x="668" y="288" width="232" height="164" rx="10" fill="#003145"/>
+  <rect x="668" y="288" width="232" height="32" rx="8" fill="#FF7500"/>
+  <text x="684" y="309" fill="#FFFFFF" font-size="11.5" font-weight="800">3. ÚNICA VERDAD</text>
+  <text x="684" y="344" fill="#FFFFFF" font-size="13.5" font-weight="700">Listo para consumo</text>
+  <text x="684" y="368" fill="#E1E5EA" font-size="11.5">• Consultas en segundos</text>
+  <text x="684" y="388" fill="#E1E5EA" font-size="11.5">• Cero instalaciones</text>
+  <text x="684" y="408" fill="#E1E5EA" font-size="11.5">• Motor de tableros BI</text>
+  <text x="684" y="428" fill="#FF9500" font-size="11.5" font-weight="700">• Base para modelos IA</text>
+
+  <text x="36" y="514" fill="#627887" font-size="10.5" font-weight="600">Positiva Compañía de Seguros S.A. · Estándar Visual MIS_4_1_3_MA06 (V04)</text>
+  <text x="924" y="514" fill="#627887" font-size="10.5" font-weight="600" text-anchor="end">Resumen Gerencial para Vicepresidencias</text>
+</svg>
+

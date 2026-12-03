@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="Montserrat, Arial, sans-serif">
+  <rect width="960" height="540" fill="#EDEFF2"/>
+  <rect width="960" height="72" fill="#003145"/>
+  <rect y="72" width="960" height="5" fill="#FF7500"/>
+  <rect x="32" y="20" width="96" height="32" rx="6" fill="#FF7500"/>
+  <text x="80" y="41" fill="#FFFFFF" font-size="13" font-weight="800" text-anchor="middle" letter-spacing="1">POSITIVA</text>
+  <text x="148" y="34" fill="#FFFFFF" font-size="18" font-weight="800">Antigravity · Taller de Software y Analítica con IA</text>
+  <text x="148" y="53" fill="#E1E5EA" font-size="11.5" font-weight="600">04 · Construir · Agentes de IA trabajando con el equipo técnico bajo supervisión humana</text>
+
+  <!-- 4 etapas del taller -->
+  <rect x="36" y="106" width="206" height="236" rx="12" fill="#FFFFFF" stroke="#E1E5EA" stroke-width="1.5"/>
+  <rect x="36" y="106" width="206" height="8" rx="4" fill="#003145"/>
+  <circle cx="72" cy="148" r="18" fill="#FF7500"/>
+  <text x="72" y="153" fill="#FFFFFF" font-size="14" font-weight="800" text-anchor="middle">1</text>
+  <text x="54" y="192" fill="#003145" font-size="15" font-weight="800">Solicitud clara</text>
+  <text x="54" y="218" fill="#496271" font-size="11.5">El equipo describe el</text>
+  <text x="54" y="236" fill="#496271" font-size="11.5">objetivo de negocio en</text>
+  <text x="54" y="254" fill="#496271" font-size="11.5">lenguaje natural y define</text>
+  <text x="54" y="272" fill="#496271" font-size="11.5">reglas corporativas.</text>
+
+  <polygon points="248,220 264,220 264,212 276,225 264,238 264,230 248,230" fill="#FF7500"/>
+
+  <rect x="280" y="106" width="206" height="236" rx="12" fill="#FFFFFF" stroke="#E1E5EA" stroke-width="1.5"/>
+  <rect x="280" y="106" width="206" height="8" rx="4" fill="#FF7500"/>
+  <circle cx="316" cy="148" r="18" fill="#003145"/>
+  <text x="316" y="153" fill="#FFFFFF" font-size="14" font-weight="800" text-anchor="middle">2</text>
+  <text x="298" y="192" fill="#003145" font-size="15" font-weight="800">Agentes en acción</text>
+  <text x="298" y="218" fill="#496271" font-size="11.5">Planean, programan,</text>
+  <text x="298" y="236" fill="#496271" font-size="11.5">documentan y prueban</text>
+  <text x="298" y="254" fill="#496271" font-size="11.5">automatizaciones y</text>
+  <text x="298" y="272" fill="#496271" font-size="11.5">aplicaciones web.</text>
+
+  <polygon points="492,220 508,220 508,212 520,225 508,238 508,230 492,230" fill="#FF7500"/>
+
+  <rect x="524" y="106" width="206" height="236" rx="12" fill="#FFFFFF" stroke="#E1E5EA" stroke-width="1.5"/>
+  <rect x="524" y="106" width="206" height="8" rx="4" fill="#003145"/>
+  <circle cx="560" cy="148" r="18" fill="#FF7500"/>
+  <text x="560" y="153" fill="#FFFFFF" font-size="14" font-weight="800" text-anchor="middle">3</text>
+  <text x="542" y="192" fill="#003145" font-size="15" font-weight="800">Control humano</text>
+  <text x="542" y="218" fill="#496271" font-size="11.5">Deja evidencias claras</text>
+  <text x="542" y="236" fill="#496271" font-size="11.5">para revisar y aprobar</text>
+  <text x="542" y="254" fill="#496271" font-size="11.5">bajo nuestra Política</text>
+  <text x="542" y="272" fill="#496271" font-size="11.5">Institucional de IA.</text>
+
+  <polygon points="736,220 752,220 752,212 764,225 752,238 752,230 736,230" fill="#FF7500"/>
+
+  <rect x="768" y="106" width="156" height="236" rx="12" fill="#003145"/>
+  <rect x="768" y="106" width="156" height="8" rx="4" fill="#FF7500"/>
+  <circle cx="802" cy="148" r="18" fill="#FF7500"/>
+  <text x="802" y="153" fill="#FFFFFF" font-size="14" font-weight="800" text-anchor="middle">4</text>
+  <text x="784" y="192" fill="#FFFFFF" font-size="15" font-weight="800">Entrega ágil</text>
+  <text x="784" y="218" fill="#E1E5EA" font-size="11.5">Soluciones listas</text>
+  <text x="784" y="236" fill="#E1E5EA" font-size="11.5">en menor tiempo,</text>
+  <text x="784" y="254" fill="#E1E5EA" font-size="11.5">con trazabilidad</text>
+  <text x="784" y="272" fill="#FF9500" font-size="11.5" font-weight="700">y alta calidad.</text>
+
+  <!-- Franja inferior de impacto -->
+  <rect x="36" y="366" width="888" height="114" rx="12" fill="#003145"/>
+  <rect x="36" y="366" width="8" height="114" rx="4" fill="#FF7500"/>
+
+  <text x="68" y="400" fill="#FF9500" font-size="11" font-weight="800" letter-spacing="1">CAPACIDAD DE CONSTRUCCIÓN ACTIVA EN POSITIVA</text>
+  <text x="68" y="446" fill="#FFFFFF" font-size="32" font-weight="800">+130</text>
+  <text x="168" y="432" fill="#FFFFFF" font-size="13.5" font-weight="700">aplicaciones y automatizaciones activas en la nube</text>
+  <text x="168" y="452" fill="#E1E5EA" font-size="11.5">Respaldadas por 71 Licencias Pro en el ecosistema y equipos de OED y OTI.</text>
+
+  <text x="36" y="514" fill="#627887" font-size="10.5" font-weight="600">Positiva Compañía de Seguros S.A. · Estándar Visual MIS_4_1_3_MA06 (V04)</text>
+  <text x="924" y="514" fill="#627887" font-size="10.5" font-weight="600" text-anchor="end">Resumen Gerencial para Vicepresidencias</text>
+</svg>
+

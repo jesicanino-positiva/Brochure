@@ -18,7 +18,7 @@
 
 ---
 
-## 1. Cloud Storage *(01 · Guardar)*
+## 1. Cloud Storage
 | Campo | Detalle gerencial |
 |---|---|
 | **1. Producto o servicio** | Cloud Storage |
@@ -27,43 +27,43 @@
 | **4. Periodicidad** | Continua / Diaria (según llegada de insumos) |
 | **5. Qué datos se utilizan** | Insumos diarios de pólizas, afiliaciones, siniestros, cuentas médicas, reportes regulatorios e históricos de áreas. |
 | **6. Usuarios / Gerencias que lo utilizan** | Equipos de datos, OED y gerencias proveedoras de insumos (**314 usuarios activos** en el ecosistema). |
-| **7. Imagen del tablero** | Guardar en `./imagenes/cloud_storage_tablero.png` |
+| **7. Imagen del tablero** | Guardar en `./imagenes/cloud_storage_tablero.svg` |
 
-![Vista Cloud Storage](./imagenes/cloud_storage_tablero.png)
+![Vista Cloud Storage](./imagenes/cloud_storage_tablero.svg)
 
 ---
 
-## 2. BigQuery *(02 · Analizar · +2.900 Tablas Activas)*
+## 2. BigQuery
 | Campo | Detalle gerencial |
 |---|---|
 | **1. Producto o servicio** | BigQuery |
-| **2. Descripción** | *En palabras simples: una calculadora gigante, como un Excel sin límites capaz de cruzar millones de registros en segundos.* Consolida **93 conjuntos de datos** y **más de 2.900 tablas de información organizadas**. |
+| **2. Descripción** | *En palabras simples: una calculadora gigante, como un Excel sin límites capaz de cruzar millones de registros en segundos.* Consolida **93 conjuntos de datos** y **aproximadamente 2.900 tablas de información organizadas**. |
 | **3. Utilidad** | Integra toda la operación aseguradora en una única fuente de verdad, limpia, gobernada y con controles de protección de datos, sin instalaciones manuales. |
 | **4. Periodicidad** | Tiempo real / Diaria |
 | **5. Qué datos se utilizan** | Seguros, afiliaciones, siniestros ATEL, fraude, cuentas médicas, riesgos, inversiones y experiencia del cliente. |
 | **6. Usuarios / Gerencias que lo utilizan** | Equipos de Analítica y motor base de los tableros ejecutivos para las **6 Vicepresidencias, Oficinas y Sucursales**. |
-| **7. Imagen del tablero** | Guardar en `./imagenes/bigquery_tablero.png` |
+| **7. Imagen del tablero** | Guardar en `./imagenes/bigquery_tablero.svg` |
 
-![Vista BigQuery](./imagenes/bigquery_tablero.png)
+![Vista BigQuery](./imagenes/bigquery_tablero.svg)
 
 ---
 
-## 3. Looker *(03 · Mostrar · 30 Licencias Looker Pro · 17 Tableros)*
+## 3. Looker Pro y Portal GIMI
 | Campo | Detalle gerencial |
 |---|---|
-| **1. Producto o servicio** | Looker Pro |
-| **2. Descripción** | *En palabras simples: el tablero de control del carro, pero para monitorear el negocio de Positiva en tiempo real* con indicadores unificados y claros. |
-| **3. Utilidad** | Garantiza una sola fuente de verdad entre Vicepresidencias, elimina reportes manuales repetitivos y respalda **17 tableros corporativos activos** (MUSA, cifras Fasecolda, SCG-Afiliaciones, Cartera RL, Rutas de atención, Call Center Médica y Tutelas). |
-| **4. Periodicidad** | Tiempo real / Diaria / Según tablero |
-| **5. Qué datos se utilizan** | Fuentes oficiales validadas en BigQuery para indicadores corporativos, misionales, comerciales y de riesgo. |
-| **6. Usuarios / Gerencias que lo utilizan** | **30 licencias Looker Pro** activas en OED, OTI, OGIR, Gerencia de Negociación, Experiencia al Cliente, Gerencia Médica, VP Técnica e Indemnizaciones. |
-| **7. Imagen del tablero** | Guardar en `./imagenes/looker_tablero.png` |
+| **1. Producto o servicio** | Looker Pro y Portal GIMI *(Gestión de Gobierno, Inteligencia y Métricas de Información)* |
+| **2. Descripción** | *En palabras simples: el tablero de control del negocio en tiempo real.* **Looker Pro** es la plataforma corporativa de visualización y **GIMI** es el portal institucional en *Herramientas Positiva* donde se publican los tableros transversales de la Compañía. |
+| **3. Utilidad** | Ofrece un único punto de entrada seguro y organizado para consultar **17 tableros corporativos activos** (MUSA, cifras Fasecolda, control corporativo, SCG-Afiliaciones, Cartera RL, Rutas de atención, Call Center Médica y Tutelas), eliminando reportes manuales y enlaces dispersos. |
+| **4. Periodicidad** | Disponible 24/7 · Actualización diaria o según cada tablero |
+| **5. Qué datos se utilizan** | Fuentes oficiales validadas en BigQuery para indicadores corporativos, misionales, comerciales, médicos y de riesgo. |
+| **6. Usuarios / Gerencias que lo utilizan** | **30 licencias Looker Pro** activas y acceso al portal **GIMI** por SGU para las **6 Vicepresidencias, Oficinas, Gerencias Nacionales y 25 Sucursales** (**97% de cobertura institucional**). |
+| **7. Imagen del tablero** | `./imagenes/gimi_portal.jpg` |
 
-![Tablero Looker](./imagenes/looker_tablero.png)
+![Portal GIMI — Tableros Looker Pro](./imagenes/gimi_portal.jpg)
 
 ---
 
-## 4. Antigravity *(04 · Construir · +130 Aplicaciones Activas)*
+## 4. Antigravity
 | Campo | Detalle gerencial |
 |---|---|
 | **1. Producto o servicio** | Antigravity |
@@ -72,28 +72,28 @@
 | **4. Periodicidad** | Bajo demanda / Uso continuo |
 | **5. Qué datos se utilizan** | Repositorios autorizados, documentación técnica y lineamientos institucionales (bajo Política de IA). |
 | **6. Usuarios / Gerencias que lo utilizan** | Equipos de Analítica (OED), OTI y áreas técnicas habilitadas (**71 Licencias Pro** activas en el ecosistema). |
-| **7. Imagen del tablero** | Guardar en `./imagenes/antigravity_tablero.png` |
+| **7. Imagen del tablero** | Guardar en `./imagenes/antigravity_tablero.svg` |
 
-![Vista Antigravity](./imagenes/antigravity_tablero.png)
+![Vista Antigravity](./imagenes/antigravity_tablero.svg)
 
 ---
 
-## 5. Google Skills (G9) *(05 · Aprender · 1.ª Convocatoria: 200 Postulaciones)*
+## 5. Google Skills
 | Campo | Detalle gerencial |
 |---|---|
-| **1. Producto o servicio** | Google Skills (G9) — Primera Convocatoria Oficial |
+| **1. Producto o servicio** | Google Skills |
 | **2. Descripción** | *En palabras simples: la escuela en línea de Google para dominar nube, analítica e IA con práctica real.* Ya lanzamos la **primera convocatoria** con **3 cursos oficiales**: *Introduction to Looker* (Nivel Básico, 6–8 h, 1 mes), *Cloud Digital Leader* (Nivel Básico, 15–20 h, 1 mes y 15 días) y *Data Analyst* (Nivel Intermedio, 40–50 h, 1 mes y 15 días). |
 | **3. Utilidad** | Fortalece capacidades internas con formación práctica, firma de acta de compromiso, seguimiento semanal, **espacio de apoyo los martes de 2:00 a 4:00 p. m.** e **insignias digitales de Google Skills** *(no equivale a certificación oficial de Google Cloud)*. |
 | **4. Periodicidad** | Convocatorias por cohorte (plazos de 1 a 1,5 meses) + acompañamiento semanal los martes |
 | **5. Qué datos se utilizan** | Registro de postulaciones (**200 postulaciones** / **153 participantes únicos**), distribución por curso (*Looker*: 115, *Data Analyst*: 48, *Cloud Digital Leader*: 37), avance semanal y soportes de finalización. |
 | **6. Usuarios / Gerencias que lo utilizan** | **48 áreas y sucursales participantes** en el primer grupo — encabezadas por Gerencia Médica (18), VP Técnica (12), Indemnizaciones (12), OED (11), Abastecimiento Estratégico (10), Gerencia Técnica de Vida (10), Sucursal Bogotá (9), Gestión Financiera (8), VP Inversiones (7) y Jurídica (7). |
-| **7. Imagen del tablero** | Guardar en `./imagenes/google_skills_tablero.png` |
+| **7. Imagen del tablero** | Guardar en `./imagenes/google_skills_tablero.svg` |
 
-![Tablero Google Skills](./imagenes/google_skills_tablero.png)
+![Tablero Google Skills](./imagenes/google_skills_tablero.svg)
 
 ---
 
-## 6. Solicitud de Usuarios y Accesos *(Instructivo `EST_1_4_4_FR05`)*
+## 6. Solicitud de Usuarios y Accesos (SGU)
 
 Guía general para que cualquier colaborador o gerencia solicite acceso a **Tableros GIMI** o a **Herramientas de Google Cloud (GCP)**:
 
@@ -104,3 +104,5 @@ Guía general para que cualquier colaborador o gerencia solicite acceso a **Tabl
 3. **Aprobación y activación (48 horas):** Una vez aprobada la solicitud (**2 aprobaciones**), llega un correo para crear la contraseña. El enlace tiene **vigencia de 48 horas** (si se presenta bloqueo, reportar por Aranda).
 4. **Configuración e ingreso:** Crear el perfil institucional en **Google Chrome** e ingresar por **GIMI** (tableros) o `https://console.cloud.google.com/` (organización `positiva.gov.co`).
 5. **Acompañamiento y soporte:** Oficina de Estrategia y Desarrollo — `jesica.nino@positiva.gov.co`.
+
+![Ruta de Solicitud de Usuarios SGU](./imagenes/solicitud_usuarios_sgu.svg)

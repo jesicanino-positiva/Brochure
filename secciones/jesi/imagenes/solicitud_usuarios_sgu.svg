@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="Montserrat, Arial, sans-serif">
+  <rect width="960" height="540" fill="#EDEFF2"/>
+  <rect width="960" height="72" fill="#003145"/>
+  <rect y="72" width="960" height="5" fill="#FF7500"/>
+  <rect x="32" y="20" width="96" height="32" rx="6" fill="#FF7500"/>
+  <text x="80" y="41" fill="#FFFFFF" font-size="13" font-weight="800" text-anchor="middle" letter-spacing="1">POSITIVA</text>
+  <text x="148" y="34" fill="#FFFFFF" font-size="18" font-weight="800">Solicitud de Usuarios y Accesos (SGU)</text>
+  <text x="148" y="53" fill="#E1E5EA" font-size="11.5" font-weight="600">Instructivo EST_1_4_4_FR05 · Ruta oficial para solicitar Tableros GIMI y Herramientas GCP</text>
+
+  <!-- 4 Pasos -->
+  <rect x="36" y="108" width="206" height="252" rx="12" fill="#FFFFFF" stroke="#E1E5EA" stroke-width="1.5"/>
+  <rect x="36" y="108" width="206" height="36" rx="10" fill="#003145"/>
+  <text x="54" y="131" fill="#FF9500" font-size="12" font-weight="800">PASO 1 · INGRESO</text>
+  <text x="54" y="176" fill="#003145" font-size="15.5" font-weight="800">Intranet → SGU</text>
+  <text x="54" y="204" fill="#496271" font-size="11.5">Ingrese por Herramientas</text>
+  <text x="54" y="222" fill="#496271" font-size="11.5">Positiva al Sistema de</text>
+  <text x="54" y="240" fill="#496271" font-size="11.5">Gestión de Usuarios (SGU)</text>
+  <text x="54" y="258" fill="#496271" font-size="11.5">y elija Nueva Solicitud.</text>
+  <rect x="54" y="296" width="170" height="40" rx="6" fill="#EDEFF2"/>
+  <text x="139" y="320" fill="#003145" font-size="10.5" font-weight="700" text-anchor="middle">aranda.positiva.gov.co/SGU</text>
+
+  <polygon points="248,228 264,228 264,220 276,233 264,246 264,238 248,238" fill="#FF7500"/>
+
+  <rect x="280" y="108" width="206" height="252" rx="12" fill="#FFFFFF" stroke="#E1E5EA" stroke-width="1.5"/>
+  <rect x="280" y="108" width="206" height="36" rx="10" fill="#FF7500"/>
+  <text x="298" y="131" fill="#FFFFFF" font-size="12" font-weight="800">PASO 2 · SELECCIÓN</text>
+  <text x="298" y="176" fill="#003145" font-size="15.5" font-weight="800">GIMI o GCP</text>
+  <text x="298" y="204" fill="#003145" font-size="11.5" font-weight="700">• Tableros GIMI:</text>
+  <text x="298" y="222" fill="#496271" font-size="11">Solo con injerencia del cargo.</text>
+  <text x="298" y="250" fill="#003145" font-size="11.5" font-weight="700">• Herramientas GCP:</text>
+  <text x="298" y="268" fill="#496271" font-size="11">Elegir perfil y proyecto.</text>
+  <rect x="298" y="296" width="170" height="40" rx="6" fill="#EDEFF2"/>
+  <text x="383" y="320" fill="#003145" font-size="10.5" font-weight="700" text-anchor="middle">6 perfiles GCP definidos</text>
+
+  <polygon points="492,228 508,228 508,220 520,233 508,246 508,238 492,238" fill="#FF7500"/>
+
+  <rect x="524" y="108" width="206" height="252" rx="12" fill="#FFFFFF" stroke="#E1E5EA" stroke-width="1.5"/>
+  <rect x="524" y="108" width="206" height="36" rx="10" fill="#003145"/>
+  <text x="542" y="131" fill="#FF9500" font-size="12" font-weight="800">PASO 3 · ACTIVACIÓN</text>
+  <text x="542" y="176" fill="#003145" font-size="15.5" font-weight="800">2 Aprobaciones</text>
+  <text x="542" y="204" fill="#496271" font-size="11.5">Al aprobarse, llega un</text>
+  <text x="542" y="222" fill="#496271" font-size="11.5">correo oficial para crear</text>
+  <text x="542" y="240" fill="#496271" font-size="11.5">su contraseña segura.</text>
+  <rect x="542" y="296" width="170" height="40" rx="6" fill="#FF7500"/>
+  <text x="627" y="320" fill="#FFFFFF" font-size="11.5" font-weight="800" text-anchor="middle">Vigencia enlace: 48 h</text>
+
+  <polygon points="736,228 752,228 752,220 764,233 752,246 752,238 736,238" fill="#FF7500"/>
+
+  <rect x="768" y="108" width="156" height="252" rx="12" fill="#003145"/>
+  <rect x="768" y="108" width="156" height="36" rx="10" fill="#FF7500"/>
+  <text x="782" y="131" fill="#FFFFFF" font-size="12" font-weight="800">PASO 4 · USO</text>
+  <text x="782" y="176" fill="#FFFFFF" font-size="15.5" font-weight="800">Perfil Chrome</text>
+  <text x="782" y="204" fill="#E1E5EA" font-size="11.5">Cree su perfil</text>
+  <text x="782" y="222" fill="#E1E5EA" font-size="11.5">en Chrome e</text>
+  <text x="782" y="240" fill="#E1E5EA" font-size="11.5">ingrese por</text>
+  <text x="782" y="258" fill="#FF9500" font-size="11.5" font-weight="700">GIMI o GCP.</text>
+  <rect x="782" y="296" width="128" height="40" rx="6" fill="#224459"/>
+  <text x="846" y="320" fill="#FFFFFF" font-size="10.5" font-weight="700" text-anchor="middle">positiva.gov.co</text>
+
+  <!-- Cinta de soporte -->
+  <rect x="36" y="384" width="888" height="96" rx="12" fill="#FFFFFF" stroke="#E1E5EA" stroke-width="1.5"/>
+  <rect x="36" y="384" width="8" height="96" rx="4" fill="#FF7500"/>
+  <text x="64" y="416" fill="#FF7500" font-size="11" font-weight="800" letter-spacing="1">ACOMPAÑAMIENTO Y SOPORTE DE ACCESOS</text>
+  <text x="64" y="442" fill="#003145" font-size="15" font-weight="800">Oficina de Estrategia y Desarrollo · jesica.nino@positiva.gov.co</text>
+  <text x="64" y="463" fill="#627887" font-size="11.5">Si el enlace caduca tras 48 horas o hay dudas sobre el perfil requerido, contáctenos. Bloqueos de enlace se atienden por Aranda.</text>
+
+  <text x="36" y="514" fill="#627887" font-size="10.5" font-weight="600">Positiva Compañía de Seguros S.A. · Estándar Visual MIS_4_1_3_MA06 (V04)</text>
+  <text x="924" y="514" fill="#627887" font-size="10.5" font-weight="600" text-anchor="end">Resumen Gerencial para Vicepresidencias</text>
+</svg>
+

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="Montserrat, Arial, sans-serif">
+  <rect width="960" height="540" fill="#EDEFF2"/>
+  <rect width="960" height="72" fill="#003145"/>
+  <rect y="72" width="960" height="5" fill="#FF7500"/>
+  <rect x="32" y="20" width="96" height="32" rx="6" fill="#FF7500"/>
+  <text x="80" y="41" fill="#FFFFFF" font-size="13" font-weight="800" text-anchor="middle" letter-spacing="1">POSITIVA</text>
+  <text x="148" y="34" fill="#FFFFFF" font-size="18" font-weight="800">Google Skills · Primera Convocatoria Oficial</text>
+  <text x="148" y="53" fill="#E1E5EA" font-size="11.5" font-weight="600">05 · Aprender · Formación práctica en nube, analítica e IA con acompañamiento semanal</text>
+
+  <!-- 3 KPIs -->
+  <rect x="36" y="100" width="280" height="98" rx="12" fill="#FFFFFF" stroke="#E1E5EA" stroke-width="1.5"/>
+  <rect x="36" y="100" width="280" height="6" rx="3" fill="#FF7500"/>
+  <text x="56" y="128" fill="#627887" font-size="11" font-weight="700">POSTULACIONES CONSOLIDADAS</text>
+  <text x="56" y="168" fill="#FF7500" font-size="34" font-weight="800">200</text>
+  <text x="142" y="165" fill="#496271" font-size="12" font-weight="600">en 3 cursos oficiales</text>
+
+  <rect x="340" y="100" width="280" height="98" rx="12" fill="#FFFFFF" stroke="#E1E5EA" stroke-width="1.5"/>
+  <rect x="340" y="100" width="280" height="6" rx="3" fill="#003145"/>
+  <text x="360" y="128" fill="#627887" font-size="11" font-weight="700">PARTICIPANTES ÚNICOS</text>
+  <text x="360" y="168" fill="#003145" font-size="34" font-weight="800">153</text>
+  <text x="438" y="165" fill="#496271" font-size="12" font-weight="600">colaboradores inscritos</text>
+
+  <rect x="644" y="100" width="280" height="98" rx="12" fill="#FFFFFF" stroke="#E1E5EA" stroke-width="1.5"/>
+  <rect x="644" y="100" width="280" height="6" rx="3" fill="#FF7500"/>
+  <text x="664" y="128" fill="#627887" font-size="11" font-weight="700">COBERTURA DEL PRIMER GRUPO</text>
+  <text x="664" y="168" fill="#003145" font-size="34" font-weight="800">48</text>
+  <text x="720" y="165" fill="#496271" font-size="12" font-weight="600">áreas y sucursales</text>
+
+  <!-- Gráfico de barras horizontal (Manual de Visualización Secc. 5.2) -->
+  <rect x="36" y="218" width="584" height="266" rx="12" fill="#FFFFFF" stroke="#E1E5EA" stroke-width="1.5"/>
+  <text x="60" y="250" fill="#003145" font-size="15.5" font-weight="800">Postulaciones por curso — 1.ª Convocatoria</text>
+  <text x="60" y="268" fill="#627887" font-size="11">Ordenado de mayor a menor · Eje inicia en 0 · Tintas planas oficiales</text>
+
+  <!-- Barra 1: Looker (115 / 115 = 100% -> 310px) -->
+  <text x="60" y="308" fill="#003145" font-size="12.5" font-weight="700">Introduction to Looker</text>
+  <text x="60" y="324" fill="#627887" font-size="10.5">Nivel Básico · 6–8 h · 1 mes</text>
+  <rect x="246" y="294" width="310" height="30" rx="5" fill="#EDEFF2"/>
+  <rect x="246" y="294" width="310" height="30" rx="5" fill="#FF7500"/>
+  <text x="566" y="314" fill="#003145" font-size="14" font-weight="800">115</text>
+
+  <!-- Barra 2: Data Analyst (48 / 115 = 41.7% -> 129px) -->
+  <text x="60" y="368" fill="#003145" font-size="12.5" font-weight="700">Data Analyst</text>
+  <text x="60" y="384" fill="#627887" font-size="10.5">Nivel Intermedio · 40–50 h · 1,5 meses</text>
+  <rect x="246" y="354" width="310" height="30" rx="5" fill="#EDEFF2"/>
+  <rect x="246" y="354" width="129" height="30" rx="5" fill="#003145"/>
+  <text x="566" y="374" fill="#003145" font-size="14" font-weight="800">48</text>
+
+  <!-- Barra 3: Cloud Digital Leader (37 / 115 = 32.2% -> 100px) -->
+  <text x="60" y="428" fill="#003145" font-size="12.5" font-weight="700">Cloud Digital Leader</text>
+  <text x="60" y="444" fill="#627887" font-size="10.5">Nivel Básico · 15–20 h · 1,5 meses</text>
+  <rect x="246" y="414" width="310" height="30" rx="5" fill="#EDEFF2"/>
+  <rect x="246" y="414" width="100" height="30" rx="5" fill="#496271"/>
+  <text x="566" y="434" fill="#003145" font-size="14" font-weight="800">37</text>
+
+  <!-- Panel derecho: Acompañamiento -->
+  <rect x="644" y="218" width="280" height="266" rx="12" fill="#003145"/>
+  <rect x="644" y="218" width="280" height="8" rx="4" fill="#FF7500"/>
+  <text x="666" y="254" fill="#FF9500" font-size="11" font-weight="800" letter-spacing="1">MODELO DE ACOMPAÑAMIENTO</text>
+  <text x="666" y="278" fill="#FFFFFF" font-size="16" font-weight="800">Compromiso y apoyo</text>
+
+  <rect x="666" y="298" width="236" height="58" rx="8" fill="#FF7500"/>
+  <text x="680" y="322" fill="#FFFFFF" font-size="12" font-weight="800">Espacio semanal de apoyo</text>
+  <text x="680" y="341" fill="#FFFFFF" font-size="11.5" font-weight="600">Martes · 2:00 a 4:00 p. m.</text>
+
+  <text x="666" y="384" fill="#FFFFFF" font-size="12" font-weight="700">• Acta de compromiso firmada</text>
+  <text x="666" y="408" fill="#E1E5EA" font-size="11.5">• Seguimiento semanal de avance</text>
+  <text x="666" y="432" fill="#E1E5EA" font-size="11.5">• Insignia digital de Google Skills</text>
+  <text x="666" y="460" fill="#B3C0C9" font-size="9.5">*Insignia digital (no certificación Google Cloud)</text>
+
+  <text x="36" y="514" fill="#627887" font-size="10.5" font-weight="600">Positiva Compañía de Seguros S.A. · Estándar Visual MIS_4_1_3_MA06 (V04)</text>
+  <text x="924" y="514" fill="#627887" font-size="10.5" font-weight="600" text-anchor="end">Resumen Gerencial para Vicepresidencias</text>
+</svg>
+
