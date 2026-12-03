@@ -6,7 +6,7 @@
   <rect y="72" width="960" height="5" fill="#FF7500"/>
   <rect x="32" y="20" width="96" height="32" rx="6" fill="#FF7500"/>
   <text x="80" y="41" fill="#FFFFFF" font-size="13" font-weight="800" text-anchor="middle" letter-spacing="1">POSITIVA</text>
-  <text x="148" y="34" fill="#FFFFFF" font-size="18" font-weight="800">Cloud Storage · Bodega Segura en la Nube</text>
+  <text x="148" y="34" fill="#FFFFFF" font-size="18" font-weight="800">Cloud Storage · Repositorio Seguro en la Nube</text>
   <text x="148" y="53" fill="#E1E5EA" font-size="11.5" font-weight="600">01 · Guardar · Resguardo centralizado de insumos e históricos sin servidores físicos</text>
 
   <!-- Columna 1: Entradas -->
@@ -39,7 +39,7 @@
   <rect x="364" y="108" width="270" height="8" rx="4" fill="#FF7500"/>
   <text x="388" y="144" fill="#FF7500" font-size="11" font-weight="800" letter-spacing="1.2">2. RESGUARDO EN LA NUBE</text>
   <text x="388" y="168" fill="#FFFFFF" font-size="18" font-weight="800">Cloud Storage</text>
-  <text x="388" y="190" fill="#E1E5EA" font-size="11.5">Bodega infinita, ordenada y segura</text>
+  <text x="388" y="190" fill="#E1E5EA" font-size="11.5">Archivos sin estructura, seguros</text>
 
   <rect x="388" y="212" width="222" height="58" rx="8" fill="#224459"/>
   <text x="404" y="236" fill="#FF9500" font-size="12" font-weight="800">Respaldo automático</text>

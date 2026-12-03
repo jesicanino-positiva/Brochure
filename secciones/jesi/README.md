@@ -21,7 +21,7 @@
 | Campo | Detalle gerencial |
 |---|---|
 | **1. Producto o servicio** | Cloud Storage |
-| **2. Descripción** | *En palabras simples: una bodega infinita y segura en la nube para todos los archivos, insumos e históricos de Positiva*, sin necesidad de servidores físicos propios. |
+| **2. Descripción** | *En palabras simples: un repositorio seguro en la nube donde se guardan los archivos tal como llegan (Excel, PDF, planos, imágenes)*, sin estructura de tablas y sin necesidad de servidores físicos propios. Desde allí, **BigQuery** los organiza en tablas para analizarlos. |
 | **3. Utilidad** | Centraliza la información de todas las áreas con respaldos automáticos, trazabilidad, control de accesos y pago solo por el espacio utilizado. |
 | **4. Periodicidad** | Continua / Diaria (según llegada de insumos) |
 | **5. Qué datos se utilizan** | Insumos diarios de pólizas, afiliaciones, siniestros, cuentas médicas, reportes regulatorios e históricos de áreas. |
