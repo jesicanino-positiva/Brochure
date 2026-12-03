@@ -597,6 +597,11 @@
                 <span class="field__label">5. Qué datos se utilizan</span>
                 <span class="field__value">${item.datos}</span>
               </div>
+              ${item.preguntas ? `
+              <div class="field field--full">
+                <span class="field__label">Ejemplos y preguntas gerenciales que responde</span>
+                <span class="field__value">${item.preguntas}</span>
+              </div>` : ''}
             </div>
           </div>
           <div class="exec-card__visual">
