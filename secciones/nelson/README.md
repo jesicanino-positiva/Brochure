@@ -9,7 +9,7 @@
 | **1. Producto o servicio** | MUSA (Modelo Unificado de Segmentación Analítica) |
 | **2. Descripción** | Modelo analítico y tablero que segmenta las empresas activas del ramo de Riesgos Laborales (ARL) a partir de su estado de Pérdidas y Ganancias (PyG), resultado técnico y variables de comportamiento, recaudo, cartera y mercado, con histórico de 5 años alineado con estados financieros. |
 | **3. Utilidad** | Permite conocer la rentabilidad (PyG) por empresa y grupo empresarial, definir modelos de atención diferenciados, fortalecer la negociación comercial, estructurar planes de mejora frente a la siniestralidad y priorizar la prospección de clientes. |
-| **4. Periodicidad** | Mensual *(carga mensual con rezago de un mes e histórico de 5 años)*. |
+| **4. Periodicidad** | Mensual *(actualización a los 45 días e histórico de 5 años)*. |
 | **5. Qué datos se utilizan** | Estados financieros y PyG ARL (prima emitida, siniestralidad incurrida —reserva SOA, reserva matemática, IBNR, reembolsos y reservas especiales—, comisiones, inversión PYP, gastos administrativos y Fondo ARL 1%), recaudo, cartera y atributos empresariales (tamaño, empleados, AT, EL y mortales) procesados en GCP. |
 | **6. Usuarios / Gerencias que lo utilizan** | Vicepresidencia de Negocios, Vicepresidencia Técnica, Gerencias Comerciales, Gerencia Médica / Prevención, Sucursales y Oficina de Estrategia y Desarrollo. |
 | **7. Imagen del tablero** | `./imagenes/musa_tablero.png` *(formato 16:9, estándar visual V04)* |

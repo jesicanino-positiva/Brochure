@@ -10,9 +10,8 @@
 | Indicador de Adopción y Licenciamiento | Cifra Activa | Detalle Gerencial |
 |---|---:|---|
 | **Usuarios activos en el ecosistema GCP / Analítica** | **314** | **97% de cobertura institucional** (**57 de 59 dependencias**: 32 de 34 en Casa Matriz + **100% de las 25 Sucursales**). |
-| **Tableros corporativos en GIMI** | **19** | Publicados en el portal institucional GIMI (más opción *Gemini* para tableros de gerencias). |
+| **Tableros corporativos en GIMI** | **12** | Cifras de la industria e indicadores corporativos (3), MUSA (1), Informe Estadístico ATEL (1), VP Negocios (1), VP Operaciones (3), VP Técnica (2) y Secretaría General (1); más la opción *Gemini* para tableros de gerencias. |
 | **Licencias Looker Pro** | **30** | OEYD (8), aliado Wimbu (8), OTI (4), OGIR (3), Negociación (2), Experiencia al Cliente (2), Médica (1), VP Técnica (1), Indemnizaciones (1). |
-| **Tableros corporativos activos** | **17** | MUSA (7), Fasecolda/Corporativo (3), VP Operaciones (3), VP Técnica (2), VP Negocios (1), Secretaría General (1). |
 
 **Cobertura verificada sobre el organigrama oficial (59 dependencias, integrando los Puntos Tipo D a sus sucursales):** **97% de cobertura institucional (57 de 59)** — Presidencia, Secretaría General, las **5 Oficinas**, las **6 Vicepresidencias**, **20 Gerencias Nacionales** y el **100% de las 25 Sucursales** (Tipo A, B y C). Entre las dependencias con mayor adopción están Gerencia Médica (21), Oficina de Estrategia y Desarrollo (19), Gerencia de Indemnizaciones (19), OTI (12), Gerencia de Canales (11), Sucursal Bogotá (11), OGIR (10), Abastecimiento Estratégico (9), Sucursal Antioquia (9) y Sucursal Santander (9).
 
@@ -53,7 +52,7 @@
 |---|---|
 | **1. Producto o servicio** | Looker Pro y Portal GIMI *(Gestión de Gobierno, Inteligencia y Métricas de Información)* |
 | **2. Descripción** | *En palabras simples: el tablero de control del negocio en tiempo real.* **Looker Pro** es la plataforma corporativa de visualización y **GIMI** (articulado con el programa de Gobierno de Datos) es el portal institucional en *Herramientas Positiva* donde se publican los tableros transversales de la Compañía. |
-| **3. Utilidad** | Ofrece un único punto de entrada seguro y organizado para consultar **19 tableros corporativos activos** (MUSA, cifras Fasecolda, control corporativo, SCG-Afiliaciones, Cartera RL, Rutas de atención, Call Center Médica y Tutelas), eliminando reportes manuales y enlaces dispersos. |
+| **3. Utilidad** | Ofrece un único punto de entrada seguro y organizado para consultar **12 tableros corporativos activos** (cifras Fasecolda, control corporativo, MUSA, Informe Estadístico ATEL, ChatBot, Cartera RL, SIARP - Operador Logístico, SCG - Afiliaciones, Rutas de atención, Call Center médica y Tutelas), eliminando reportes manuales y enlaces dispersos. |
 | **4. Periodicidad** | Disponible 24/7 · Actualización diaria o según cada tablero |
 | **5. Qué datos se utilizan** | Fuentes oficiales validadas en BigQuery para indicadores corporativos, misionales, comerciales, médicos y de riesgo. |
 | **6. Usuarios / Gerencias que lo utilizan** | **30 licencias Looker Pro** activas y acceso al portal **GIMI** con usuario GCP (solicitado en SGU/Aranda) para las **6 Vicepresidencias, Oficinas, Gerencias Nacionales y 25 Sucursales** (**97% de cobertura institucional**). |
@@ -99,8 +98,8 @@ Guía institucional unificada (`EST_1_4_4_FR05`) para que cualquier usuario nuev
 
 1. **Ingreso a SGU:** Entrar a la Intranet institucional → *Herramientas Positiva* → **Sistema de Gestión de Usuarios (SGU)** (`https://aranda.positiva.gov.co/SGU/`) → *Nueva Solicitud* (con cédula y clave del equipo).
 2. **Tipo de solicitud:**
-   - **Tableros GIMI (catálogo de 19 tableros):** seleccionar únicamente los tableros con injerencia directa del cargo.
-   - **Tableros internos de gerencia u oficina (opción `Gemini`):** cuando un tablero no aparece en el listado general de los 19 tableros de GIMI, seleccionar la opción **Gemini** e indicar **nombre del tablero, gerencia/oficina y enlace de acceso**.
+   - **Tableros GIMI (catálogo de 12 tableros):** seleccionar únicamente los tableros con injerencia directa del cargo.
+   - **Tableros internos de gerencia u oficina (opción `Gemini`):** cuando un tablero no aparece en el listado general de los 12 tableros de GIMI, seleccionar la opción **Gemini** e indicar **nombre del tablero, gerencia/oficina y enlace de acceso**.
    - **Herramientas GCP y Datasets BigQuery:** seleccionar el perfil requerido (*Analista de inteligencia de datos, Creador de trabajos de BigQuery, Gobierno de datos, Supervisor de BigQuery, Ingeniero de datos senior, Arquitecto de datos* o *acceso de solo lectura a datasets certificados*) e indicar proyecto y dominio de información.
 3. **Aprobación y activación (48 horas):** Una vez aprobada la solicitud (**2 aprobaciones**), llega un correo para crear la contraseña. El enlace tiene **vigencia de 48 horas** (si se presenta bloqueo de enlace o descarga desde Cloud Storage por *Forcepoint*, reportar por Mesa de Servicio Aranda).
 4. **Configuración e ingreso:** Crear el perfil institucional en **Google Chrome** e ingresar por **GIMI** (tableros) o `https://console.cloud.google.com/` (organización `positiva.gov.co`).

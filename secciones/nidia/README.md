@@ -12,28 +12,34 @@
 | # | Campo obligatorio | Detalle gerencial |
 |---|---|---|
 | **1** | **Producto o servicio** | **Tableros GIMI (Gestión de Gobierno, Inteligencia y Métricas de Información)** — [Abrir guía interactiva para directivos](./guia_ejecutiva_bsc_atel.html#sec-gimi) |
-| **2** | **Descripción** | Herramienta oficial en Google Cloud Platform (`GCP`) donde se alojan los **19 tableros corporativos realizados para consulta** (`6` de MUSA, Fasecolda, Control Corporativo, Estadísticas Presidenciales, SCG-Afiliaciones, Modelo Predictivo Cartera RL, Seguimiento VT, SIARP-Operador Logístico, Rutas de atención, Call Center médica, Tutelas y ChatBot) más la opción **Gemini** para tableros específicos de gerencias u oficinas. |
+| **2** | **Descripción** | Portal oficial de analítica en Herramientas Positiva (`GCP`) donde se publican los **12 tableros corporativos** de consulta, organizados en 7 secciones (cifras de la industria e indicadores corporativos, MUSA, Accidentalidad y Enfermedad Laboral, VP Negocios, VP Operaciones, VP Técnica y Secretaría General), más la opción **Gemini** para tableros específicos de gerencias u oficinas. |
 | **3** | **Utilidad** | Centraliza en un único portal institucional el insumo oficial de análisis para los diferentes procesos estratégicos, técnicos, comerciales, médicos y operativos de la Compañía sobre la bodega BigQuery (`020-POSITIVA ANALITDES`). |
 | **4** | **Periodicidad y corte de datos** | **Diaria / Semanal / Mensual / Bajo demanda** (según el modelo analítico que alimenta cada tablero; los tableros basados en `MUSA` se actualizan a los **45 días**). |
 | **5** | **Qué datos se utilizan** | Bodega corporativa en BigQuery alimentada por `SIARP`, `IAXIS`, `SISE / SISE1`, `SAP`, `SCG Afiliaciones`, `Gestor Documental / DOCUM`, Modelo de Costos y Rentabilidad `MUSA` y cifras gremiales de `Fasecolda`. |
 | **6** | **Usuarios / Gerencias que lo utilizan** | **Todos los usuarios de Positiva** que requieran consultar los diferentes tableros para sus procesos ([ver guía unificada de solicitud de acceso en SGU](../jesi/brochure_herramientas.html#sgu)). |
-| **7** | **Imagen del tablero** | `./imagenes/gimi_portal.png` *(Acceso a GIMI en Portal de Herramientas Positiva)* y `./imagenes/gimi_catalogo_tableros.png` *(Catálogo Oficial de los 19 Tableros GIMI en SGU)*. |
+| **7** | **Imagen del tablero** | `./imagenes/gimi_portal.png` *(Acceso a GIMI en Portal de Herramientas Positiva)* y `./imagenes/gimi_catalogo_tableros.png` *(selección de tableros GIMI en el formulario SGU)*. |
 
 ![Portal Herramientas Positiva - Acceso a GIMI](./imagenes/gimi_portal.png)
 
-![Catálogo Oficial de los 19 Tableros GIMI en SGU](./imagenes/gimi_catalogo_tableros.png)
+![Selección de tableros GIMI en el formulario SGU](./imagenes/gimi_catalogo_tableros.png)
 
-### Catálogo Oficial de los 19 Tableros en GIMI + Opción Gemini
-1. **Ecosistema MUSA (6 tableros — actualización a 45 días):** `1. MUSA - Tablero General`, `2. MUSA - Tablero PYG`, `3. MUSA - Tablero Tecnico`, `4. MUSA - Tablero de Siniestralidad`, `5. MUSA - Tablero de Recaudo` y `6. MUSA - Tablero de Cartera`.
-2. **Inteligencia Gremial y Control Ejecutivo (4 tableros):** `7. Cifras de Fasecolda Ramo de Riesgos Laborales`, `8. Cifras de Fasecolda Ramo de Vida`, `9. Tablero Control Corporativo` y `10. Tablero Estadisticas Presidenciales`.
-3. **Operación Misional, Riesgos, Médica y Analítica Predictiva (9 tableros):** `11. Informe Estadístico ATEL`, `12. SCG - Afiliaciones`, `13. Modelo Predictivo de Cartera RL`, `14. Tablero de Seguimiento VT`, `15. Comparativo SIARP - Operador Logístico`, `16. Rutas de atención`, `17. Tablero de seguimiento de Call Center médica`, `18. Tableros de Tutelas` y `19. Tablero ChatBot`.
-4. **Opción `Gemini` en SGU:** Habilitada para solicitar acceso a **tableros específicos de una gerencia u oficina** que no aparecen en el listado general de los 19 tableros — [ver paso a paso unificado en el Módulo SGU](../jesi/brochure_herramientas.html#sgu-gemini).
+*Nota: el formulario SGU aún muestra por separado algunos tableros que ya se integraron en el portal (por ejemplo, las vistas de MUSA y Estadísticas presidenciales, hoy dentro de `Tablero MUSA` e `Informe Estadístico ATEL`).*
+
+### Catálogo Oficial de los 12 Tableros en GIMI + Opción Gemini
+1. **Cifras de la industria e indicadores corporativos (3 tableros):** `Cifras del mercado: Fasecolda`, `Ciudades y ramos: Fasecolda` y `Tablero de control corporativo`.
+2. **Modelo Unificado de Segmentación Analítica — MUSA (1 tablero, actualización a 45 días):** `Tablero MUSA` (pestañas *MUSA*, *Informe PyG*, *Secretarías*, *Descargar Sucursales* y *Análisis de Primas*).
+3. **Cifras de Accidentalidad y Enfermedad Laboral (1 tablero):** `Informe Estadístico ATEL` (unifica los antiguos tableros de *Estadísticas Presidenciales* y *Tasas ATEL*).
+4. **Vicepresidencia de Negocios (1 tablero):** `ChatBot`.
+5. **Vicepresidencia de Operaciones (3 tableros):** `Modelo Predictivo de Cartera RL`, `SIARP - Operador Logístico` y `SCG - Afiliaciones`.
+6. **Vicepresidencia Técnica (2 tableros):** `Rutas de atención` e `Indicadores Call Center médica`.
+7. **Secretaría General (1 tablero):** `Gestión de Tutelas`.
+8. **Opción `Gemini` en SGU:** Habilitada para solicitar acceso a **tableros específicos de una gerencia u oficina** que no aparecen en el listado general de los 12 tableros — [ver paso a paso unificado en el Módulo SGU](../jesi/brochure_herramientas.html#sgu-gemini).
 
 ### Preguntas Gerenciales que Responde y Ejemplos Prácticos
-- **¿Cuáles son los 19 tableros corporativos publicados en GIMI para consulta transversal?**  
-  *Ejemplo:* Desde el portal GIMI se consultan los 6 tableros financieros/técnicos de **MUSA**, los comparativos gremiales de **Fasecolda (RL y Vida)**, el **Informe Estadístico ATEL**, **SCG - Afiliaciones**, **Rutas de atención** y **Tutelas**.
+- **¿Cuáles son los 12 tableros corporativos publicados en GIMI para consulta transversal?**  
+  *Ejemplo:* Desde el portal GIMI se consultan el **Tablero MUSA** (PyG, Secretarías, Sucursales y Análisis de Primas), las cifras gremiales de **Fasecolda** (mercado y ciudades/ramos), el **Informe Estadístico ATEL**, **SCG - Afiliaciones**, **Rutas de atención** y **Tutelas**.
 - **¿Cómo solicito acceso en el SGU a un tablero general de GIMI o a un tablero propio de mi gerencia?**  
-  *Ejemplo:* El paso a paso completo (catálogo de 19 tableros y opción **Gemini**) está centralizado en el [Módulo Unificado de Solicitud de Usuarios y Accesos (SGU)](../jesi/brochure_herramientas.html#sgu-gemini).
+  *Ejemplo:* El paso a paso completo (catálogo de 12 tableros y opción **Gemini**) está centralizado en el [Módulo Unificado de Solicitud de Usuarios y Accesos (SGU)](../jesi/brochure_herramientas.html#sgu-gemini).
 
 ---
 

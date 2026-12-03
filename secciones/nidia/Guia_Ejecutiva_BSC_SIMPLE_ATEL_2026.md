@@ -21,7 +21,7 @@
 | **EL / Mortales AT Acumulados (2026)** | **2.219 EL / 213 Mort.** | 1.503 EL calificados (67,7%) · 155 Mortales AT calificados (72,8%) |
 | **Indicadores BSC Casa Matriz (SIMPLE)** | **36 / 50** | **36 Corporativos** (`BSC-PRESIDENCIA-CORPORATIVO`) + **14 de Vicepresidencias y Oficinas** |
 | **Indicadores BSC 28 Sucursales (Total)** | **499** | 25 sucursales estándar (19 indicadores) y 3 sucursales especiales (8 indicadores) |
-| **Tableros GIMI Publicados** | **19** | 6 de MUSA, 4 Estratégicos/Gremiales y 9 Operativos + Opción *Gemini* en GCP |
+| **Tableros GIMI Publicados** | **12** | 3 de industria/corporativos, MUSA, ATEL, 1 VP Negocios, 3 VP Operaciones, 2 VP Técnica y 1 Secretaría General + Opción *Gemini* |
 
 ---
 
@@ -31,29 +31,31 @@
 **GIMI (*Gestión de Gobierno, Inteligencia y Métricas de Información*)** alojado en el ecosistema **Google Cloud Platform (GCP)** de Positiva (`positiva.gov.co`), accesible desde el portal de Intranet institucional (*Herramientas Positiva → Aplicativos tecnológicos → GIMI*) y gestionado mediante el **Sistema de Gestión de Usuarios — SGU** (`INSTRUCTIVO_SOLICITUD_USUARIOS_GCP.docx`).
 
 ### 2. Descripción
-**GIMI** es el centro oficial de inteligencia de datos y visualización donde se publican los **19 tableros institucionales** de consulta transversal y los tableros especializados por Vicepresidencia/Gerencia (opción *Gemini*), además de integrar el entorno analítico en **Google Cloud Platform (`020-POSITIVA ANALITDES`, `BigQuery`, `Cloud Storage`, `Vertex AI` y `Gemini`)**.
+**GIMI** es el centro oficial de inteligencia de datos y visualización donde se publican los **12 tableros institucionales** de consulta transversal y los tableros especializados por Vicepresidencia/Gerencia (opción *Gemini*), además de integrar el entorno analítico en **Google Cloud Platform (`020-POSITIVA ANALITDES`, `BigQuery`, `Cloud Storage`, `Vertex AI` y `Gemini`)**.
 
-#### Catálogo Oficial de los 19 Tableros Publicados en GIMI (Módulo SGU → GIMI)
+#### Catálogo Oficial de los 12 Tableros Publicados en GIMI (secciones del portal)
 
 | Categoría Analítica | Tableros Disponibles en GIMI | Proceso / Dependencia Asociada |
 | :--- | :--- | :--- |
-| **1. Rentabilidad y Estados de Resultados (Modelo MUSA — 6 Tableros)** | • `Corporativo - MUSA`<br/>• `Sucursales - MUSA`<br/>• `Informe PyG - MUSA`<br/>• `Grupo Empresarial - MUSA`<br/>• `Segmentos - MUSA`<br/>• `MUSA Secretarías Bogotá` | Vicepresidencia Financiera y Administrativa / Oficina de Estrategia y Desarrollo (OEYD). |
-| **2. Control Estratégico y Estadísticas Presidenciales (2 Tableros)** | • `Tablero de control corporativo`<br/>• `Estadísticas presidenciales` *(base de siniestralidad y afiliación)* | Presidencia / Oficina de Estrategia y Desarrollo (OEYD). |
-| **3. Mercado Asegurador y Gremial (2 Tableros)** | • `Cifras del mercado: Fasecolda`<br/>• `Ciudades y ramos: Fasecolda` | Vicepresidencia de Negocios / OEYD. |
-| **4. Afiliaciones, Recaudo y Cartera (2 Tableros)** | • `SCG - Afiliaciones`<br/>• `Modelo Predictivo de Cartera RL` | Vicepresidencia de Operaciones / Gerencia de Afiliaciones y Gerencia de Recaudo y Cartera. |
-| **5. Vicepresidencia Técnica y Operación en Salud (4 Tableros)** | • `Seguimiento de Indicadores - VT`<br/>• `SIARP - Operador Logístico`<br/>• `Rutas de atención`<br/>• `Indicadores Call Center médica` | Vicepresidencia Técnica / Gerencia Médica / Gerencia de Indemnizaciones. |
-| **6. Canales Digitales, Jurídica y Tableros Específicos (3 Tableros)** | • `ChatBot`<br/>• `Gestión de Tutelas`<br/>• `Gemini` *(opción para tableros internos de oficinas o gerencias específicas no publicados en el catálogo general)* | Secretaría General / Vicepresidencias / Oficina de TI y OEYD. |
+| **1. Cifras de la industria e indicadores corporativos (3 Tableros)** | • `Cifras del mercado: Fasecolda`<br/>• `Ciudades y ramos: Fasecolda`<br/>• `Tablero de control corporativo` | Presidencia / Vicepresidencia de Negocios / Oficina de Estrategia y Desarrollo (OEYD). |
+| **2. Modelo Unificado de Segmentación Analítica — MUSA (1 Tablero)** | • `Tablero MUSA` *(pestañas MUSA, Informe PyG, Secretarías, Descargar Sucursales y Análisis de Primas)* | Vicepresidencia Financiera y Administrativa / OEYD. |
+| **3. Cifras de Accidentalidad y Enfermedad Laboral (1 Tablero)** | • `Informe Estadístico ATEL` *(unifica Estadísticas Presidenciales y Tasas ATEL)* | Presidencia / Vicepresidencia Técnica / Gerencia Médica. |
+| **4. Vicepresidencia de Negocios (1 Tablero)** | • `ChatBot` | Vicepresidencia de Negocios. |
+| **5. Vicepresidencia de Operaciones (3 Tableros)** | • `Modelo Predictivo de Cartera RL`<br/>• `SIARP - Operador Logístico`<br/>• `SCG - Afiliaciones` | Vicepresidencia de Operaciones / Gerencia de Afiliaciones y Gerencia de Recaudo y Cartera. |
+| **6. Vicepresidencia Técnica (2 Tableros)** | • `Rutas de atención`<br/>• `Indicadores Call Center médica` | Vicepresidencia Técnica / Gerencia Médica. |
+| **7. Secretaría General (1 Tablero)** | • `Gestión de Tutelas` | Secretaría General. |
+| **Opción `Gemini` (SGU)** | Tableros internos de oficinas o gerencias específicas no publicados en el catálogo general | Vicepresidencias / Oficina de TI y OEYD. |
 
 ### 3. Utilidad (para la Toma de Decisiones y la Operación)
-* **Fuente única de consulta analítica:** Provee a los diferentes procesos de Casa Matriz y Sucursales los insumos para evaluar la rentabilidad por ramo, sucursal y segmento (`MUSA`), comparar la participación de mercado frente al sector (`Fasecolda`), monitorear las afiliaciones (`SCG`), predecir el comportamiento de cartera (`Modelo Predictivo de Cartera RL`) y auditar los indicadores técnicos y médicos (`Seguimiento de Indicadores - VT`, `SIARP - Operador Logístico`).
-* **Insumo base para el BSC en SIMPLE:** Varios de los tableros alojados en GIMI (*MUSA*, *Estadísticas presidenciales*, *SCG - Afiliaciones*, *Seguimiento de Indicadores - VT*) constituyen el insumo con el que se calculan los indicadores del Cuadro de Mando Integral (BSC) tanto a nivel corporativo como de sucursales.
+* **Fuente única de consulta analítica:** Provee a los diferentes procesos de Casa Matriz y Sucursales los insumos para evaluar la rentabilidad por ramo, sucursal y segmento (`MUSA`), comparar la participación de mercado frente al sector (`Fasecolda`), monitorear las afiliaciones (`SCG`), predecir el comportamiento de cartera (`Modelo Predictivo de Cartera RL`) y auditar la operación técnica y médica (`Indicadores Call Center médica`, `Rutas de atención`, `SIARP - Operador Logístico`).
+* **Insumo base para el BSC en SIMPLE:** Varios de los tableros alojados en GIMI (*Tablero MUSA*, *Informe Estadístico ATEL*, *SCG - Afiliaciones*, *Tablero de control corporativo*) constituyen el insumo con el que se calculan los indicadores del Cuadro de Mando Integral (BSC) tanto a nivel corporativo como de sucursales.
 
 ### 4. Periodicidad e Información por Cortes en GIMI
 * **Periodicidad de consulta:** **Bajo demanda (24/7)** a través del navegador Google Chrome con perfil institucional sincronizado (`@positiva.gov.co`).
 * **Periodicidad de actualización según el tablero:**
   * **Diaria / Semanal:** Operación transaccional en `SIARP - Operador Logístico`, `Indicadores Call Center médica`, `ChatBot`, `Gestión de Tutelas` y `Rutas de atención`.
-  * **Mensual:** `Estadísticas presidenciales`, `SCG - Afiliaciones`, `Modelo Predictivo de Cartera RL`, `Seguimiento de Indicadores - VT` y `Tablero de control corporativo`.
-  * **Actualización a los 45 días:** Los 6 tableros del ecosistema **MUSA** (`Corporativo - MUSA`, `Sucursales - MUSA`, `Informe PyG - MUSA`, `Grupo Empresarial - MUSA`, `Segmentos - MUSA`, `MUSA Secretarías Bogotá`), conforme al ciclo de cierre de Estados Financieros.
+  * **Mensual:** `Informe Estadístico ATEL`, `SCG - Afiliaciones`, `Modelo Predictivo de Cartera RL` y `Tablero de control corporativo`.
+  * **Actualización a los 45 días:** El `Tablero MUSA` (pestañas MUSA, Informe PyG, Secretarías, Descargar Sucursales y Análisis de Primas), conforme al ciclo de cierre de Estados Financieros.
   * **Mensual / Trimestral externa:** `Cifras del mercado: Fasecolda` y `Ciudades y ramos: Fasecolda`.
 
 ### 5. Qué Datos se Utilizan (Fuentes, Tablas o Insumos)
@@ -69,9 +71,9 @@
 
 ![Acceso a GIMI en el Portal de Herramientas Positiva](./imagenes/gimi_portal.png)
 
-* Catálogo de los 19 Tableros GIMI en el SGU (`./imagenes/gimi_catalogo_tableros.png`):
+* Selección de tableros GIMI en el formulario SGU (`./imagenes/gimi_catalogo_tableros.png`). *El formulario aún muestra por separado algunos tableros ya integrados en el portal (vistas de MUSA y Estadísticas presidenciales).*
 
-![Catálogo de los 19 Tableros GIMI en el SGU](./imagenes/gimi_catalogo_tableros.png)
+![Selección de tableros GIMI en el formulario SGU](./imagenes/gimi_catalogo_tableros.png)
 
 ---
 
