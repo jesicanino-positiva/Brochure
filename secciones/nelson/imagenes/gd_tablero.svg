@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Montserrat, Arial, sans-serif">
+  <!-- Fondo general -->
+  <rect width="1280" height="720" fill="#EDEFF2"/>
+
+  <!-- Barra superior corporativa -->
+  <rect x="0" y="0" width="1280" height="70" fill="#003145"/>
+  <rect x="0" y="70" width="1280" height="4" fill="#FF7500"/>
+  <rect x="28" y="16" width="144" height="38" rx="6" fill="#FF7500"/>
+  <text x="100" y="37" fill="#FFFFFF" font-size="15" font-weight="800" text-anchor="middle" letter-spacing="1">POSITIVA</text>
+  <text x="100" y="49" fill="#FFFFFF" font-size="8" font-weight="600" text-anchor="middle" letter-spacing="0.5">COMPAÑÍA DE SEGUROS</text>
+
+  <text x="192" y="36" fill="#FFFFFF" font-size="21" font-weight="800">Gobierno de Datos · Modelo GIMI (EST_2_1_MA04)</text>
+  <text x="192" y="55" fill="#B3C0C9" font-size="12" font-weight="600">Gobierno, Inteligencia y Métricas de la Información · Marco continuo alineado con DAMA-DMBOK2</text>
+
+  <rect x="1062" y="19" width="190" height="32" rx="16" fill="#224459"/>
+  <text x="1157" y="39" fill="#FFFFFF" font-size="11" font-weight="700" text-anchor="middle">ISO 27001 · TOGAF · MinTIC</text>
+
+  <!-- 3 KPIs ejecutivos -->
+  <rect x="28" y="94" width="318" height="114" rx="10" fill="#FFFFFF" stroke="#E1E5EA"/>
+  <rect x="28" y="94" width="318" height="5" rx="2" fill="#003145"/>
+  <text x="48" y="123" fill="#627887" font-size="11" font-weight="700">MARCO DE REFERENCIA</text>
+  <text x="48" y="165" fill="#003145" font-size="30" font-weight="800">11 Áreas DAMA</text>
+  <text x="48" y="192" fill="#496271" font-size="12" font-weight="600">Ciclo de vida completo del dato</text>
+
+  <rect x="364" y="94" width="330" height="114" rx="10" fill="#FFFFFF" stroke="#E1E5EA"/>
+  <rect x="364" y="94" width="330" height="5" rx="2" fill="#FF7500"/>
+  <text x="384" y="123" fill="#627887" font-size="11" font-weight="700">FUENTE ÚNICA DE VERDAD</text>
+  <text x="384" y="165" fill="#003145" font-size="28" font-weight="800">GCP · Dataplex</text>
+  <text x="384" y="192" fill="#496271" font-size="12" font-weight="600">Catálogo, metadatos, linaje e inventario</text>
+
+  <rect x="712" y="94" width="312" height="114" rx="10" fill="#FFFFFF" stroke="#E1E5EA"/>
+  <rect x="712" y="94" width="312" height="5" rx="2" fill="#003145"/>
+  <text x="732" y="123" fill="#627887" font-size="11" font-weight="700">GESTIÓN Y CONTINUIDAD</text>
+  <text x="732" y="165" fill="#003145" font-size="28" font-weight="800">Programa Continuo</text>
+  <text x="732" y="192" fill="#496271" font-size="12" font-weight="600">Control Aranda · Inventario anual FR14</text>
+
+  <!-- Bloque central-izquierdo: 4 Pilares de Gobierno de Datos -->
+  <rect x="28" y="228" width="996" height="316" rx="10" fill="#FFFFFF" stroke="#E1E5EA"/>
+  <text x="50" y="262" fill="#003145" font-size="16" font-weight="800">Arquitectura de Gobierno de Datos (4 Pilares Operativos)</text>
+  <text x="50" y="282" fill="#627887" font-size="12">Articulación de políticas, tecnología y cultura para decisiones confiables en toda Positiva</text>
+
+  <!-- Pilar 1 -->
+  <rect x="50" y="306" width="224" height="214" rx="8" fill="#EDEFF2"/>
+  <rect x="50" y="306" width="224" height="36" rx="8" fill="#FF7500"/>
+  <rect x="50" y="334" width="224" height="8" fill="#FF7500"/>
+  <text x="162" y="329" fill="#FFFFFF" font-size="12" font-weight="800" text-anchor="middle">1. CALIDAD DEL DATO</text>
+  <text x="66" y="368" fill="#003145" font-size="12" font-weight="700">• Reglas y validación</text>
+  <text x="66" y="394" fill="#1B3B51" font-size="11.5">• Remediación con Dueños</text>
+  <text x="66" y="420" fill="#1B3B51" font-size="11.5">• Reportes de anomalías</text>
+  <text x="66" y="446" fill="#1B3B51" font-size="11.5">• Integridad referencial</text>
+  <text x="66" y="472" fill="#1B3B51" font-size="11.5">• Autodiagnóstico SEN</text>
+  <rect x="66" y="486" width="192" height="22" rx="4" fill="#FFFFFF"/>
+  <text x="162" y="501" fill="#003145" font-size="10" font-weight="700" text-anchor="middle">KPIs tácticos y operativos</text>
+
+  <!-- Pilar 2 -->
+  <rect x="292" y="306" width="224" height="214" rx="8" fill="#EDEFF2"/>
+  <rect x="292" y="306" width="224" height="36" rx="8" fill="#003145"/>
+  <rect x="292" y="334" width="224" height="8" fill="#003145"/>
+  <text x="404" y="329" fill="#FFFFFF" font-size="12" font-weight="800" text-anchor="middle">2. ARQUITECTURA</text>
+  <text x="308" y="368" fill="#003145" font-size="12" font-weight="700">• Catálogo corporativo</text>
+  <text x="308" y="394" fill="#1B3B51" font-size="11.5">• Linaje y metadatos</text>
+  <text x="308" y="420" fill="#1B3B51" font-size="11.5">• Datos maestros únicos</text>
+  <text x="308" y="446" fill="#1B3B51" font-size="11.5">• Estándar nomenclatura</text>
+  <text x="308" y="472" fill="#1B3B51" font-size="11.5">• Interoperabilidad HL7/EDI</text>
+  <rect x="308" y="486" width="192" height="22" rx="4" fill="#FFFFFF"/>
+  <text x="404" y="501" fill="#003145" font-size="10" font-weight="700" text-anchor="middle">EST_2_1_FR14 · Dataplex</text>
+
+  <!-- Pilar 3 -->
+  <rect x="534" y="306" width="224" height="214" rx="8" fill="#EDEFF2"/>
+  <rect x="534" y="306" width="224" height="36" rx="8" fill="#003145"/>
+  <rect x="534" y="334" width="224" height="8" fill="#003145"/>
+  <text x="646" y="329" fill="#FFFFFF" font-size="12" font-weight="800" text-anchor="middle">3. SEGURIDAD Y ACCESO</text>
+  <text x="550" y="368" fill="#003145" font-size="12" font-weight="700">• Mínimo privilegio</text>
+  <text x="550" y="394" fill="#1B3B51" font-size="11.5">• Roles RBAC / ABAC + MFA</text>
+  <text x="550" y="420" fill="#1B3B51" font-size="11.5">• Cifrado en reposo/tránsito</text>
+  <text x="550" y="446" fill="#1B3B51" font-size="11.5">• Enmascaramiento / logs</text>
+  <text x="550" y="472" fill="#1B3B51" font-size="11.5">• Uso ético de IA (humano)</text>
+  <rect x="550" y="486" width="192" height="22" rx="4" fill="#FFFFFF"/>
+  <text x="646" y="501" fill="#003145" font-size="10" font-weight="700" text-anchor="middle">Accesos vía Aranda (1661)</text>
+
+  <!-- Pilar 4 -->
+  <rect x="776" y="306" width="224" height="214" rx="8" fill="#EDEFF2"/>
+  <rect x="776" y="306" width="224" height="36" rx="8" fill="#FF7500"/>
+  <rect x="776" y="334" width="224" height="8" fill="#FF7500"/>
+  <text x="888" y="329" fill="#FFFFFF" font-size="12" font-weight="800" text-anchor="middle">4. CULTURA Y GOBIERNO</text>
+  <text x="792" y="368" fill="#003145" font-size="12" font-weight="700">• Comité de Datos</text>
+  <text x="792" y="394" fill="#1B3B51" font-size="11.5">• Matriz de roles RACI</text>
+  <text x="792" y="420" fill="#1B3B51" font-size="11.5">• Laboratorios y talleres</text>
+  <text x="792" y="446" fill="#1B3B51" font-size="11.5">• Eliminación de silos</text>
+  <text x="792" y="472" fill="#1B3B51" font-size="11.5">• Mejora continua (4 fases)</text>
+  <rect x="792" y="486" width="192" height="22" rx="4" fill="#FFFFFF"/>
+  <text x="888" y="501" fill="#003145" font-size="10" font-weight="700" text-anchor="middle">Cambio cultural corporativo</text>
+
+  <!-- Franja inferior: 5 Dimensiones de Calidad -->
+  <rect x="28" y="562" width="996" height="130" rx="10" fill="#FFFFFF" stroke="#E1E5EA"/>
+  <text x="50" y="594" fill="#003145" font-size="14" font-weight="800">Dimensiones de Calidad y Principios GIMI</text>
+  <text x="50" y="613" fill="#627887" font-size="11.5">La información es un activo estratégico: medible, oportuna, protegida y con responsables definidos</text>
+
+  <rect x="50" y="630" width="180" height="42" rx="6" fill="#FF7500"/>
+  <text x="140" y="656" fill="#FFFFFF" font-size="12" font-weight="800" text-anchor="middle">1. Precisión</text>
+
+  <rect x="242" y="630" width="180" height="42" rx="6" fill="#003145"/>
+  <text x="332" y="656" fill="#FFFFFF" font-size="12" font-weight="800" text-anchor="middle">2. Completitud</text>
+
+  <rect x="434" y="630" width="180" height="42" rx="6" fill="#224459"/>
+  <text x="524" y="656" fill="#FFFFFF" font-size="12" font-weight="800" text-anchor="middle">3. Consistencia</text>
+
+  <rect x="626" y="630" width="180" height="42" rx="6" fill="#496271"/>
+  <text x="716" y="656" fill="#FFFFFF" font-size="12" font-weight="800" text-anchor="middle">4. Unicidad</text>
+
+  <rect x="818" y="630" width="182" height="42" rx="6" fill="#003145"/>
+  <text x="909" y="656" fill="#FFFFFF" font-size="12" font-weight="800" text-anchor="middle">5. Validez</text>
+
+  <!-- Panel lateral derecho: Roles RACI -->
+  <rect x="1042" y="94" width="210" height="598" rx="10" fill="#003145"/>
+  <text x="1062" y="128" fill="#FF9500" font-size="12" font-weight="800">ROLES RACI</text>
+  <text x="1062" y="146" fill="#B3C0C9" font-size="10.5">Modelo de Gobierno Positiva</text>
+
+  <rect x="1060" y="168" width="174" height="54" rx="6" fill="#224459"/>
+  <text x="1074" y="191" fill="#FFFFFF" font-size="11.5" font-weight="700">Comité de Presidencia</text>
+  <text x="1074" y="210" fill="#B3C0C9" font-size="10">Direccionamiento y aval</text>
+
+  <rect x="1060" y="234" width="174" height="54" rx="6" fill="#224459"/>
+  <text x="1074" y="257" fill="#FFFFFF" font-size="11.5" font-weight="700">Jefe OED · Líder GIMI</text>
+  <text x="1074" y="276" fill="#B3C0C9" font-size="10">Estrategia y políticas</text>
+
+  <rect x="1060" y="300" width="174" height="54" rx="6" fill="#224459"/>
+  <text x="1074" y="323" fill="#FFFFFF" font-size="11.5" font-weight="700">Dueños de Información</text>
+  <text x="1074" y="342" fill="#B3C0C9" font-size="10">Reglas, métricas y calidad</text>
+
+  <rect x="1060" y="366" width="174" height="54" rx="6" fill="#224459"/>
+  <text x="1074" y="389" fill="#FFFFFF" font-size="11.5" font-weight="700">Gestores de Datos</text>
+  <text x="1074" y="408" fill="#B3C0C9" font-size="10">Accesos, dominio y catálogo</text>
+
+  <rect x="1060" y="432" width="174" height="54" rx="6" fill="#224459"/>
+  <text x="1074" y="455" fill="#FFFFFF" font-size="11.5" font-weight="700">Arquitecto / DBA / BI</text>
+  <text x="1074" y="474" fill="#B3C0C9" font-size="10">Integración y bodega GCP</text>
+
+  <rect x="1060" y="498" width="174" height="54" rx="6" fill="#224459"/>
+  <text x="1074" y="521" fill="#FFFFFF" font-size="11.5" font-weight="700">Oficial de Seguridad</text>
+  <text x="1074" y="540" fill="#B3C0C9" font-size="10">Riesgos y cumplimiento</text>
+
+  <rect x="1060" y="618" width="174" height="48" rx="6" fill="#FF7500"/>
+  <text x="1147" y="639" fill="#FFFFFF" font-size="11" font-weight="800" text-anchor="middle">Manual EST_2_1_MA04</text>
+  <text x="1147" y="655" fill="#FFFFFF" font-size="10" font-weight="600" text-anchor="middle">Proceso GIMI · Nelson</text>
+</svg>

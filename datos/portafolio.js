@@ -97,7 +97,7 @@ window.PORTAFOLIO_POSITIVA = [
     periodicidad: "Mensual (con rezago de 1 mes e histórico de 5 años)",
     datos: "Estados financieros y PyG ARL (prima emitida, siniestralidad incurrida —SOA, reserva matemática, IBNR, reembolsos—, comisiones, inversión PYP, gastos administrativos y Fondo ARL 1%), recaudo, cartera y atributos de empresa (tamaño, empleados, AT, EL y mortales) en GCP.",
     usuarios: "VP de Negocios, VP Técnica, Gerencias Comerciales, Gerencia Médica / Prevención, Sucursales y Oficina de Estrategia y Desarrollo.",
-    imagen: "./secciones/nelson/imagenes/musa_tablero.png",
+    imagen: "./secciones/nelson/imagenes/musa_tablero.svg",
     ficha: "./secciones/nelson/README.md",
     guia: "./secciones/nelson/resumen_ejecutivo.html#sec-musa"
   },
@@ -111,7 +111,7 @@ window.PORTAFOLIO_POSITIVA = [
     periodicidad: "Continua (monitoreo permanente, copias diarias e inventario anual EST_2_1_FR14)",
     datos: "Catálogo corporativo y metadatos (GCP / Dataplex / Modelo de Inteligencia de Negocios), inventario de activos (EST_2_1_FR14), reglas e indicadores de calidad, linaje, matriz RACI y trazabilidad de accesos (Aranda).",
     usuarios: "Comité de Presidencia, Comité de Gobierno de Datos, Oficina de Estrategia y Desarrollo (GIMI), Dueños de Información, Gestores de Datos, OTI, Seguridad de la Información y Analítica.",
-    imagen: "./secciones/nelson/imagenes/gd_tablero.png",
+    imagen: "./secciones/nelson/imagenes/gd_tablero.svg",
     ficha: "./secciones/nelson/README.md",
     guia: "./secciones/nelson/resumen_ejecutivo.html#sec-gd"
   },
@@ -125,7 +125,7 @@ window.PORTAFOLIO_POSITIVA = [
     periodicidad: "Permanente / Continua (RNBD continuo, consultas 10–15 días hábiles, reclamos 15 días hábiles, formación anual)",
     datos: "Registro Nacional de Bases de Datos (RNBD – SIC), autorizaciones y avisos de privacidad (MIS_4_3_2_FR16), inventario de bases personales y sensibles, solicitudes PQRD (EST_2_1_1_CPR05), canales autorizados y reportes de incidentes.",
     usuarios: "Oficial y Equipo de Datos Personales, Oficina de Estrategia y Desarrollo, Comité de Seguridad de la Información, Servicio al Cliente, Jurídica, OTI, OGIR y Áreas Críticas de todas las Vicepresidencias.",
-    imagen: "./secciones/nelson/imagenes/datos_p_tablero.png",
+    imagen: "./secciones/nelson/imagenes/datos_p_tablero.svg",
     ficha: "./secciones/nelson/README.md",
     guia: "./secciones/nelson/resumen_ejecutivo.html#sec-dp"
   },
