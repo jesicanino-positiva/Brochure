@@ -93,15 +93,16 @@
 
 ---
 
-## 6. Solicitud de Usuarios y Accesos (SGU)
+## 6. Solicitud de Usuarios y Accesos (Módulo Unificado SGU)
 
-Guía general para que cualquier colaborador o gerencia solicite acceso a **Tableros GIMI** o a **Herramientas de Google Cloud (GCP)**:
+Guía institucional unificada (`EST_1_4_4_FR05`) para que cualquier usuario nuevo, colaborador o gerencia solicite acceso a **Tableros GIMI**, **tableros internos de gerencia (opción Gemini)** o **Herramientas / Datasets de Google Cloud (GCP)** — [Abrir asistente interactivo unificado](./brochure_herramientas.html#sgu):
 
 1. **Ingreso a SGU:** Entrar a la Intranet institucional → *Herramientas Positiva* → **Sistema de Gestión de Usuarios (SGU)** (`https://aranda.positiva.gov.co/SGU/`) → *Nueva Solicitud* (con cédula y clave del equipo).
 2. **Tipo de solicitud:**
-   - **Tableros GIMI:** seleccionar únicamente los tableros con injerencia directa del cargo. Si el tablero es específico de una gerencia y no aparece en la lista, especificar nombre, gerencia y enlace en la descripción.
-   - **Herramientas GCP:** seleccionar el perfil requerido (*Analista de inteligencia de datos, Creador de trabajos de BigQuery, Gobierno de datos, Supervisor de BigQuery, Ingeniero de datos senior* o *Arquitecto de datos*) e indicar el proyecto.
-3. **Aprobación y activación (48 horas):** Una vez aprobada la solicitud (**2 aprobaciones**), llega un correo para crear la contraseña. El enlace tiene **vigencia de 48 horas** (si se presenta bloqueo, reportar por Aranda).
+   - **Tableros GIMI (catálogo de 19 tableros):** seleccionar únicamente los tableros con injerencia directa del cargo.
+   - **Tableros internos de gerencia u oficina (opción `Gemini`):** cuando un tablero no aparece en el listado general de los 19 tableros de GIMI, seleccionar la opción **Gemini** e indicar **nombre del tablero, gerencia/oficina y enlace de acceso**.
+   - **Herramientas GCP y Datasets BigQuery:** seleccionar el perfil requerido (*Analista de inteligencia de datos, Creador de trabajos de BigQuery, Gobierno de datos, Supervisor de BigQuery, Ingeniero de datos senior, Arquitecto de datos* o *acceso de solo lectura a datasets certificados*) e indicar proyecto y dominio de información.
+3. **Aprobación y activación (48 horas):** Una vez aprobada la solicitud (**2 aprobaciones**), llega un correo para crear la contraseña. El enlace tiene **vigencia de 48 horas** (si se presenta bloqueo de enlace o descarga desde Cloud Storage por *Forcepoint*, reportar por Mesa de Servicio Aranda).
 4. **Configuración e ingreso:** Crear el perfil institucional en **Google Chrome** e ingresar por **GIMI** (tableros) o `https://console.cloud.google.com/` (organización `positiva.gov.co`).
 5. **Acompañamiento y soporte:** Oficina de Estrategia y Desarrollo — `jesica.nino@positiva.gov.co`.
 

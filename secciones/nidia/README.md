@@ -16,7 +16,7 @@
 | **3** | **Utilidad** | Centraliza en un único portal institucional el insumo oficial de análisis para los diferentes procesos estratégicos, técnicos, comerciales, médicos y operativos de la Compañía sobre la bodega BigQuery (`020-POSITIVA ANALITDES`). |
 | **4** | **Periodicidad y corte de datos** | **Diaria / Semanal / Mensual / Bajo demanda** (según el modelo analítico que alimenta cada tablero; los tableros basados en `MUSA` se actualizan a los **45 días**). |
 | **5** | **Qué datos se utilizan** | Bodega corporativa en BigQuery alimentada por `SIARP`, `IAXIS`, `SISE / SISE1`, `SAP`, `SCG Afiliaciones`, `Gestor Documental / DOCUM`, Modelo de Costos y Rentabilidad `MUSA` y cifras gremiales de `Fasecolda`. |
-| **6** | **Usuarios / Gerencias que lo utilizan** | **Todos los usuarios de Positiva** que requieran consultar los diferentes tableros para sus procesos (previa solicitud en **SGU / Aranda** `https://aranda.positiva.gov.co/SGU/` con 2 aprobaciones). |
+| **6** | **Usuarios / Gerencias que lo utilizan** | **Todos los usuarios de Positiva** que requieran consultar los diferentes tableros para sus procesos ([ver guía unificada de solicitud de acceso en SGU](../jesi/brochure_herramientas.html#sgu)). |
 | **7** | **Imagen del tablero** | `./imagenes/gimi_portal.png` *(Acceso a GIMI en Portal de Herramientas Positiva)* y `./imagenes/gimi_catalogo_tableros.png` *(Catálogo Oficial de los 19 Tableros GIMI en SGU)*. |
 
 ![Portal Herramientas Positiva - Acceso a GIMI](./imagenes/gimi_portal.png)
@@ -27,13 +27,13 @@
 1. **Ecosistema MUSA (6 tableros — actualización a 45 días):** `1. MUSA - Tablero General`, `2. MUSA - Tablero PYG`, `3. MUSA - Tablero Tecnico`, `4. MUSA - Tablero de Siniestralidad`, `5. MUSA - Tablero de Recaudo` y `6. MUSA - Tablero de Cartera`.
 2. **Inteligencia Gremial y Control Ejecutivo (4 tableros):** `7. Cifras de Fasecolda Ramo de Riesgos Laborales`, `8. Cifras de Fasecolda Ramo de Vida`, `9. Tablero Control Corporativo` y `10. Tablero Estadisticas Presidenciales`.
 3. **Operación Misional, Riesgos, Médica y Analítica Predictiva (9 tableros):** `11. Informe Estadístico ATEL`, `12. SCG - Afiliaciones`, `13. Modelo Predictivo de Cartera RL`, `14. Tablero de Seguimiento VT`, `15. Comparativo SIARP - Operador Logístico`, `16. Rutas de atención`, `17. Tablero de seguimiento de Call Center médica`, `18. Tableros de Tutelas` y `19. Tablero ChatBot`.
-4. **Opción `Gemini` en SGU:** Habilitada para solicitar acceso a **tableros específicos de una gerencia u oficina** que no aparecen en el listado general de los 19 tableros.
+4. **Opción `Gemini` en SGU:** Habilitada para solicitar acceso a **tableros específicos de una gerencia u oficina** que no aparecen en el listado general de los 19 tableros — [ver paso a paso unificado en el Módulo SGU](../jesi/brochure_herramientas.html#sgu-gemini).
 
 ### Preguntas Gerenciales que Responde y Ejemplos Prácticos
 - **¿Cuáles son los 19 tableros corporativos publicados en GIMI para consulta transversal?**  
   *Ejemplo:* Desde el portal GIMI se consultan los 6 tableros financieros/técnicos de **MUSA**, los comparativos gremiales de **Fasecolda (RL y Vida)**, el **Informe Estadístico ATEL**, **SCG - Afiliaciones**, **Rutas de atención** y **Tutelas**.
 - **¿Cómo solicito acceso en el SGU a un tablero general de GIMI o a un tablero propio de mi gerencia?**  
-  *Ejemplo:* En `https://aranda.positiva.gov.co/SGU/` se marcan únicamente los tableros requeridos según el cargo; si se requiere un tablero específico de una gerencia u oficina, se selecciona la opción **Gemini** indicando nombre del tablero, gerencia y enlace.
+  *Ejemplo:* El paso a paso completo (catálogo de 19 tableros y opción **Gemini**) está centralizado en el [Módulo Unificado de Solicitud de Usuarios y Accesos (SGU)](../jesi/brochure_herramientas.html#sgu-gemini).
 
 ---
 
