@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ecosistema de Herramientas de Datos e IA · Positiva Compañía de Seguros</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* ========================================================================
+       Paleta y Tipografía Oficial — Manual de Manejo de Marca V04 (MIS_4_1_3_MA06)
+       Tintas planas: #FF7500 (Naranja Positiva) · #003145 (Azul Positiva Oscuro)
+       Tipografía única para textos: Montserrat
+       ======================================================================== */
+    :root {
+      --orange: #FF7500;
+      --orange-deep: #FF5500;
+      --orange-light: #FF9500;
+      --navy: #003145;
+      --navy-mid: #224459;
+      --slate-body: #1B3B51;
+      --slate-muted: #627887;
+      --slate-border: #E1E5EA;
+      --paper: #FFFFFF;
+      --paper-alt: #EDEFF2;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Montserrat', Arial, sans-serif;
+      background: #E1E5EA;
+      color: var(--slate-body);
+      padding: 28px 20px 48px;
+      line-height: 1.42;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Montserrat', Arial, sans-serif;
+      line-height: 1.15;
+      font-weight: 800;
+    }
+
+    .tabular { font-variant-numeric: tabular-nums; }
+
+    .toolbar {
+      max-width: 1140px;
+      margin: 0 auto 18px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: var(--paper);
+      padding: 12px 18px;
+      border-radius: 10px;
+      border-left: 5px solid var(--orange);
+    }
+
+    .toolbar p { font-size: 13px; color: var(--slate-muted); }
+    .toolbar-actions { display: flex; gap: 10px; }
+
+    .btn {
+      font-family: 'Montserrat', Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 6px;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary { background: var(--orange); color: #FFFFFF; }
+    .btn-outline { background: #FFFFFF; color: var(--navy); border-color: #B3C0C9; }
+
+    .sheet-label {
+      max-width: 1140px;
+      margin: 0 auto 8px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--slate-muted);
+    }
+
+    .sheet {
+      max-width: 1140px;
+      margin: 0 auto 36px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      background: var(--paper);
+      box-shadow: 0 18px 44px rgba(0, 49, 69, 0.14);
+      border-radius: 8px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .panel {
+      padding: 32px 26px;
+      min-height: 760px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      border-right: 1px dashed #B3C0C9;
+      position: relative;
+    }
+
+    .panel:last-child { border-right: none; }
+    .dark { background: var(--navy); color: #FFFFFF; }
+    .alt { background: var(--paper-alt); }
+
+    .kicker {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--orange);
+    }
+
+    .lead { color: var(--slate-muted); font-size: 13px; }
+    .dark .lead { color: #E1E5EA; }
+
+    /* Sello Vigilado SFC vertical a la izquierda (Sección 6.5) */
+    .vigilado-strip {
+      position: absolute;
+      left: 6px;
+      top: 50%;
+      transform: translateY(-50%) rotate(180deg);
+      writing-mode: vertical-rl;
+      font-size: 8px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #B3C0C9;
+      pointer-events: none;
+    }
+
+    /* Portada */
+    .cover {
+      justify-content: space-between;
+      overflow: hidden;
+      border-top: 8px solid var(--orange);
+    }
+
+    .cover-brand {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .brand-pill {
+      background: var(--orange);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: 1.2px;
+      padding: 7px 14px;
+      border-radius: 6px;
+    }
+
+    .brand-sub {
+      font-size: 10px;
+      font-weight: 600;
+      color: #E1E5EA;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
+    .cover .accent-bar {
+      position: absolute;
+      right: -70px;
+      top: -70px;
+      width: 205px;
+      height: 205px;
+      border-radius: 50%;
+      background: var(--orange);
+    }
+
+    .cover .accent-dot {
+      position: absolute;
+      right: 34px;
+      top: 112px;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: var(--navy-mid);
+      border: 4px solid #FFFFFF;
+    }
+
+    .cover .top {
+      position: relative;
+      z-index: 2;
+      margin-top: 52px;
+    }
+
+    .cover h1 {
+      font-size: 30px;
+      color: #FFFFFF;
+      margin-top: 10px;
+      letter-spacing: -0.5px;
+    }
+
+    .cover h1 span { color: var(--orange); }
+
+    /* Mini KPIs portada */
+    .cover-kpis {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .cover-kpi {
+      background: var(--navy-mid);
+      border-top: 3px solid var(--orange);
+      border-radius: 8px;
+      padding: 10px 8px;
+      text-align: center;
+    }
+
+    .cover-kpi strong {
+      display: block;
+      font-size: 18px;
+      color: #FFFFFF;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .cover-kpi span {
+      font-size: 9.5px;
+      color: #E1E5EA;
+      font-weight: 600;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .chip {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1.5px solid #496271;
+      color: #FFFFFF;
+    }
+
+    /* Mapa 5 pasos */
+    .steps { display: flex; flex-direction: column; gap: 10px; }
+
+    .step {
+      background: #FFFFFF;
+      border-radius: 10px;
+      padding: 11px 14px;
+      border: 1px solid var(--slate-border);
+      border-left: 5px solid var(--orange);
+    }
+
+    .step .n {
+      font-size: 10px;
+      font-weight: 800;
+      color: var(--orange);
+      letter-spacing: 1px;
+    }
+
+    .step h3 { font-size: 15px; color: var(--navy); margin: 2px 0; }
+    .step p { font-size: 12px; color: var(--slate-muted); }
+
+    /* Mini bloque licencias activas */
+    .license-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .lic-card {
+      background: var(--navy-mid);
+      border-radius: 8px;
+      padding: 11px 12px;
+      border-left: 4px solid var(--orange);
+    }
+
+    .lic-card strong {
+      display: block;
+      font-size: 20px;
+      color: #FFFFFF;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.1;
+    }
+
+    .lic-card span {
+      font-size: 10.5px;
+      color: #E1E5EA;
+      display: block;
+      margin-top: 2px;
+    }
+
+    /* Herramientas */
+    .tool { display: flex; flex-direction: column; gap: 9px; }
+    .tool + .tool { border-top: 1px solid var(--slate-border); padding-top: 16px; }
+    .tool h2 { font-size: 22px; color: var(--navy); }
+
+    .analogy {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-radius: 10px;
+      padding: 12px 14px;
+      border-left: 4px solid var(--orange);
+    }
+
+    .analogy .tag {
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: var(--orange);
+    }
+
+    .analogy p { font-size: 13.5px; font-weight: 700; line-height: 1.28; margin-top: 3px; }
+
+    .uses { list-style: none; display: flex; flex-direction: column; gap: 5px; }
+    .uses li {
+      font-size: 12px;
+      padding-left: 15px;
+      position: relative;
+      color: var(--slate-body);
+    }
+    .uses li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 6px;
+      width: 6.5px;
+      height: 6.5px;
+      border-radius: 50%;
+      background: var(--orange);
+    }
+
+    .meta-pills { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 2px; }
+    .meta-pill {
+      font-size: 10px;
+      font-weight: 600;
+      background: var(--paper-alt);
+      color: var(--navy);
+      padding: 4px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--slate-border);
+    }
+    .alt .meta-pill { background: #FFFFFF; }
+
+    /* Flujo conectado Positiva */
+    .flow { display: flex; flex-direction: column; gap: 5px; }
+    .node {
+      background: var(--paper-alt);
+      border: 1px solid var(--slate-border);
+      border-radius: 8px;
+      padding: 8px 11px;
+      font-size: 11.5px;
+      color: var(--slate-body);
+    }
+    .node b { font-size: 12.5px; color: var(--navy); display: block; }
+    .node.hl { background: var(--orange); border-color: var(--orange); color: #FFFFFF; }
+    .node.hl b { color: #FFFFFF; }
+    .arrow { text-align: center; color: var(--orange); font-weight: 800; font-size: 13px; line-height: 1; }
+
+    /* Contraportada Beneficios */
+    .wins { display: flex; flex-direction: column; gap: 10px; }
+    .win { border-top: 2px solid var(--orange); padding-top: 8px; }
+    .win h3 { font-size: 14.5px; color: #FFFFFF; margin-bottom: 2px; }
+    .win p { font-size: 11.8px; color: #E1E5EA; }
+
+    /* CTA: texto BLANCO sobre Naranja Positiva (Manual V04 pág. 18) */
+    .cta {
+      margin-top: auto;
+      background: var(--orange);
+      color: #FFFFFF;
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .cta .tag { font-size: 9.5px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: #FFFFFF; }
+    .cta p { font-size: 13.5px; font-weight: 800; margin-top: 3px; color: #FFFFFF; }
+
+    .social-footer {
+      font-size: 9.5px;
+      color: #B3C0C9;
+      border-top: 1px solid #224459;
+      padding-top: 8px;
+      line-height: 1.45;
+    }
+
+    @media (max-width: 860px) {
+      body { padding: 14px 10px; }
+      .sheet { grid-template-columns: 1fr; }
+      .panel { min-height: auto; border-right: none; border-bottom: 1px dashed #B3C0C9; }
+      .cover { min-height: 540px; }
+      .order-mobile-first { order: -1; }
+      .vigilado-strip { display: none; }
+    }
+
+    @media print {
+      @page { size: letter landscape; margin: 0; }
+      body { background: none; padding: 0; }
+      .toolbar, .sheet-label { display: none; }
+      .sheet {
+        max-width: none;
+        width: 100%;
+        height: 100vh;
+        margin: 0;
+        box-shadow: none;
+        border-radius: 0;
+        page-break-after: always;
+      }
+      .panel { min-height: 0; height: 100vh; padding: 24px 20px; }
+      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="toolbar">
+    <p>
+      <strong>Brochure Tríptico · Sección Jesi (Herramientas + Licencias Activas)</strong> · Manual de Marca V04 (<code>MIS_4_1_3_MA06</code>).
+      Imprimir: <strong>Ctrl + P</strong>, carta horizontal, doble cara (borde corto).
+    </p>
+    <div class="toolbar-actions">
+      <a class="btn btn-outline" href="../../index.html">← Volver al Resumen VP</a>
+      <button class="btn btn-primary" onclick="window.print()">Imprimir / Exportar PDF</button>
+    </div>
+  </div>
+
+  <!-- CARA EXTERIOR: Solapa interior · Contraportada · Portada -->
+  <p class="sheet-label">Cara exterior · Solapa interior | Contraportada | Portada</p>
+  <div class="sheet">
+
+    <!-- 1. Solapa interior -->
+    <div class="panel alt">
+      <span class="vigilado-strip">Vigilado Superintendencia Financiera de Colombia</span>
+      <span class="kicker">El mapa</span>
+      <h2 style="font-size:23px; color:var(--navy);">El viaje del dato en cinco pasos</h2>
+      <p class="lead">
+        Piense en el dato como un activo que recorre una cadena clara: se guarda, se analiza y se muestra para decidir mejor en las 7 Vicepresidencias.
+      </p>
+      <div class="steps">
+        <div class="step">
+          <span class="n">01 · GUARDAR</span>
+          <h3>Cloud Storage</h3>
+          <p>El depósito seguro en la nube donde vive toda la información de la Compañía.</p>
+        </div>
+        <div class="step">
+          <span class="n">02 · ANALIZAR</span>
+          <h3>BigQuery</h3>
+          <p>El motor que organiza y responde preguntas sobre millones de datos en segundos.</p>
+        </div>
+        <div class="step">
+          <span class="n">03 · MOSTRAR</span>
+          <h3>Looker</h3>
+          <p>Los tableros ejecutivos que todas las gerencias entienden de un vistazo.</p>
+        </div>
+        <div class="step">
+          <span class="n">04 · CONSTRUIR</span>
+          <h3>Antigravity</h3>
+          <p>El taller donde la inteligencia artificial ayuda al equipo a crear soluciones más rápido.</p>
+        </div>
+        <div class="step">
+          <span class="n">05 · APRENDER</span>
+          <h3>Google Skills (G9)</h3>
+          <p>La escuela práctica en línea para que los equipos dominen estas herramientas.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. Contraportada: Licencias Activas y Valor para VPs -->
+    <div class="panel dark">
+      <span class="kicker">Licencias activas y adopción real</span>
+      <h2 style="font-size:22px; color:#FFFFFF;">Capacidad instalada al servicio de su Vicepresidencia</h2>
+
+      <div class="license-grid">
+        <div class="lic-card">
+          <strong>314</strong>
+          <span>Usuarios activos en <strong>99 áreas y sucursales</strong></span>
+        </div>
+        <div class="lic-card">
+          <strong>71</strong>
+          <span><strong>Licencias Pro</strong> asignadas en gerencias clave</span>
+        </div>
+        <div class="lic-card">
+          <strong>30</strong>
+          <span>Licencias <strong>Looker Pro</strong> (OED, OTI, OGIR, Negocios, Médica)</span>
+        </div>
+        <div class="lic-card">
+          <strong>17</strong>
+          <span><strong>Tableros corporativos</strong> activos (MUSA, Fasecolda, SCG, Rutas)</span>
+        </div>
+      </div>
+
+      <div class="wins">
+        <div class="win">
+          <h3>Cobertura por Vicepresidencia (Decreto 1234/2012)</h3>
+          <p>Infraestructura operando para OED, OGIR, VP Negocios, VP Técnica, VP PyP, VP Operaciones, VP Inversiones y Secretaría General.</p>
+        </div>
+        <div class="win">
+          <h3>Una sola fuente de verdad gobernada</h3>
+          <p>Información organizada, trazable y con controles de protección de datos en toda la Compañía.</p>
+        </div>
+      </div>
+
+      <div class="cta">
+        <span class="tag">Siguiente paso con su Vicepresidencia</span>
+        <p>Revisar licencias asignadas a su área y priorizar tableros clave para su gestión.</p>
+      </div>
+
+      <div class="social-footer">
+        <strong>Positiva Compañía de Seguros S.A.</strong><br />
+        FB Positiva Compañía de Seguros · X @Positivacol · IG @Positivacol · YT Positiva Colombia · TikTok @positivaseguros<br />
+        <em>Cierre institucional Gobierno / MinHacienda sujeto a Visto Bueno de Gerencia de Mercadeo y Comunicaciones.</em>
+      </div>
+    </div>
+
+    <!-- 3. Portada -->
+    <div class="panel dark cover order-mobile-first">
+      <div class="accent-bar"></div>
+      <div class="accent-dot"></div>
+      <div class="cover-brand">
+        <span class="brand-pill">POSITIVA</span>
+        <span class="brand-sub">Compañía de Seguros</span>
+      </div>
+      <div class="top">
+        <span class="kicker">Resumen Gerencial · Datos e IA</span>
+        <h1>5 herramientas de Google que convierten <span>datos en decisiones</span></h1>
+        <p class="lead" style="margin-top:10px;">
+          Capacidad real instalada en la nube, licencias activas por gerencia y cómo respalda la gestión de los nuevos Vicepresidentes.
+        </p>
+      </div>
+
+      <div class="cover-kpis">
+        <div class="cover-kpi">
+          <strong>314</strong>
+          <span>Usuarios activos</span>
+        </div>
+        <div class="cover-kpi">
+          <strong>99</strong>
+          <span>Áreas conectadas</span>
+        </div>
+        <div class="cover-kpi">
+          <strong>17</strong>
+          <span>Tableros activos</span>
+        </div>
+      </div>
+
+      <div class="chips">
+        <span class="chip">Cloud Storage</span>
+        <span class="chip">BigQuery</span>
+        <span class="chip">Looker Pro</span>
+        <span class="chip">Antigravity</span>
+        <span class="chip">Google Skills (G9)</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- CARA INTERIOR -->
+  <p class="sheet-label">Cara interior · Detalle ejecutivo de las 5 herramientas con cifras reales de Positiva</p>
+  <div class="sheet">
+
+    <!-- Panel 1 interior -->
+    <div class="panel">
+      <div class="tool">
+        <span class="kicker">01 · Guardar</span>
+        <h2>Cloud Storage</h2>
+        <div class="analogy">
+          <span class="tag">En palabras simples</span>
+          <p>Una bodega infinita y segura en la nube para todos los archivos e históricos de Positiva.</p>
+        </div>
+        <ul class="uses">
+          <li>Centraliza insumos diarios, documentos, respaldos e históricos de todas las áreas sin servidores propios.</li>
+          <li>Recibe de forma ordenada la información de pólizas, afiliaciones, siniestros, cuentas médicas y reportes regulatorios.</li>
+          <li>Protege la información con accesos controlados y pago solo por el espacio que se usa.</li>
+        </ul>
+        <div class="meta-pills">
+          <span class="meta-pill">Periodicidad: Continua / Diaria</span>
+          <span class="meta-pill">Usuarios: Equipos de datos y áreas</span>
+        </div>
+      </div>
+
+      <div class="tool">
+        <span class="kicker">02 · Analizar · +2.900 Tablas Organizadas</span>
+        <h2>BigQuery</h2>
+        <div class="analogy">
+          <span class="tag">En palabras simples</span>
+          <p>Una calculadora gigante: como un Excel sin límites capaz de cruzar millones de registros en segundos.</p>
+        </div>
+        <ul class="uses">
+          <li>Consolida más de <strong>2.900 tablas de información</strong> de seguros, afiliaciones, siniestros ATEL, fraude, riesgos e inversiones.</li>
+          <li>Limpia y valida los datos para que todas las gerencias trabajen sobre la misma cifra oficial.</li>
+          <li>Google lo administra: no requiere instalaciones ni mantenimiento manual.</li>
+        </ul>
+        <div class="meta-pills">
+          <span class="meta-pill">Periodicidad: Tiempo real / Diaria</span>
+          <span class="meta-pill">93 conjuntos de datos activos</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel 2 interior -->
+    <div class="panel alt">
+      <div class="tool">
+        <span class="kicker">03 · Mostrar · 30 Licencias Looker Pro</span>
+        <h2>Looker</h2>
+        <div class="analogy">
+          <span class="tag">En palabras simples</span>
+          <p>El tablero de control del carro, pero para monitorear el negocio de Positiva en tiempo real.</p>
+        </div>
+        <ul class="uses">
+          <li>Hoy respalda <strong>17 tableros corporativos activos</strong>: MUSA, cifras Fasecolda, SCG-Afiliaciones, Cartera RL, Rutas de atención y Tutelas.</li>
+          <li>Cuenta con <strong>30 licencias Looker Pro</strong> activas en gerencias estratégicas, misionales y comerciales.</li>
+          <li>Automatiza reportes recurrentes para que el equipo dedique su tiempo a decidir, no a consolidar archivos.</li>
+        </ul>
+        <div class="meta-pills">
+          <span class="meta-pill">Periodicidad: Diaria / Según modelo</span>
+          <span class="meta-pill">7 Vicepresidencias usuarias</span>
+        </div>
+      </div>
+
+      <div class="tool">
+        <span class="kicker">04 · Construir · +130 Aplicaciones Activas</span>
+        <h2>Antigravity</h2>
+        <div class="analogy">
+          <span class="tag">En palabras simples</span>
+          <p>Un taller de software y analítica donde la IA trabaja como parte del equipo técnico.</p>
+        </div>
+        <ul class="uses">
+          <li>Acelera la creación de aplicaciones, automatizaciones y agentes de IA sobre más de <strong>130 servicios activos</strong> en la nube.</li>
+          <li>Se le pide en lenguaje claro; agentes de IA planean, construyen y prueban bajo supervisión humana.</li>
+          <li>Deja evidencias claras para revisar y aprobar cada avance bajo nuestra Política de IA.</li>
+        </ul>
+        <div class="meta-pills">
+          <span class="meta-pill">Periodicidad: Bajo demanda</span>
+          <span class="meta-pill">71 Licencias Pro en el ecosistema</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel 3 interior -->
+    <div class="panel">
+      <div class="tool">
+        <span class="kicker">05 · Aprender · 314 Usuarios · 99 Áreas</span>
+        <h2>Google Skills (G9)</h2>
+        <div class="analogy">
+          <span class="tag">En palabras simples</span>
+          <p>La escuela en línea de Google para dominar nube, analítica e IA con práctica real.</p>
+        </div>
+        <ul class="uses">
+          <li>Cursos cortos y laboratorios guiados sobre las mismas herramientas que Positiva ya tiene activas.</li>
+          <li>Disponible para impulsar la adopción en los <strong>314 usuarios activos</strong> de las distintas gerencias y sucursales.</li>
+          <li>Insignias y certificaciones oficiales adaptadas a perfiles directivos, funcionales y técnicos.</li>
+        </ul>
+        <div class="meta-pills">
+          <span class="meta-pill">Periodicidad: Seguimiento mensual</span>
+          <span class="meta-pill">Cobertura: 99 áreas y sucursales</span>
+        </div>
+      </div>
+
+      <div class="tool">
+        <span class="kicker">Todo conectado en Positiva</span>
+        <h2 style="font-size:18px;">De la operación aseguradora a la decisión</h2>
+        <div class="flow">
+          <div class="node">
+            <b>1. Cloud Storage</b>
+            Llegan a diario los insumos de pólizas, afiliaciones, siniestros y operación.
+          </div>
+          <div class="arrow">↓</div>
+          <div class="node">
+            <b>2. BigQuery (+2.900 tablas organizadas)</b>
+            Cruza millones de datos, valida calidad y calcula los indicadores oficiales.
+          </div>
+          <div class="arrow">↓</div>
+          <div class="node hl">
+            <b>3. Looker (30 licencias Pro · 17 tableros)</b>
+            Vicepresidencias y 99 áreas consultan una sola verdad y deciden a tiempo.
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
