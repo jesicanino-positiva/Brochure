@@ -180,7 +180,7 @@ window.PORTAFOLIO_POSITIVA = [
     datos: "Bodega corporativa en BigQuery (020-POSITIVA ANALITDES) alimentada por SIARP, IAXIS, SISE / SISE1, SAP, SCG Afiliaciones, Gestor Documental / DOCUM, Modelo de Costos y Rentabilidad MUSA y cifras gremiales de Fasecolda.",
     usuarios: "30 licencias Looker Pro y acceso al portal GIMI para las 6 Vicepresidencias, Oficinas, Gerencias Nacionales y 25 Sucursales (98% de cobertura). <strong>¿Cómo se solicita acceso?</strong> A través de <a href='./secciones/jesi/brochure_herramientas.html#sgu' style='color:#FF7500;font-weight:700;'>Solicitud de Usuarios y Accesos (SGU / Aranda) →</a>.",
     preguntas: "¿Cuáles son los 12 tableros corporativos publicados en GIMI que puede consultar mi Vicepresidencia o Sucursal? ¿Cómo se solicita acceso a un tablero del catálogo general o propio de mi gerencia (opción Gemini)? <a href='./secciones/jesi/brochure_herramientas.html#sgu' style='color:#FF7500;font-weight:700;'>Ver paso a paso de solicitud en SGU →</a>",
-    imagen: "./secciones/nidia/imagenes/gimi_portal.png",
+    imagen: "./secciones/jesi/imagenes/looker_pro_tablero.png",
     ficha: "./secciones/jesi/README.md",
     guia: "./secciones/jesi/brochure_herramientas.html#looker-gimi"
   },
