@@ -400,6 +400,152 @@
       line-height: 1.45;
     }
 
+    /* ================= MÓDULOS INTERACTIVOS EJECUTIVOS (SOLO PANTALLA) ================= */
+    .interactive-hub {
+      max-width: 1140px;
+      margin: 0 auto 32px;
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 18px;
+    }
+
+    @media (max-width: 900px) {
+      .interactive-hub { grid-template-columns: 1fr; }
+    }
+
+    .imodule {
+      background: var(--paper);
+      border: 1px solid var(--slate-border);
+      border-top: 5px solid var(--orange);
+      border-radius: 10px;
+      padding: 20px 22px;
+      box-shadow: 0 10px 26px rgba(0, 49, 69, 0.08);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .imodule--navy { border-top-color: var(--navy); }
+    .imodule--full { grid-column: 1 / -1; }
+
+    .imodule__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .imodule h3 { font-size: 16px; color: var(--navy); }
+
+    .tab-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .itab {
+      font-family: 'Montserrat', Arial, sans-serif;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 7px 12px;
+      border-radius: 999px;
+      border: 1.5px solid #B3C0C9;
+      background: #FFFFFF;
+      color: var(--navy);
+      cursor: pointer;
+    }
+
+    .itab.is-active {
+      background: var(--orange);
+      border-color: var(--orange);
+      color: #FFFFFF;
+    }
+
+    .itab--navy.is-active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #FFFFFF;
+    }
+
+    .explorer-box {
+      background: var(--paper-alt);
+      border-radius: 10px;
+      padding: 16px 18px;
+      border-left: 5px solid var(--navy);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .explorer-box__title {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .explorer-box__analogy {
+      background: var(--navy);
+      color: #FFFFFF;
+      padding: 10px 13px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      border-left: 4px solid var(--orange);
+    }
+
+    .explorer-box__q {
+      font-size: 12.5px;
+      color: var(--slate-body);
+    }
+
+    .sgu-answer {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-radius: 10px;
+      padding: 15px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 12.5px;
+    }
+
+    .sgu-answer strong { color: var(--orange); }
+
+    .gs-bars {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .gs-row {
+      display: grid;
+      grid-template-columns: 200px 1fr 56px;
+      align-items: center;
+      gap: 12px;
+      font-size: 12.5px;
+    }
+
+    @media (max-width: 640px) {
+      .gs-row { grid-template-columns: 1fr; gap: 4px; }
+    }
+
+    .gs-track {
+      background: var(--paper-alt);
+      height: 22px;
+      border-radius: 5px;
+      overflow: hidden;
+    }
+
+    .gs-fill {
+      height: 100%;
+      background: var(--orange);
+      transition: width 0.25s ease;
+    }
+
+    .gs-fill--navy { background: var(--navy); }
+    .gs-fill--slate { background: #496271; }
+
     @media (max-width: 860px) {
       body { padding: 14px 10px; }
       .sheet { grid-template-columns: 1fr; }
@@ -412,7 +558,7 @@
     @media print {
       @page { size: letter landscape; margin: 0; }
       body { background: none; padding: 0; }
-      .toolbar, .sheet-label { display: none; }
+      .toolbar, .sheet-label, .interactive-hub { display: none !important; }
       .sheet {
         max-width: none;
         width: 100%;
@@ -431,14 +577,68 @@
 
   <div class="toolbar">
     <p>
-      <strong>Brochure Tríptico · Sección Jesi (Herramientas + Licencias Activas)</strong> · Manual de Marca V04 (<code>MIS_4_1_3_MA06</code>).
-      Imprimir: <strong>Ctrl + P</strong>, carta horizontal, doble cara (borde corto).
+      <strong>Brochure Tríptico + Módulos Interactivos · Sección Jesi</strong> · Manual de Marca V04 (<code>MIS_4_1_3_MA06</code>).
+      Al imprimir (<strong>Ctrl + P</strong>, carta horizontal, doble cara) solo se imprimen las 2 caras del tríptico.
     </p>
     <div class="toolbar-actions">
       <a class="btn btn-outline" href="../../index.html">← Volver al Resumen VP</a>
       <button class="btn btn-primary" onclick="window.print()">Imprimir / Exportar PDF</button>
     </div>
   </div>
+
+  <!-- MÓDULOS INTERACTIVOS EJECUTIVOS PARA VICEPRESIDENTES -->
+  <section class="interactive-hub" aria-label="Módulos interactivos del ecosistema de herramientas">
+    <!-- Módulo 1: Explorador del Viaje del Dato -->
+    <article class="imodule">
+      <div class="imodule__head">
+        <div>
+          <span class="kicker">Módulo interactivo 1</span>
+          <h3>Explora el Viaje del Dato en Positiva</h3>
+        </div>
+        <span class="meta-pill">5 herramientas activas</span>
+      </div>
+      <div class="tab-row" id="journeyTabs">
+        <button class="itab is-active" data-step="cloud-storage">01 · Cloud Storage</button>
+        <button class="itab" data-step="bigquery">02 · BigQuery</button>
+        <button class="itab" data-step="looker-gimi">03 · Looker + GIMI</button>
+        <button class="itab" data-step="antigravity">04 · Antigravity</button>
+        <button class="itab" data-step="google-skills">05 · Google Skills</button>
+      </div>
+      <div class="explorer-box" id="journeyBox"></div>
+    </article>
+
+    <!-- Módulo 2: Asistente SGU -->
+    <article class="imodule imodule--navy">
+      <div class="imodule__head">
+        <div>
+          <span class="kicker">Módulo interactivo 2 · EST_1_4_4_FR05</span>
+          <h3>¿Qué acceso solicito en SGU?</h3>
+        </div>
+      </div>
+      <div class="tab-row" id="sguTabs">
+        <button class="itab itab--navy is-active" data-sgu="gimi">Ver tableros (GIMI)</button>
+        <button class="itab itab--navy" data-sgu="gcp">Analizar en GCP</button>
+        <button class="itab itab--navy" data-sgu="skills">Formar mi equipo</button>
+      </div>
+      <div class="sgu-answer" id="sguBox"></div>
+    </article>
+
+    <!-- Módulo 3: Visor 1.ª Convocatoria Google Skills -->
+    <article class="imodule imodule--full">
+      <div class="imodule__head">
+        <div>
+          <span class="kicker">Módulo interactivo 3 · 1.ª Convocatoria Oficial</span>
+          <h3>Resultados Google Skills: 200 postulaciones · 153 colaboradores · 48 áreas</h3>
+        </div>
+        <div class="tab-row" id="gsTabs">
+          <button class="itab is-active" data-level="all">Todos los cursos (200)</button>
+          <button class="itab" data-level="basico">Nivel Básico (152)</button>
+          <button class="itab" data-level="intermedio">Nivel Intermedio (48)</button>
+        </div>
+      </div>
+      <div class="gs-bars" id="gsBars"></div>
+    </article>
+  </section>
 
   <!-- CARA EXTERIOR: Solapa interior · Contraportada · Portada -->
   <p class="sheet-label">Cara exterior · Solapa interior | Contraportada | Portada</p>
@@ -510,7 +710,7 @@
           <h3>Cobertura nacional real (97%)</h3>
           <p>Presidencia, 5 Oficinas, Secretaría General, <strong>6 Vicepresidencias</strong>, 20 Gerencias Nacionales y <strong>100% de las 25 Sucursales</strong> del país.</p>
         </div>
-        <div class="win">
+        <div class="win" id="sgu">
           <h3>¿Cómo solicitar acceso para su equipo?</h3>
           <p>
             1. Ingrese por Intranet → <em>Herramientas Positiva</em> → <strong>SGU</strong>.<br />
@@ -580,7 +780,7 @@
 
     <!-- Panel 1 interior -->
     <div class="panel">
-      <div class="tool">
+      <div class="tool" id="cloud-storage">
         <span class="kicker">01 · Guardar</span>
         <h2>Cloud Storage</h2>
         <div class="analogy">
@@ -598,7 +798,7 @@
         </div>
       </div>
 
-      <div class="tool">
+      <div class="tool" id="bigquery">
         <span class="kicker">02 · Analizar</span>
         <h2>BigQuery</h2>
         <div class="analogy">
@@ -619,7 +819,7 @@
 
     <!-- Panel 2 interior -->
     <div class="panel alt">
-      <div class="tool">
+      <div class="tool" id="looker-gimi">
         <span class="kicker">03 · Mostrar</span>
         <h2>Looker Pro + GIMI</h2>
         <div class="analogy">
@@ -637,7 +837,7 @@
         </div>
       </div>
 
-      <div class="tool">
+      <div class="tool" id="antigravity">
         <span class="kicker">04 · Construir</span>
         <h2>Antigravity</h2>
         <div class="analogy">
@@ -658,7 +858,7 @@
 
     <!-- Panel 3 interior -->
     <div class="panel">
-      <div class="tool">
+      <div class="tool" id="google-skills">
         <span class="kicker">05 · Aprender</span>
         <h2>Google Skills</h2>
         <div class="analogy">
@@ -699,5 +899,143 @@
     </div>
 
   </div>
+
+  <script>
+    // Módulo 1: Explorador del Viaje del Dato
+    const journeyData = {
+      "cloud-storage": {
+        title: "01 · Cloud Storage — Guardar",
+        analogy: "Una bodega infinita y segura en la nube para todos los insumos e históricos de Positiva.",
+        meta: "Periodicidad: Continua / Diaria · 314 usuarios activos en el ecosistema",
+        question: "¿Dónde se resguardan de forma segura los insumos e históricos de mi gerencia sin depender de servidores locales?",
+        anchor: "#cloud-storage"
+      },
+      "bigquery": {
+        title: "02 · BigQuery — Analizar",
+        analogy: "Una calculadora gigante: como un Excel sin límites sobre aproximadamente 2.900 tablas organizadas.",
+        meta: "Cadencia: 4 procesos diarios + 17 modelos mensuales (100% cumplimiento) · 93 conjuntos de datos",
+        question: "¿Cómo aseguramos que todas las Vicepresidencias trabajen con la misma cifra oficial y cortes claros?",
+        anchor: "#bigquery"
+      },
+      "looker-gimi": {
+        title: "03 · Looker Pro + Portal GIMI — Mostrar",
+        analogy: "El tablero de control del negocio en tiempo real, publicado en un solo punto dentro de Herramientas Positiva.",
+        meta: "30 licencias Looker Pro · 17 tableros corporativos activos · 97% cobertura (57 de 59 dependencias)",
+        question: "¿Dónde ingreso hoy mismo a ver los tableros transversales (MUSA, Fasecolda, SCG, Rutas, Tutelas)?",
+        anchor: "#looker-gimi"
+      },
+      "antigravity": {
+        title: "04 · Antigravity — Construir",
+        analogy: "Un taller de software y analítica donde agentes de IA trabajan con el equipo técnico bajo supervisión humana.",
+        meta: "+130 aplicaciones y automatizaciones activas · 71 Licencias Pro en el ecosistema · Bajo Política de IA",
+        question: "¿Cómo aceleramos el desarrollo de soluciones, reportes y automatizaciones con trazabilidad y control humano?",
+        anchor: "#antigravity"
+      },
+      "google-skills": {
+        title: "05 · Google Skills — Aprender",
+        analogy: "La escuela práctica en línea de Google para dominar nube, analítica e IA con apoyo semanal.",
+        meta: "1.ª convocatoria: 200 postulaciones · 153 participantes · 48 áreas · Apoyo martes 2:00 a 4:00 p. m.",
+        question: "¿Cómo formo a mi equipo en Looker, analítica de datos y nube con rutas prácticas e insignias digitales?",
+        anchor: "#google-skills"
+      }
+    };
+
+    const journeyBox = document.getElementById("journeyBox");
+    function renderJourney(key) {
+      const d = journeyData[key];
+      journeyBox.innerHTML = `
+        <div class="explorer-box__title">${d.title}</div>
+        <div class="explorer-box__analogy">${d.analogy}</div>
+        <div class="explorer-box__q"><strong>Pregunta que responde:</strong> ${d.question}</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-top:4px;">
+          <span class="meta-pill">${d.meta}</span>
+          <a href="${d.anchor}" style="font-size:12px;font-weight:700;color:var(--orange);text-decoration:none;">Ver en el tríptico ↓</a>
+        </div>
+      `;
+    }
+
+    document.querySelectorAll("#journeyTabs .itab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#journeyTabs .itab").forEach((b) => b.classList.remove("is-active"));
+        btn.classList.add("is-active");
+        renderJourney(btn.dataset.step);
+      });
+    });
+    renderJourney("cloud-storage");
+
+    // Módulo 2: Asistente SGU
+    const sguData = {
+      gimi: `
+        <div><strong>Ruta en SGU:</strong> Intranet → Herramientas Positiva → SGU (<code>aranda.positiva.gov.co/SGU</code>) → <em>Nueva Solicitud</em> → <strong>Tableros GIMI</strong>.</div>
+        <div><strong>Regla clave:</strong> Seleccionar solo tableros con injerencia del cargo. Si el tablero es específico de una gerencia, indicar nombre, gerencia y enlace en la descripción.</div>
+        <div><strong>Activación:</strong> Con <strong>2 aprobaciones</strong> llega correo de activación (vigencia <strong>48 horas</strong>). Luego crear perfil en Chrome e ingresar por <strong>GIMI</strong>.</div>
+        <div><strong>Soporte:</strong> Oficina de Estrategia y Desarrollo · <strong>jesica.nino@positiva.gov.co</strong></div>
+      `,
+      gcp: `
+        <div><strong>Ruta en SGU:</strong> Intranet → Herramientas Positiva → SGU → <em>Nueva Solicitud</em> → <strong>Herramientas Google Cloud (GCP)</strong>.</div>
+        <div><strong>Perfiles disponibles:</strong> Analista de inteligencia de datos, Creador de trabajos de BigQuery, Gobierno de datos, Supervisor de BigQuery, Ingeniero senior o Arquitecto de datos (indicar proyecto).</div>
+        <div><strong>Ingreso:</strong> Tras las <strong>2 aprobaciones</strong> y activación en <strong>48 h</strong>, ingresar por <code>console.cloud.google.com</code> en la organización <strong>positiva.gov.co</strong>.</div>
+        <div><strong>Soporte:</strong> <strong>jesica.nino@positiva.gov.co</strong> (bloqueos de enlace se reportan por Aranda).</div>
+      `,
+      skills: `
+        <div><strong>Cómo participar:</strong> Postulación en las convocatorias oficiales de la OED + firma de <strong>acta de compromiso</strong>.</div>
+        <div><strong>Rutas activas:</strong> <em>Introduction to Looker</em> (6–8 h), <em>Cloud Digital Leader</em> (15–20 h) y <em>Data Analyst</em> (40–50 h).</div>
+        <div><strong>Acompañamiento:</strong> Seguimiento semanal y espacio abierto de dudas todos los <strong>martes de 2:00 a 4:00 p. m.</strong></div>
+        <div><strong>Reconocimiento:</strong> Insignia digital oficial de <strong>Google Skills</strong> al completar en plazo.</div>
+      `
+    };
+
+    const sguBox = document.getElementById("sguBox");
+    function renderSgu(key) { sguBox.innerHTML = sguData[key]; }
+    document.querySelectorAll("#sguTabs .itab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#sguTabs .itab").forEach((b) => b.classList.remove("is-active"));
+        btn.classList.add("is-active");
+        renderSgu(btn.dataset.sgu);
+      });
+    });
+    renderSgu("gimi");
+
+    // Módulo 3: Visor 1.ª Convocatoria Google Skills
+    const gsCourses = [
+      { name: "Introduction to Looker", detail: "Nivel Básico · 6–8 h · 1 mes", count: 115, level: "basico", cls: "" },
+      { name: "Data Analyst", detail: "Nivel Intermedio · 40–50 h · 1,5 meses", count: 48, level: "intermedio", cls: "gs-fill--navy" },
+      { name: "Cloud Digital Leader", detail: "Nivel Básico · 15–20 h · 1,5 meses", count: 37, level: "basico", cls: "gs-fill--slate" }
+    ];
+
+    const gsBars = document.getElementById("gsBars");
+    function renderGs(level) {
+      const list = level === "all" ? gsCourses : gsCourses.filter((c) => c.level === level);
+      gsBars.innerHTML = list.map((c) => {
+        const pct = Math.round((c.count / 115) * 100);
+        return `
+          <div class="gs-row">
+            <div><strong style="color:var(--navy);">${c.name}</strong><br /><span style="font-size:11px;color:var(--slate-muted);">${c.detail}</span></div>
+            <div class="gs-track"><div class="gs-fill ${c.cls}" style="width:${pct}%;"></div></div>
+            <div class="tabular" style="font-weight:800;color:var(--navy);text-align:right;">${c.count}</div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    document.querySelectorAll("#gsTabs .itab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#gsTabs .itab").forEach((b) => b.classList.remove("is-active"));
+        btn.classList.add("is-active");
+        renderGs(btn.dataset.level);
+      });
+    });
+    renderGs("all");
+
+    // Si llega con un ancla (#bigquery, #sgu, etc.), selecciona automáticamente la pestaña correspondiente
+    const hashKey = window.location.hash.replace("#", "");
+    if (journeyData[hashKey]) {
+      const targetBtn = document.querySelector(`#journeyTabs .itab[data-step="${hashKey}"]`);
+      if (targetBtn) targetBtn.click();
+    } else if (hashKey === "sgu") {
+      const sguBtn = document.querySelector('#sguTabs .itab[data-sgu="gimi"]');
+      if (sguBtn) sguBtn.click();
+    }
+  </script>
 </body>
 </html>

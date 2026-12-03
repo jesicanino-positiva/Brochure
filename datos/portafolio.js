@@ -146,8 +146,10 @@ window.PORTAFOLIO_POSITIVA = [
     periodicidad: "Continua / Diaria",
     datos: "Insumos diarios de pólizas, afiliaciones, siniestros, cuentas médicas, reportes regulatorios e históricos de áreas.",
     usuarios: "Equipos de datos, OED y áreas proveedoras de insumos (314 usuarios activos en el ecosistema).",
+    preguntas: "¿Dónde se resguardan de forma segura los insumos e históricos de mi gerencia sin depender de servidores locales o archivos dispersos?",
     imagen: "./secciones/jesi/imagenes/cloud_storage_tablero.svg",
-    ficha: "./secciones/jesi/brochure_herramientas.html"
+    ficha: "./secciones/jesi/README.md",
+    guia: "./secciones/jesi/brochure_herramientas.html#cloud-storage"
   },
   {
     id: "bigquery",
@@ -155,25 +157,29 @@ window.PORTAFOLIO_POSITIVA = [
     responsable: "Jesi",
     producto: "BigQuery",
     descripcion: "En palabras simples: una calculadora gigante, como un Excel sin límites capaz de cruzar millones de registros en segundos sobre aproximadamente 2.900 tablas organizadas.",
-    utilidad: "Integra toda la operación aseguradora en una única fuente de verdad, limpia y gobernada, para responder preguntas estratégicas sin instalaciones manuales.",
-    periodicidad: "Tiempo real / Diaria",
+    utilidad: "Integra toda la operación aseguradora en una única fuente de verdad, limpia y gobernada, respaldando los 4 procesos diarios y los 17 modelos mensuales oficiales (100% de cumplimiento en corte).",
+    periodicidad: "Diaria (4 procesos automáticos) · Mensual (17 modelos corporativos)",
     datos: "93 conjuntos de datos activos: seguros, afiliaciones, siniestros ATEL, fraude, cuentas médicas, riesgos, inversiones y experiencia del cliente.",
     usuarios: "Equipos de analítica y motor base de los tableros ejecutivos para las 6 Vicepresidencias, Oficinas y 25 Sucursales.",
+    preguntas: "¿Cómo aseguramos que todas las Vicepresidencias trabajen con la misma cifra oficial y con cortes claros (diarios vs. mensuales)?",
     imagen: "./secciones/jesi/imagenes/bigquery_tablero.svg",
-    ficha: "./secciones/jesi/brochure_herramientas.html"
+    ficha: "./secciones/jesi/README.md",
+    guia: "./secciones/jesi/brochure_herramientas.html#bigquery"
   },
   {
     id: "looker-gimi",
     grupo: "jesi",
     responsable: "Jesi",
     producto: "Looker Pro y Portal GIMI",
-    descripcion: "En palabras simples: el tablero de control del negocio en tiempo real. Looker Pro es la herramienta de analítica visual y GIMI (Gestión de Gobierno, Inteligencia y Métricas de Información) es el portal en Herramientas Positiva donde se publican los tableros transversales de la Compañía.",
+    descripcion: "En palabras simples: el tablero de control del negocio en tiempo real. Looker Pro es la herramienta de visualización y GIMI (Gestión de Gobierno, Inteligencia y Métricas de Información, articulado con Gobierno de Datos) es el portal en Herramientas Positiva donde se publican los tableros transversales de la Compañía.",
     utilidad: "Ofrece un único punto de entrada seguro para consultar 17 tableros corporativos activos (MUSA, cifras Fasecolda, control corporativo, SCG-Afiliaciones, Cartera RL, Rutas de atención, Call Center Médica y Tutelas) sin buscar enlaces dispersos ni armar reportes manuales.",
-    periodicidad: "Disponible 24/7 · Actualización diaria o según cada tablero",
+    periodicidad: "Disponible 24/7 · Actualización diaria o mensual según cada tablero",
     datos: "Fuentes oficiales validadas en BigQuery para indicadores corporativos, misionales, comerciales, médicos y de riesgo.",
-    usuarios: "30 licencias Looker Pro y acceso en GIMI por SGU para las 6 Vicepresidencias, Oficinas, Gerencias Nacionales y 25 Sucursales (97% de cobertura).",
+    usuarios: "30 licencias Looker Pro y acceso al portal GIMI con usuario GCP (solicitado en SGU/Aranda) para las 6 Vicepresidencias, Oficinas, Gerencias Nacionales y 25 Sucursales (97% de cobertura).",
+    preguntas: "¿Dónde ingreso hoy mismo para consultar los tableros transversales de Positiva (MUSA, SCG, Fasecolda, Rutas) con cifras unificadas?",
     imagen: "./secciones/jesi/imagenes/gimi_portal.jpg",
-    ficha: "./secciones/jesi/brochure_herramientas.html"
+    ficha: "./secciones/jesi/README.md",
+    guia: "./secciones/jesi/brochure_herramientas.html#looker-gimi"
   },
   {
     id: "antigravity",
@@ -185,8 +191,10 @@ window.PORTAFOLIO_POSITIVA = [
     periodicidad: "Bajo demanda / Uso continuo",
     datos: "Repositorios autorizados, documentación técnica y lineamientos institucionales bajo Política de IA.",
     usuarios: "OED, Analítica, OTI y áreas técnicas habilitadas (71 Licencias Pro activas en el ecosistema).",
+    preguntas: "¿Cómo aceleramos el desarrollo de aplicaciones, automatizaciones y documentación con IA manteniendo trazabilidad y control humano?",
     imagen: "./secciones/jesi/imagenes/antigravity_tablero.svg",
-    ficha: "./secciones/jesi/brochure_herramientas.html"
+    ficha: "./secciones/jesi/README.md",
+    guia: "./secciones/jesi/brochure_herramientas.html#antigravity"
   },
   {
     id: "google-skills",
@@ -198,21 +206,25 @@ window.PORTAFOLIO_POSITIVA = [
     periodicidad: "Cohortes de 1 a 1,5 meses · Apoyo semanal (martes)",
     datos: "200 postulaciones (153 participantes únicos), avance por curso, actas de compromiso e insignias digitales completadas.",
     usuarios: "48 áreas y sucursales en el primer grupo (Médica, VP Técnica, Indemnizaciones, OED, Abastecimiento, Vida, Sucursal Bogotá, Financiera, VP Inversiones y Jurídica).",
+    preguntas: "¿Cómo formo a mi equipo en Looker, analítica de datos y nube con rutas prácticas y acompañamiento semanal?",
     imagen: "./secciones/jesi/imagenes/google_skills_tablero.svg",
-    ficha: "./secciones/jesi/brochure_herramientas.html"
+    ficha: "./secciones/jesi/README.md",
+    guia: "./secciones/jesi/brochure_herramientas.html#google-skills"
   },
   {
     id: "solicitud-usuarios-sgu",
     grupo: "jesi",
     responsable: "Jesi",
     producto: "Solicitud de Usuarios y Accesos (SGU)",
-    descripcion: "Procedimiento institucional (EST_1_4_4_FR05) para gestionar de forma controlada el acceso a Tableros GIMI y herramientas de Google Cloud desde el Sistema de Gestión de Usuarios (SGU).",
+    descripcion: "Procedimiento institucional (EST_1_4_4_FR05) para gestionar de forma controlada el acceso a los tableros publicados en GIMI y herramientas de Google Cloud desde el Sistema de Gestión de Usuarios (SGU en Aranda).",
     utilidad: "Garantiza accesos gobernados según las funciones de cada cargo (con 2 aprobaciones), activación segura en 48 horas y acompañamiento de la Oficina de Estrategia y Desarrollo.",
     periodicidad: "Bajo demanda · Activación en 48 h tras aprobaciones",
     datos: "Solicitudes en SGU (aranda.positiva.gov.co/SGU/), tableros GIMI o perfiles GCP requeridos y aprobaciones.",
     usuarios: "Todas las Vicepresidencias, Gerencias y colaboradores que requieran acceso (soporte: jesica.nino@positiva.gov.co).",
+    preguntas: "¿Cómo solicito acceso para mí o para mi equipo a los tableros de GIMI o a herramientas de Google Cloud?",
     imagen: "./secciones/jesi/imagenes/solicitud_usuarios_sgu.svg",
-    ficha: "./secciones/jesi/README.md"
+    ficha: "./secciones/jesi/README.md",
+    guia: "./secciones/jesi/brochure_herramientas.html#sgu"
   },
 
   // ================= GESTIÓN ESTRATÉGICA Y MISIONAL (GIMI · ATEL · BSC) =================
