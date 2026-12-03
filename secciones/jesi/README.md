@@ -38,8 +38,8 @@
 |---|---|
 | **1. Producto o servicio** | BigQuery |
 | **2. Descripción** | *En palabras simples: una calculadora gigante, como un Excel sin límites capaz de cruzar millones de registros en segundos.* Consolida **93 conjuntos de datos** y **aproximadamente 2.900 tablas de información organizadas**. |
-| **3. Utilidad** | Integra toda la operación aseguradora en una única fuente de verdad, limpia y gobernada, respaldando los **4 procesos diarios** y **17 modelos mensuales oficiales** (100% de cumplimiento en corte). |
-| **4. Periodicidad** | Diaria (4 procesos automáticos) · Mensual (17 modelos corporativos) |
+| **3. Utilidad** | Integra toda la operación aseguradora en una única fuente de verdad, limpia, gobernada y con controles de protección de datos, sin instalaciones manuales. |
+| **4. Periodicidad** | Tiempo real / Diaria |
 | **5. Qué datos se utilizan** | Seguros, afiliaciones, siniestros ATEL, fraude, cuentas médicas, riesgos, inversiones y experiencia del cliente. |
 | **6. Usuarios / Gerencias que lo utilizan** | Equipos de Analítica y motor base de los tableros ejecutivos para las **6 Vicepresidencias, Oficinas y Sucursales**. |
 | **7. Imagen del tablero** | Guardar en `./imagenes/bigquery_tablero.svg` |
@@ -52,11 +52,11 @@
 | Campo | Detalle gerencial |
 |---|---|
 | **1. Producto o servicio** | Looker Pro y Portal GIMI *(Gestión de Gobierno, Inteligencia y Métricas de Información)* |
-| **2. Descripción** | *En palabras simples: el tablero de control del negocio en tiempo real.* **Looker Pro** es la plataforma corporativa de visualización y **GIMI** (articulado con el programa de Gobierno de Datos) es el portal institucional en *Herramientas Positiva* donde se publican los tableros transversales de la Compañía. |
+| **2. Descripción** | *En palabras simples: el tablero de control del negocio en tiempo real.* **Looker Pro** es la plataforma corporativa de visualización y **GIMI** es el portal institucional en *Herramientas Positiva* donde se publican los tableros transversales de la Compañía. |
 | **3. Utilidad** | Ofrece un único punto de entrada seguro y organizado para consultar **17 tableros corporativos activos** (MUSA, cifras Fasecolda, control corporativo, SCG-Afiliaciones, Cartera RL, Rutas de atención, Call Center Médica y Tutelas), eliminando reportes manuales y enlaces dispersos. |
 | **4. Periodicidad** | Disponible 24/7 · Actualización diaria o según cada tablero |
 | **5. Qué datos se utilizan** | Fuentes oficiales validadas en BigQuery para indicadores corporativos, misionales, comerciales, médicos y de riesgo. |
-| **6. Usuarios / Gerencias que lo utilizan** | **30 licencias Looker Pro** activas y acceso al portal **GIMI** con usuario GCP (solicitado en SGU/Aranda) para las **6 Vicepresidencias, Oficinas, Gerencias Nacionales y 25 Sucursales** (**97% de cobertura institucional**). |
+| **6. Usuarios / Gerencias que lo utilizan** | **30 licencias Looker Pro** activas y acceso al portal **GIMI** por SGU para las **6 Vicepresidencias, Oficinas, Gerencias Nacionales y 25 Sucursales** (**97% de cobertura institucional**). |
 | **7. Imagen del tablero** | `./imagenes/gimi_portal.jpg` |
 
 ![Portal GIMI — Tableros Looker Pro](./imagenes/gimi_portal.jpg)
