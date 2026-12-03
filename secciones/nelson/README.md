@@ -1,5 +1,5 @@
 # Resumen Gerencial — Sección Nelson
-**Audiencia:** Nuevos Vicepresidentes · **Estándar visual:** [`Manual_de_Visualizacion.md`](../../docs/marca/Manual_de_Visualizacion.md)
+**Audiencia:** Nuevos Vicepresidentes · **Estándar visual:** [`Manual_de_Visualizacion.md`](../../docs/marca/Manual_de_Visualizacion.md) · **Guía ejecutiva HTML:** [`resumen_ejecutivo.html`](./resumen_ejecutivo.html)
 
 ---
 
