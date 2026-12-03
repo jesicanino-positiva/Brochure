@@ -94,7 +94,7 @@
 
 ## 6. Solicitud de Usuarios y Accesos (Módulo Unificado SGU)
 
-Guía institucional unificada (`EST_1_4_4_FR05`) para que cualquier usuario nuevo, colaborador o gerencia solicite acceso a **Tableros GIMI**, **tableros internos de gerencia (opción Gemini)** o **Herramientas / Datasets de Google Cloud (GCP)** — [Abrir asistente interactivo unificado](./brochure_herramientas.html#sgu):
+Guía institucional unificada (`EST_1_4_4_FR05`) para que cualquier usuario nuevo, colaborador o gerencia solicite acceso a **Tableros GIMI**, **tableros internos de gerencia (opción Gemini)** o **Herramientas / Datasets de Google Cloud (GCP)** — [Ver resumen en el brochure](./brochure_herramientas.html#sgu):
 
 1. **Ingreso a SGU:** Entrar a la Intranet institucional → *Herramientas Positiva* → **Sistema de Gestión de Usuarios (SGU)** (`https://aranda.positiva.gov.co/SGU/`) → *Nueva Solicitud* (con cédula y clave del equipo).
 2. **Tipo de solicitud:**

@@ -33,13 +33,13 @@
 5. **Vicepresidencia de Operaciones (3 tableros):** `Modelo Predictivo de Cartera RL`, `SIARP - Operador Logístico` y `SCG - Afiliaciones`.
 6. **Vicepresidencia Técnica (2 tableros):** `Rutas de atención` e `Indicadores Call Center médica`.
 7. **Secretaría General (1 tablero):** `Gestión de Tutelas`.
-8. **Opción `Gemini` en SGU:** Habilitada para solicitar acceso a **tableros específicos de una gerencia u oficina** que no aparecen en el listado general de los 12 tableros — [ver paso a paso unificado en el Módulo SGU](../jesi/brochure_herramientas.html#sgu-gemini).
+8. **Opción `Gemini` en SGU:** Habilitada para solicitar acceso a **tableros específicos de una gerencia u oficina** que no aparecen en el listado general de los 12 tableros — [ver cómo solicitar acceso en SGU](../jesi/brochure_herramientas.html#sgu).
 
 ### Preguntas Gerenciales que Responde y Ejemplos Prácticos
 - **¿Cuáles son los 12 tableros corporativos publicados en GIMI para consulta transversal?**  
   *Ejemplo:* Desde el portal GIMI se consultan el **Tablero MUSA** (PyG, Secretarías, Sucursales y Análisis de Primas), las cifras gremiales de **Fasecolda** (mercado y ciudades/ramos), el **Informe Estadístico ATEL**, **SCG - Afiliaciones**, **Rutas de atención** y **Tutelas**.
 - **¿Cómo solicito acceso en el SGU a un tablero general de GIMI o a un tablero propio de mi gerencia?**  
-  *Ejemplo:* El paso a paso completo (catálogo de 12 tableros y opción **Gemini**) está centralizado en el [Módulo Unificado de Solicitud de Usuarios y Accesos (SGU)](../jesi/brochure_herramientas.html#sgu-gemini).
+  *Ejemplo:* El paso a paso completo (catálogo de 12 tableros y opción **Gemini**) se resume en la [guía de Solicitud de Usuarios y Accesos (SGU)](../jesi/brochure_herramientas.html#sgu).
 
 ---
 

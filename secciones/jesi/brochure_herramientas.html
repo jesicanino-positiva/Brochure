@@ -460,7 +460,6 @@
       gap: 14px;
     }
 
-    .imodule--navy { border-top-color: var(--navy); }
     .imodule--full { grid-column: 1 / -1; }
 
     .imodule__head {
@@ -534,18 +533,7 @@
       color: var(--slate-body);
     }
 
-    .sgu-answer {
-      background: var(--navy);
-      color: #FFFFFF;
-      border-radius: 10px;
-      padding: 15px 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-      font-size: 12.5px;
-    }
 
-    .sgu-answer strong { color: var(--orange); }
 
     .gs-bars {
       display: flex;
@@ -630,7 +618,7 @@
   <!-- MÓDULOS INTERACTIVOS EJECUTIVOS PARA VICEPRESIDENTES -->
   <section class="interactive-hub" aria-label="Módulos interactivos del ecosistema de herramientas">
     <!-- Módulo 1: Explorador del Viaje del Dato -->
-    <article class="imodule">
+    <article class="imodule imodule--full">
       <div class="imodule__head">
         <div>
           <span class="kicker">Módulo interactivo 1</span>
@@ -648,28 +636,11 @@
       <div class="explorer-box" id="journeyBox"></div>
     </article>
 
-    <!-- Módulo 2: Asistente Unificado SGU y Acceso a Usuarios Nuevos -->
-    <article class="imodule imodule--navy" id="sgu">
-      <div class="imodule__head">
-        <div>
-          <span class="kicker">Módulo interactivo 2 · Guía Unificada de Acceso · EST_1_4_4_FR05</span>
-          <h3>¿Cómo solicitar acceso para usuarios nuevos en SGU?</h3>
-        </div>
-      </div>
-      <div class="tab-row" id="sguTabs">
-        <button class="itab itab--navy is-active" data-sgu="gimi">Tableros GIMI (12)</button>
-        <button class="itab itab--navy" data-sgu="gemini">Tablero propio (Gemini)</button>
-        <button class="itab itab--navy" data-sgu="gcp">GCP y BigQuery</button>
-        <button class="itab itab--navy" data-sgu="skills">Formar mi equipo</button>
-      </div>
-      <div class="sgu-answer" id="sguBox"></div>
-    </article>
-
-    <!-- Módulo 3: Visor 1.ª Convocatoria Google Skills -->
+    <!-- Módulo 2: Visor 1.ª Convocatoria Google Skills -->
     <article class="imodule imodule--full">
       <div class="imodule__head">
         <div>
-          <span class="kicker">Módulo interactivo 3 · 1.ª Convocatoria Oficial</span>
+          <span class="kicker">Módulo interactivo 2 · 1.ª Convocatoria Oficial</span>
           <h3>Resultados Google Skills: 200 postulaciones · 153 colaboradores · 48 áreas</h3>
         </div>
         <div class="tab-row" id="gsTabs">
@@ -752,13 +723,12 @@
           <h3>Cobertura nacional real (98%)</h3>
           <p>Presidencia, 5 Oficinas, Secretaría General, <strong>6 Vicepresidencias</strong>, 20 Gerencias Nacionales y <strong>100% de las 25 Sucursales</strong> del país.</p>
         </div>
-        <div class="win" id="sgu-resumen">
+        <div class="win" id="sgu">
           <h3>¿Cómo solicitar acceso para su equipo?</h3>
           <p>
             1. Ingrese por Intranet → <em>Herramientas Positiva</em> → <strong>SGU</strong> (<code>aranda.positiva.gov.co/SGU/</code>).<br />
             2. Seleccione <strong>Tableros GIMI</strong> (catálogo de 12 o opción <em>Gemini</em> para tableros de gerencia) o <strong>Herramientas GCP</strong> según el perfil del cargo.<br />
             3. Tras las <strong>2 aprobaciones</strong>, active su usuario por correo (vigencia <strong>48 h</strong>) y configure su perfil en Chrome.
-            <a href="#sgu" style="color:#FF9500;font-weight:700;text-decoration:underline;margin-left:6px;">Abrir asistente SGU ↑</a>
           </p>
         </div>
       </div>
@@ -872,7 +842,7 @@
         <ul class="uses">
           <li>Hoy respalda <strong>12 tableros corporativos activos</strong> publicados en el portal institucional <strong>GIMI</strong> (2 Fasecolda, Control Corporativo, MUSA, Informe Estadístico ATEL, ChatBot, Cartera RL, SIARP - Operador Logístico, SCG - Afiliaciones, Rutas de atención, Call Center médica y Tutelas) más la opción <em>Gemini</em> para tableros propios de gerencias.</li>
           <li>Cuenta con <strong>30 licencias Looker Pro</strong> activas en gerencias estratégicas, misionales y comerciales (98% de cobertura en 6 Vicepresidencias y 25 Sucursales).</li>
-          <li><strong>¿Cómo se solicita acceso?</strong> A través del módulo unificado <a href="#sgu" style="color:var(--orange);font-weight:700;">Solicitud de Usuarios y Accesos (SGU / Aranda) ↑</a> · <a href="../nidia/guia_ejecutiva_bsc_atel.html#sec-gimi" style="color:var(--navy);font-weight:700;">Ver catálogo detallado de los 12 tableros →</a></li>
+          <li><strong>¿Cómo se solicita acceso?</strong> A través de la <a href="#sgu" style="color:var(--orange);font-weight:700;">Solicitud de Usuarios y Accesos (SGU / Aranda) ↑</a> · <a href="../nidia/guia_ejecutiva_bsc_atel.html#sec-gimi" style="color:var(--navy);font-weight:700;">Ver catálogo detallado de los 12 tableros →</a></li>
         </ul>
         <div class="meta-pills">
           <span class="meta-pill">Periodicidad: Diaria / Según modelo</span>
@@ -1008,46 +978,7 @@
     });
     renderJourney("cloud-storage");
 
-    // Módulo 2: Asistente Unificado SGU y Acceso a Usuarios Nuevos (EST_1_4_4_FR05)
-    const sguData = {
-      gimi: `
-        <div><strong>Ruta en SGU:</strong> Intranet → Herramientas Positiva → SGU (<code>aranda.positiva.gov.co/SGU/</code>) → <em>Nueva Solicitud</em> → <strong>Tableros GIMI</strong> (cédula y clave de equipo).</div>
-        <div><strong>Catálogo oficial (12 tableros):</strong> Seleccione únicamente los tableros con injerencia de su cargo (2 Fasecolda, Control Corporativo, MUSA, Informe Estadístico ATEL, ChatBot, Cartera RL, SIARP - Operador Logístico, SCG - Afiliaciones, Rutas de atención, Call Center médica y Tutelas).</div>
-        <div><strong>Activación:</strong> Con <strong>2 aprobaciones</strong> llega correo de activación (vigencia <strong>48 horas</strong>). Cree su perfil corporativo en Chrome e ingrese por <strong>GIMI</strong>.</div>
-        <div><strong>Soporte y red:</strong> Oficina de Estrategia y Desarrollo · <strong>jesica.nino@positiva.gov.co</strong>. Bloqueos de enlace o descargas de soportes desde Cloud Storage (<em>Forcepoint</em>) se reportan por <strong>Mesa de Servicio Aranda</strong>.</div>
-      `,
-      gemini: `
-        <div><strong>¿Cuándo usar la opción “Gemini”?</strong> Según el instructivo <code>EST_1_4_4_FR05</code>, úsela cuando requiera acceso a un <strong>tablero interno de una oficina o gerencia</strong> que no aparece en el listado general de los 12 tableros de GIMI.</div>
-        <div><strong>Ruta en SGU:</strong> Intranet → Herramientas Positiva → SGU (<code>aranda.positiva.gov.co/SGU/</code>) → <em>Nueva Solicitud</em> → <strong>Tableros GIMI</strong> → opción <strong>Gemini</strong>.</div>
-        <div><strong>Datos obligatorios en la descripción:</strong> Indicar <strong>nombre exacto del tablero</strong>, <strong>gerencia u oficina dueña</strong> y <strong>enlace de acceso</strong>.</div>
-        <div><strong>Activación y soporte:</strong> Requiere <strong>2 aprobaciones</strong> y activación por correo en <strong>48 horas</strong> · Soporte: <strong>jesica.nino@positiva.gov.co</strong>.</div>
-      `,
-      gcp: `
-        <div><strong>Ruta en SGU:</strong> Intranet → Herramientas Positiva → SGU (<code>aranda.positiva.gov.co/SGU/</code>) → <em>Nueva Solicitud</em> → <strong>Herramientas Google Cloud (GCP)</strong> con cuenta corporativa (<code>@positiva.gov.co</code> / <code>positiva.gov.co</code>).</div>
-        <div><strong>Perfiles gobernados por rol:</strong> Analista de inteligencia de datos, Creador de trabajos de BigQuery, Gobierno de datos, Supervisor de BigQuery, Ingeniero senior, Arquitecto de datos o <strong>acceso de solo lectura a datasets certificados en BigQuery</strong> (indicar proyecto y dominio de información requerido).</div>
-        <div><strong>Ingreso:</strong> Tras las <strong>2 aprobaciones</strong> y activación en <strong>48 h</strong>, ingresar por <code>console.cloud.google.com</code> en la organización <strong>positiva.gov.co</strong>.</div>
-        <div><strong>Soporte:</strong> <strong>jesica.nino@positiva.gov.co</strong> (soporte técnico, bloqueos de enlace o permisos de red se gestionan por <strong>Mesa de Servicio Aranda</strong>).</div>
-      `,
-      skills: `
-        <div><strong>Cómo participar:</strong> Postulación en las convocatorias oficiales de la OEYD + firma de <strong>acta de compromiso</strong>.</div>
-        <div><strong>Rutas activas:</strong> <em>Introduction to Looker</em> (6–8 h), <em>Cloud Digital Leader</em> (15–20 h) y <em>Data Analyst</em> (40–50 h).</div>
-        <div><strong>Acompañamiento:</strong> Seguimiento semanal y espacio abierto de dudas todos los <strong>martes de 2:00 a 4:00 p. m.</strong></div>
-        <div><strong>Reconocimiento:</strong> Insignia digital oficial de <strong>Google Skills</strong> al completar en plazo.</div>
-      `
-    };
-
-    const sguBox = document.getElementById("sguBox");
-    function renderSgu(key) { sguBox.innerHTML = sguData[key]; }
-    document.querySelectorAll("#sguTabs .itab").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll("#sguTabs .itab").forEach((b) => b.classList.remove("is-active"));
-        btn.classList.add("is-active");
-        renderSgu(btn.dataset.sgu);
-      });
-    });
-    renderSgu("gimi");
-
-    // Módulo 3: Visor 1.ª Convocatoria Google Skills
+    // Módulo 2: Visor 1.ª Convocatoria Google Skills
     const gsCourses = [
       { name: "Introduction to Looker", detail: "Nivel Básico · 6–8 h · 1 mes", count: 115, level: "basico", cls: "" },
       { name: "Data Analyst", detail: "Nivel Intermedio · 40–50 h · 1,5 meses", count: 48, level: "intermedio", cls: "gs-fill--navy" },
@@ -1078,17 +1009,15 @@
     });
     renderGs("all");
 
-    // Si llega con un ancla (#bigquery, #sgu, #sgu-gemini, #sgu-gcp, #sgu-skills), selecciona automáticamente la pestaña correspondiente
+    // Si llega con un ancla (#bigquery, #looker-gimi...), selecciona la pestaña correspondiente;
+    // las anclas #sgu, #sgu-gemini, #sgu-gcp llevan al recuadro de solicitud de acceso
     const hashKey = window.location.hash.replace("#", "");
     if (journeyData[hashKey]) {
       const targetBtn = document.querySelector(`#journeyTabs .itab[data-step="${hashKey}"]`);
       if (targetBtn) targetBtn.click();
-    } else if (hashKey === "sgu" || hashKey.startsWith("sgu-")) {
-      const subTab = hashKey === "sgu" ? "gimi" : hashKey.replace("sgu-", "");
-      const sguBtn = document.querySelector(`#sguTabs .itab[data-sgu="${subTab}"]`) || document.querySelector('#sguTabs .itab[data-sgu="gimi"]');
-      if (sguBtn) sguBtn.click();
-      const sguModule = document.getElementById("sgu");
-      if (sguModule) sguModule.scrollIntoView({ behavior: "smooth", block: "start" });
+    } else if (hashKey.startsWith("sgu")) {
+      const sguBox = document.getElementById("sgu");
+      if (sguBox) sguBox.scrollIntoView({ behavior: "smooth", block: "center" });
     }
   </script>
 </body>
