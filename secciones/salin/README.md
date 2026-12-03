@@ -33,15 +33,15 @@
 
 ---
 
-## 3. Agentes
+## 3. Agentes Clínicos de IA — Triage de Siniestros
 | Campo | Detalle gerencial |
 |---|---|
-| **1. Producto o servicio** | Agentes |
-| **2. Descripción** | *(Describir qué es y qué información o capacidades ofrece en 2–3 líneas ejecutivas)* |
-| **3. Utilidad** | *(Cómo agiliza la operación o la toma de decisiones)* |
-| **4. Periodicidad** | *(Tiempo real / Bajo demanda / Diaria)* |
-| **5. Qué datos se utilizan** | *(Principales fuentes, bases de conocimiento o tablas)* |
-| **6. Usuarios / Gerencias que lo utilizan** | *(Vicepresidencias, gerencias o equipos usuarios)* |
-| **7. Imagen del tablero** | Guardar en `./imagenes/agentes_tablero.png` |
+| **1. Producto o servicio** | Triage de siniestros con agentes clínicos de IA (`POSORA`, `GALENO` y `RAMAZAI`) — [Abrir guía interactiva para directivos](./agentes-triage.html) |
+| **2. Descripción** | Tres agentes clínicos basados en IA (Gemini en GCP) que apoyan la calificación inicial de accidentes de trabajo: **POSORA** sugiere el origen (profesional o común), **GALENO** propone el diagnóstico CIE-10 principal/secundarios y causa externa en doble pasada (ciega y auditora frente a IPS), y **RAMAZAI** estima la pérdida de capacidad laboral (PCL) clasificando el caso en 5 estados (*Calificada, Sin secuela, Prematura, Insuficiente, No aplica*). |
+| **3. Utilidad** | Libera tiempo de lectura de expedientes para enfocar el criterio médico en el análisis clínico, prioriza los casos ambiguos o con evidencia incompleta, estandariza las calificaciones reduciendo variabilidad y reprocesos, revela brechas de calidad en el FURAT y asegura trazabilidad completa ante entes de control (Ministerio del Trabajo y Supersalud) manteniendo **validación médica humana en el 100 % de los casos**. |
+| **4. Periodicidad** | **Continua por siniestro / Bajo demanda** — Actualmente las sugerencias se entregan por correo electrónico al equipo médico y próximamente se consultarán directamente dentro de **ISARL**. |
+| **5. Qué datos se utilizan** | Información de accidentes laborales extraída de **ISARL** y dispuesta en tablas de solo lectura en **GCP** (con datos personales seudonimizados/enmascarados): relato y variables del **FURAT**, **relaciones laborales**, procedimientos en salud (**CUPS**), **incapacidades** (días sin duplicar solapes) y **rehabilitación**. |
+| **6. Usuarios / Gerencias que lo utilizan** | **Equipo de Medicina Laboral / Gerencia Médica**, Vicepresidencias misionales y áreas de control/auditoría ARL. **Positiva** valida, aprueba y es dueña de la decisión final; **Wimbu SAS** actúa como aliado técnico en GCP (Contrato `0927-2026`). |
+| **7. Imagen del tablero** | Vista esquemática en `./imagenes/agentes_tablero.svg` (o captura `./imagenes/agentes_tablero.png`) y guía interactiva en [`./agentes-triage.html`](./agentes-triage.html) |
 
-![Tablero Agentes](./imagenes/agentes_tablero.png)
+![Triage de Siniestros con Agentes Clínicos de IA](./imagenes/agentes_tablero.svg)

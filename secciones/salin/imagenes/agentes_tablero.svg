@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Montserrat, Arial, sans-serif">
+  <!-- Fondo general -->
+  <rect width="1280" height="720" fill="#EDEFF2"/>
+
+  <!-- Encabezado Institucional -->
+  <rect x="0" y="0" width="1280" height="68" fill="#003145"/>
+  <rect x="0" y="68" width="1280" height="4" fill="#FF7500"/>
+  <rect x="28" y="16" width="96" height="36" rx="6" fill="#FF7500"/>
+  <text x="76" y="40" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle">POSITIVA</text>
+  <text x="142" y="36" fill="#FFFFFF" font-size="20" font-weight="700">Triage de Siniestros · Agentes Clínicos de IA (Medicina Laboral)</text>
+  <text x="142" y="54" fill="#B3C0C9" font-size="12" font-weight="600">POSORA (Origen) · GALENO (Diagnóstico CIE-10) · RAMAZAI (PCL) · 100 % Validación Médica</text>
+  <rect x="1038" y="18" width="214" height="32" rx="16" fill="#FF7500"/>
+  <text x="1145" y="38" fill="#FFFFFF" font-size="11" font-weight="700" text-anchor="middle">100 % Decisión Humana</text>
+
+  <!-- Flujo Superior de 5 Etapas -->
+  <g transform="translate(28, 92)">
+    <!-- Paso 1 -->
+    <rect x="0" y="0" width="228" height="92" rx="10" fill="#FFFFFF" stroke="#E1E5EA"/>
+    <rect x="0" y="0" width="228" height="4" rx="2" fill="#003145"/>
+    <circle cx="26" cy="28" r="13" fill="#003145"/>
+    <text x="26" y="33" fill="#FFFFFF" font-size="12" font-weight="800" text-anchor="middle">1</text>
+    <text x="48" y="32" fill="#003145" font-size="13" font-weight="700">Extracción ISARL</text>
+    <text x="16" y="56" fill="#496271" font-size="11" font-weight="600">FURAT, RL, CUPS,</text>
+    <text x="16" y="72" fill="#496271" font-size="11" font-weight="600">incapacidades y rehab.</text>
+
+    <text x="239" y="52" fill="#FF7500" font-size="20" font-weight="800" text-anchor="middle">→</text>
+
+    <!-- Paso 2 -->
+    <rect x="250" y="0" width="228" height="92" rx="10" fill="#FFFFFF" stroke="#E1E5EA"/>
+    <rect x="250" y="0" width="228" height="4" rx="2" fill="#003145"/>
+    <circle cx="276" cy="28" r="13" fill="#003145"/>
+    <text x="276" y="33" fill="#FFFFFF" font-size="12" font-weight="800" text-anchor="middle">2</text>
+    <text x="298" y="32" fill="#003145" font-size="13" font-weight="700">Tablas GCP Seguras</text>
+    <text x="266" y="56" fill="#496271" font-size="11" font-weight="600">Solo lectura y datos</text>
+    <text x="266" y="72" fill="#496271" font-size="11" font-weight="600">personales seudonimizados</text>
+
+    <text x="489" y="52" fill="#FF7500" font-size="20" font-weight="800" text-anchor="middle">→</text>
+
+    <!-- Paso 3 -->
+    <rect x="500" y="0" width="228" height="92" rx="10" fill="#FFFFFF" stroke="#E1E5EA"/>
+    <rect x="500" y="0" width="228" height="4" rx="2" fill="#FF7500"/>
+    <circle cx="526" cy="28" r="13" fill="#FF7500"/>
+    <text x="526" y="33" fill="#FFFFFF" font-size="12" font-weight="800" text-anchor="middle">3</text>
+    <text x="548" y="32" fill="#003145" font-size="13" font-weight="700">Análisis 3 Agentes IA</text>
+    <text x="516" y="56" fill="#496271" font-size="11" font-weight="600">Reglas de negocio, nivel</text>
+    <text x="516" y="72" fill="#496271" font-size="11" font-weight="600">de confianza y evidencia</text>
+
+    <text x="739" y="52" fill="#FF7500" font-size="20" font-weight="800" text-anchor="middle">→</text>
+
+    <!-- Paso 4 -->
+    <rect x="750" y="0" width="228" height="92" rx="10" fill="#FFFFFF" stroke="#E1E5EA"/>
+    <rect x="750" y="0" width="228" height="4" rx="2" fill="#003145"/>
+    <circle cx="776" cy="28" r="13" fill="#003145"/>
+    <text x="776" y="33" fill="#FFFFFF" font-size="12" font-weight="800" text-anchor="middle">4</text>
+    <text x="798" y="32" fill="#003145" font-size="13" font-weight="700">Entrega de Triage</text>
+    <text x="766" y="56" fill="#496271" font-size="11" font-weight="600">Hoy: Correo electrónico</text>
+    <text x="766" y="72" fill="#496271" font-size="11" font-weight="600">Próximo: Integrado ISARL</text>
+
+    <text x="989" y="52" fill="#FF7500" font-size="20" font-weight="800" text-anchor="middle">→</text>
+
+    <!-- Paso 5 -->
+    <rect x="1000" y="0" width="224" height="92" rx="10" fill="#FFF3E8" stroke="#FF7500" stroke-width="1.5"/>
+    <rect x="1000" y="0" width="224" height="4" rx="2" fill="#FF7500"/>
+    <circle cx="1026" cy="28" r="13" fill="#FF7500"/>
+    <text x="1026" y="33" fill="#FFFFFF" font-size="12" font-weight="800" text-anchor="middle">5</text>
+    <text x="1048" y="32" fill="#003145" font-size="13" font-weight="800">El Médico Decide</text>
+    <text x="1016" y="56" fill="#1B3B51" font-size="11" font-weight="600">Confirma, corrige o</text>
+    <text x="1016" y="72" fill="#1B3B51" font-size="11" font-weight="600">descarta (100 % casos)</text>
+  </g>
+
+  <!-- 3 Tarjetas Centrales de los Agentes Clínicos -->
+  <!-- Agente 1: POSORA -->
+  <g transform="translate(28, 204)">
+    <rect x="0" y="0" width="392" height="366" rx="12" fill="#FFFFFF" stroke="#E1E5EA"/>
+    <rect x="0" y="0" width="392" height="6" rx="3" fill="#FF7500"/>
+    <rect x="22" y="22" width="90" height="24" rx="12" fill="#FFF3E8"/>
+    <text x="67" y="38" fill="#FF7500" font-size="11" font-weight="800" text-anchor="middle">1 · POSORA</text>
+    <rect x="236" y="22" width="134" height="24" rx="12" fill="#003145"/>
+    <text x="303" y="38" fill="#FFFFFF" font-size="10" font-weight="700" text-anchor="middle">V2 · En evaluación</text>
+
+    <text x="22" y="72" fill="#003145" font-size="18" font-weight="800">Calificación de Origen</text>
+    <text x="22" y="92" fill="#627887" font-size="12" font-weight="600">¿El accidente es profesional o común?</text>
+
+    <rect x="22" y="108" width="348" height="106" rx="8" fill="#EDEFF2"/>
+    <text x="36" y="128" fill="#003145" font-size="11" font-weight="800">QUÉ ANALIZA</text>
+    <text x="36" y="148" fill="#1B3B51" font-size="11" font-weight="600">• Relato FURAT y relaciones laborales</text>
+    <text x="36" y="166" fill="#1B3B51" font-size="11" font-weight="600">• Jornada, lugar, sitio, cargo y labor habitual</text>
+    <text x="36" y="184" fill="#1B3B51" font-size="11" font-weight="600">• Mecanismo y agente vs. lesión y parte afectada</text>
+    <text x="36" y="202" fill="#496271" font-size="10" font-weight="700">* Excluye mortalidad para evitar sesgo de origen</text>
+
+    <rect x="22" y="226" width="348" height="122" rx="8" fill="#FFF3E8"/>
+    <text x="36" y="246" fill="#FF7500" font-size="11" font-weight="800">QUÉ ENTREGA AL MÉDICO</text>
+    <text x="36" y="266" fill="#1B3B51" font-size="11" font-weight="700">• Origen sugerido: Profesional / Común</text>
+    <text x="36" y="284" fill="#1B3B51" font-size="11" font-weight="600">• Nivel de confianza de la evidencia</text>
+    <text x="36" y="302" fill="#1B3B51" font-size="11" font-weight="600">• Justificación argumentada del caso</text>
+    <text x="36" y="320" fill="#1B3B51" font-size="11" font-weight="600">• Bandera de revisión detallada (extemporáneo,</text>
+    <text x="36" y="336" fill="#1B3B51" font-size="11" font-weight="600">  contradicciones o terceros)</text>
+  </g>
+
+  <!-- Agente 2: GALENO -->
+  <g transform="translate(444, 204)">
+    <rect x="0" y="0" width="392" height="366" rx="12" fill="#FFFFFF" stroke="#E1E5EA"/>
+    <rect x="0" y="0" width="392" height="6" rx="3" fill="#003145"/>
+    <rect x="22" y="22" width="90" height="24" rx="12" fill="#EDEFF2"/>
+    <text x="67" y="38" fill="#003145" font-size="11" font-weight="800" text-anchor="middle">2 · GALENO</text>
+    <rect x="236" y="22" width="134" height="24" rx="12" fill="#003145"/>
+    <text x="303" y="38" fill="#FFFFFF" font-size="10" font-weight="700" text-anchor="middle">V2 · Validación médica</text>
+
+    <text x="22" y="72" fill="#003145" font-size="18" font-weight="800">Calificación Diagnóstica</text>
+    <text x="22" y="92" fill="#627887" font-size="12" font-weight="600">¿Cuál es el código CIE-10 sustentado?</text>
+
+    <rect x="22" y="108" width="348" height="106" rx="8" fill="#EDEFF2"/>
+    <text x="36" y="128" fill="#003145" font-size="11" font-weight="800">CÓMO TRABAJA (DOBLE PASADA)</text>
+    <text x="36" y="148" fill="#1B3B51" font-size="11" font-weight="600">• Analiza relato FURAT, CUPS e incapacidades</text>
+    <text x="36" y="166" fill="#1B3B51" font-size="11" font-weight="700">• Pasada A (Ciega): propone CIE-10 sin ver IPS</text>
+    <text x="36" y="184" fill="#1B3B51" font-size="11" font-weight="700">• Pasada B (Auditor): compara vs. aprobado IPS</text>
+    <text x="36" y="202" fill="#496271" font-size="10" font-weight="700">* Ordena en revisión prioritaria, estándar o abreviada</text>
+
+    <rect x="22" y="226" width="348" height="122" rx="8" fill="#FFF3E8"/>
+    <text x="36" y="246" fill="#FF7500" font-size="11" font-weight="800">QUÉ ENTREGA AL MÉDICO</text>
+    <text x="36" y="266" fill="#1B3B51" font-size="11" font-weight="700">• CIE-10 principal, secundarios y causa externa</text>
+    <text x="36" y="284" fill="#1B3B51" font-size="11" font-weight="600">• Dictamen vs. IPS: concordante, discrepancia</text>
+    <text x="36" y="302" fill="#1B3B51" font-size="11" font-weight="600">  mayor/menor, ampliado o reducido</text>
+    <text x="36" y="320" fill="#1B3B51" font-size="11" font-weight="600">• Justificación clínica y nivel de confianza</text>
+  </g>
+
+  <!-- Agente 3: RAMAZAI -->
+  <g transform="translate(860, 204)">
+    <rect x="0" y="0" width="392" height="366" rx="12" fill="#FFFFFF" stroke="#E1E5EA"/>
+    <rect x="0" y="0" width="392" height="6" rx="3" fill="#FF7500"/>
+    <rect x="22" y="22" width="96" height="24" rx="12" fill="#FFF3E8"/>
+    <text x="70" y="38" fill="#FF7500" font-size="11" font-weight="800" text-anchor="middle">3 · RAMAZAI</text>
+    <rect x="228" y="22" width="142" height="24" rx="12" fill="#224459"/>
+    <text x="299" y="38" fill="#FFFFFF" font-size="10" font-weight="700" text-anchor="middle">Corrida en sombra</text>
+
+    <text x="22" y="72" fill="#003145" font-size="18" font-weight="800">Calificación de PCL</text>
+    <text x="22" y="92" fill="#627887" font-size="12" font-weight="600">¿Hay pérdida de capacidad laboral y cuánta?</text>
+
+    <rect x="22" y="108" width="348" height="106" rx="8" fill="#EDEFF2"/>
+    <text x="36" y="128" fill="#003145" font-size="11" font-weight="800">QUÉ ANALIZA</text>
+    <text x="36" y="148" fill="#1B3B51" font-size="11" font-weight="600">• Afectación funcional (FURAT, CUPS, rehab.)</text>
+    <text x="36" y="166" fill="#1B3B51" font-size="11" font-weight="600">• Días de incapacidad sin duplicar solapes</text>
+    <text x="36" y="184" fill="#1B3B51" font-size="11" font-weight="600">• Edad al momento del accidente</text>
+    <text x="36" y="202" fill="#496271" font-size="10" font-weight="700">* Falta de datos nunca se asume como PCL = 0 %</text>
+
+    <rect x="22" y="226" width="348" height="122" rx="8" fill="#FFF3E8"/>
+    <text x="36" y="246" fill="#FF7500" font-size="11" font-weight="800">5 ESTADOS QUE ENTREGA</text>
+    <text x="36" y="266" fill="#1B3B51" font-size="11" font-weight="700">1. Calificada (hay pérdida) · 2. Sin secuela (0 %)</text>
+    <text x="36" y="284" fill="#1B3B51" font-size="11" font-weight="700">3. Prematura · 4. Insuficiente · 5. No aplica</text>
+    <text x="36" y="306" fill="#496271" font-size="11" font-weight="600">Separa casos sin pérdida de casos sin datos</text>
+    <text x="36" y="324" fill="#496271" font-size="11" font-weight="600">para proteger la trazabilidad médica y legal.</text>
+  </g>
+
+  <!-- Franja Inferior: Marco Legal, Gobernanza y Trazabilidad -->
+  <rect x="28" y="590" width="1224" height="102" rx="12" fill="#003145"/>
+  <rect x="28" y="590" width="8" height="102" rx="4" fill="#FF7500"/>
+  <text x="54" y="620" fill="#FF7500" font-size="13" font-weight="800">GOBERNANZA, LÍMITES Y MARCO NORMATIVO (CONTRATO 0927-2026)</text>
+  <text x="54" y="644" fill="#FFFFFF" font-size="12" font-weight="600">• Límite Ético, Técnico y Legal: Decretos 1507/2014 y 1352/2013, Ley 1562/2012 y Ley 1949/2019 exigen profesional cualificado responsable.</text>
+  <text x="54" y="666" fill="#B3C0C9" font-size="12" font-weight="600">• Trazabilidad completa ante entes de control: cada ejecución conserva justificación, versión del agente, fecha, ID y decisión médica final.</text>
+</svg>

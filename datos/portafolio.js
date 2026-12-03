@@ -35,14 +35,15 @@ window.PORTAFOLIO_POSITIVA = [
     id: "agentes",
     grupo: "salin",
     responsable: "Salin",
-    producto: "Agentes",
-    descripcion: "Soluciones basadas en agentes inteligentes para automatización, consulta y soporte analítico.",
-    utilidad: "Agiliza tiempos de respuesta y libera capacidad operativa en procesos repetitivos.",
-    periodicidad: "Tiempo real / Bajo demanda",
-    datos: "Por completar — Bases de conocimiento autorizadas y repositorios corporativos.",
-    usuarios: "Por completar — Equipos operativos, analíticos y gerencias habilitadas.",
-    imagen: "./secciones/salin/imagenes/agentes_tablero.png",
-    ficha: "./secciones/salin/README.md"
+    producto: "Agentes Clínicos de IA — Triage de Siniestros",
+    descripcion: "Sistema de tres agentes clínicos basados en IA sobre GCP (POSORA para calificación de origen, GALENO para calificación diagnóstica CIE-10 en doble pasada y RAMAZAI para pérdida de capacidad laboral PCL) que leen cada accidente de trabajo, proponen una calificación inicial justificada y alertan qué casos requieren revisión médica prioritaria.",
+    utilidad: "Amplía la capacidad del equipo médico, prioriza la carga en casos ambiguos o incompletos, estandariza criterios reduciendo reprocesos, visibiliza brechas de calidad del dato en el FURAT y garantiza trazabilidad ante entes de control con validación humana obligatoria en el 100 % de los casos (Decretos 1507/2014 y 1352/2013).",
+    periodicidad: "Continua por evento / Bajo demanda (entrega actual por correo electrónico; próxima integración directa en ISARL)",
+    datos: "Extracción de ISARL alojada en tablas de solo lectura en GCP con datos seudonimizados: relato y datos del FURAT, relaciones laborales, procedimientos realizados (CUPS), incapacidades (sin solapes) y rehabilitación.",
+    usuarios: "Gerencia Médica / Equipo de Medicina Laboral, Vicepresidencias misionales, Operaciones ARL y Auditoría / Control (Positiva dueña de la decisión; aliado técnico Wimbu SAS — Contrato 0927-2026).",
+    imagen: "./secciones/salin/imagenes/agentes_tablero.svg",
+    ficha: "./secciones/salin/README.md",
+    guia: "./secciones/salin/agentes-triage.html"
   },
 
   // ================= CATA =================
