@@ -559,12 +559,21 @@
 
         const badgeClass = item.prioritario ? 'positiva-badge--orange' : 'positiva-badge--navy';
         const badgeText = item.prioritario ? item.responsable + ' · Prioritario' : item.responsable;
+        const guiaBtn = item.guia
+          ? `<a class="btn btn--primary" href="${item.guia}" style="padding:5px 12px;font-size:0.75rem;">Ver guía interactiva →</a>`
+          : '';
+        const footerLink = item.guia
+          ? `<span style="display:flex;gap:12px;"><a href="${item.guia}" style="color:var(--positiva-orange);">Abrir guía directiva →</a><a href="${item.ficha}">Ficha MD</a></span>`
+          : `<a href="${item.ficha}">Editar ficha →</a>`;
 
         card.innerHTML = `
           <div class="exec-card__body">
             <div class="exec-card__head">
               <h3 class="exec-card__title">1. ${item.producto}</h3>
-              <span class="positiva-badge ${badgeClass}">${badgeText}</span>
+              <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                ${guiaBtn}
+                <span class="positiva-badge ${badgeClass}">${badgeText}</span>
+              </div>
             </div>
             <div class="exec-meta-grid">
               <div class="field field--full">
@@ -600,7 +609,7 @@
             </div>
             <div class="exec-card__caption">
               <span>7. Imagen del tablero</span>
-              <a href="${item.ficha}">Editar ficha →</a>
+              ${footerLink}
             </div>
           </div>
         `;

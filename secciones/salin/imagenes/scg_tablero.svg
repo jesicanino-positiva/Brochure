@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Montserrat, Arial, sans-serif">
+  <!-- Fondo general -->
+  <rect width="1280" height="720" fill="#EDEFF2"/>
+
+  <!-- Barra superior del tablero -->
+  <rect x="0" y="0" width="1280" height="68" fill="#003145"/>
+  <rect x="0" y="68" width="1280" height="4" fill="#FF7500"/>
+  <rect x="28" y="16" width="96" height="36" rx="6" fill="#FF7500"/>
+  <text x="76" y="40" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle">POSITIVA</text>
+  <text x="142" y="36" fill="#FFFFFF" font-size="20" font-weight="700">SCG Población · Empleadores, Relaciones Laborales y Recaudo</text>
+  <text x="142" y="54" fill="#B3C0C9" font-size="12" font-weight="600">Sistema de Control Gerencial (SCG) · Corte mensual oficial (5.º día hábil)</text>
+
+  <!-- Pestañas de las 3 vistas -->
+  <rect x="820" y="18" width="145" height="32" rx="16" fill="#FF7500"/>
+  <text x="892" y="38" fill="#FFFFFF" font-size="11" font-weight="700" text-anchor="middle">1 · Empleadores</text>
+  <rect x="973" y="18" width="145" height="32" rx="16" fill="#224459"/>
+  <text x="1045" y="38" fill="#E1E5EA" font-size="11" font-weight="600" text-anchor="middle">2 · Rel. Laborales</text>
+  <rect x="1126" y="18" width="130" height="32" rx="16" fill="#224459"/>
+  <text x="1191" y="38" fill="#E1E5EA" font-size="11" font-weight="600" text-anchor="middle">3 · Indep. Volunt.</text>
+
+  <!-- Franja de KPIs superiores (3 bloques principales) -->
+  <!-- KPI 1: Empleadores -->
+  <rect x="28" y="92" width="320" height="128" rx="10" fill="#FFFFFF" stroke="#E1E5EA"/>
+  <rect x="28" y="92" width="320" height="5" rx="2" fill="#FF7500"/>
+  <text x="48" y="122" fill="#627887" font-size="12" font-weight="700">EMPLEADORES AFILIADOS ACTIVOS</text>
+  <text x="48" y="166" fill="#003145" font-size="34" font-weight="800">Base Empresarial</text>
+  <text x="48" y="196" fill="#496271" font-size="12" font-weight="600">Activas · Desafiliadas · Nuevas · Trasladadas · Secretarías</text>
+
+  <!-- KPI 2: Total Trabajadores (Ecuación) -->
+  <rect x="366" y="92" width="420" height="128" rx="10" fill="#FFFFFF" stroke="#E1E5EA"/>
+  <rect x="366" y="92" width="420" height="5" rx="2" fill="#003145"/>
+  <text x="386" y="122" fill="#627887" font-size="12" font-weight="700">TRABAJADORES (PÓLIZAS ACTIVAS EN RL)</text>
+  <text x="386" y="162" fill="#003145" font-size="24" font-weight="800">Dep. + Indep. Oblig. + Volunt.</text>
+  <rect x="386" y="178" width="112" height="26" rx="5" fill="#EDEFF2"/>
+  <text x="442" y="195" fill="#003145" font-size="11" font-weight="700" text-anchor="middle">Dependientes</text>
+  <rect x="508" y="178" width="124" height="26" rx="5" fill="#EDEFF2"/>
+  <text x="570" y="195" fill="#003145" font-size="11" font-weight="700" text-anchor="middle">Dec. 723 Oblig.</text>
+  <rect x="642" y="178" width="124" height="26" rx="5" fill="#FFF3E8"/>
+  <text x="704" y="195" fill="#FF7500" font-size="11" font-weight="700" text-anchor="middle">Dec. 1563 Volunt.</text>
+
+  <!-- KPI 3: Recaudo -->
+  <rect x="804" y="92" width="256" height="128" rx="10" fill="#FFFFFF" stroke="#E1E5EA"/>
+  <rect x="804" y="92" width="256" height="5" rx="2" fill="#FF7500"/>
+  <text x="824" y="122" fill="#627887" font-size="12" font-weight="700">RECAUDO EMPLEADORES</text>
+  <text x="824" y="164" fill="#FF7500" font-size="28" font-weight="800">Prom. 12 Meses</text>
+  <text x="824" y="196" fill="#496271" font-size="12" font-weight="600">Último recaudo (rezago 2M) y media 12M</text>
+
+  <!-- Gráfica 1: Top 10 Ciudades / Sucursales -->
+  <rect x="28" y="238" width="330" height="454" rx="10" fill="#FFFFFF" stroke="#E1E5EA"/>
+  <text x="48" y="270" fill="#003145" font-size="15" font-weight="700">Top 10 Ciudades y Sucursales</text>
+  <text x="48" y="290" fill="#627887" font-size="11">Concentración de empleadores y trabajadores</text>
+  <!-- Barras horizontales -->
+  <text x="48" y="330" fill="#1B3B51" font-size="12" font-weight="600">Bogotá D.C.</text>
+  <rect x="145" y="317" width="180" height="16" rx="3" fill="#FF7500"/>
+  <text x="48" y="366" fill="#1B3B51" font-size="12" font-weight="600">Antioquia</text>
+  <rect x="145" y="353" width="142" height="16" rx="3" fill="#003145"/>
+  <text x="48" y="402" fill="#1B3B51" font-size="12" font-weight="600">Valle</text>
+  <rect x="145" y="389" width="118" height="16" rx="3" fill="#003145"/>
+  <text x="48" y="438" fill="#1B3B51" font-size="12" font-weight="600">Cundinamarca</text>
+  <rect x="145" y="425" width="98" height="16" rx="3" fill="#496271"/>
+  <text x="48" y="474" fill="#1B3B51" font-size="12" font-weight="600">Santander</text>
+  <rect x="145" y="461" width="84" height="16" rx="3" fill="#496271"/>
+  <text x="48" y="510" fill="#1B3B51" font-size="12" font-weight="600">Atlántico</text>
+  <rect x="145" y="497" width="72" height="16" rx="3" fill="#224459"/>
+  <text x="48" y="546" fill="#1B3B51" font-size="12" font-weight="600">Bolívar</text>
+  <rect x="145" y="533" width="58" height="16" rx="3" fill="#B3C0C9"/>
+  <text x="48" y="582" fill="#1B3B51" font-size="12" font-weight="600">Boyacá</text>
+  <rect x="145" y="569" width="48" height="16" rx="3" fill="#B3C0C9"/>
+
+  <rect x="48" y="612" width="290" height="58" rx="8" fill="#FFF3E8"/>
+  <text x="62" y="636" fill="#003145" font-size="12" font-weight="700">Atención P&amp;P y Secretarías</text>
+  <text x="62" y="655" fill="#496271" font-size="11">Seguimiento diferenciado en cartera</text>
+
+  <!-- Gráfica 2: Tamaño de Empresa x Clase de Riesgo -->
+  <rect x="376" y="238" width="354" height="220" rx="10" fill="#FFFFFF" stroke="#E1E5EA"/>
+  <text x="396" y="270" fill="#003145" font-size="15" font-weight="700">Tamaño × Clase de Riesgo (I a V)</text>
+  <text x="396" y="290" fill="#627887" font-size="11">Grande, Mediana, Pequeña, Micro, Unipersonal</text>
+  <!-- Columnas apiladas -->
+  <rect x="415" y="340" width="36" height="85" fill="#003145"/>
+  <rect x="415" y="315" width="36" height="25" fill="#FF7500"/>
+  <text x="433" y="442" fill="#496271" font-size="11" font-weight="600" text-anchor="middle">Riesgo I</text>
+
+  <rect x="475" y="355" width="36" height="70" fill="#003145"/>
+  <rect x="475" y="335" width="36" height="20" fill="#FF7500"/>
+  <text x="493" y="442" fill="#496271" font-size="11" font-weight="600" text-anchor="middle">Riesgo II</text>
+
+  <rect x="535" y="350" width="36" height="75" fill="#003145"/>
+  <rect x="535" y="326" width="36" height="24" fill="#FF7500"/>
+  <text x="553" y="442" fill="#496271" font-size="11" font-weight="600" text-anchor="middle">Riesgo III</text>
+
+  <rect x="595" y="370" width="36" height="55" fill="#496271"/>
+  <rect x="595" y="354" width="36" height="16" fill="#FF7500"/>
+  <text x="613" y="442" fill="#496271" font-size="11" font-weight="600" text-anchor="middle">Riesgo IV</text>
+
+  <rect x="655" y="360" width="36" height="65" fill="#224459"/>
+  <rect x="655" y="332" width="36" height="28" fill="#FF7500"/>
+  <text x="673" y="442" fill="#496271" font-size="11" font-weight="600" text-anchor="middle">Riesgo V</text>
+
+  <!-- Gráfica 3: Perfil Sociodemográfico y Rangos de IBC -->
+  <rect x="376" y="472" width="354" height="220" rx="10" fill="#FFFFFF" stroke="#E1E5EA"/>
+  <text x="396" y="504" fill="#003145" font-size="15" font-weight="700">Perfil Sociodemográfico e IBC</text>
+  <text x="396" y="524" fill="#627887" font-size="11">Edad, sexo, teletrabajo y rangos SMLMV</text>
+  <!-- Anillo / Dona de sexo y teletrabajo -->
+  <circle cx="460" cy="605" r="52" fill="none" stroke="#003145" stroke-width="18"/>
+  <circle cx="460" cy="605" r="52" fill="none" stroke="#FF7500" stroke-width="18" stroke-dasharray="150 330"/>
+  <text x="460" y="610" fill="#003145" font-size="13" font-weight="800" text-anchor="middle">RL Activas</text>
+  <!-- Rangos de Edad / IBC -->
+  <rect x="542" y="552" width="160" height="22" rx="4" fill="#EDEFF2"/>
+  <text x="552" y="567" fill="#003145" font-size="11" font-weight="700">Rangos de Edad y Sexo</text>
+  <rect x="542" y="584" width="160" height="22" rx="4" fill="#EDEFF2"/>
+  <text x="552" y="599" fill="#003145" font-size="11" font-weight="700">Modalidad Teletrabajo</text>
+  <rect x="542" y="616" width="160" height="22" rx="4" fill="#FFF3E8"/>
+  <text x="552" y="631" fill="#FF7500" font-size="11" font-weight="700">IBC (&lt;1 a &gt;10 SMLMV)</text>
+  <rect x="542" y="648" width="160" height="22" rx="4" fill="#EDEFF2"/>
+  <text x="552" y="663" fill="#496271" font-size="11" font-weight="700">Descarga de Granulado</text>
+
+  <!-- Gráfica 4: Mapa de calor y Top 10 Empleadores -->
+  <rect x="748" y="238" width="312" height="454" rx="10" fill="#FFFFFF" stroke="#E1E5EA"/>
+  <text x="768" y="270" fill="#003145" font-size="15" font-weight="700">Mapa Geográfico y Top 10</text>
+  <text x="768" y="290" fill="#627887" font-size="11">Concentración por depto./municipio</text>
+  <!-- Mapa estilizado -->
+  <rect x="768" y="308" width="272" height="200" rx="8" fill="#EDEFF2"/>
+  <circle cx="895" cy="405" r="36" fill="#FF7500" opacity="0.85"/>
+  <circle cx="860" cy="370" r="24" fill="#003145" opacity="0.85"/>
+  <circle cx="845" cy="430" r="20" fill="#003145" opacity="0.85"/>
+  <circle cx="910" cy="340" r="16" fill="#496271" opacity="0.85"/>
+  <circle cx="885" cy="320" r="14" fill="#224459" opacity="0.85"/>
+  <text x="904" y="494" fill="#496271" font-size="11" font-weight="600" text-anchor="middle">Mapa de calor nacional</text>
+
+  <!-- Tabla Top Empleadores -->
+  <rect x="768" y="524" width="272" height="26" rx="4" fill="#003145"/>
+  <text x="780" y="541" fill="#FFFFFF" font-size="11" font-weight="700">Top 10 Empleadores · RL y Recaudo</text>
+  <rect x="768" y="556" width="272" height="24" fill="#EDEFF2"/>
+  <text x="780" y="572" fill="#1B3B51" font-size="11">1. Empleador A · Dep. + Indep.</text>
+  <rect x="768" y="584" width="272" height="24" fill="#FFFFFF"/>
+  <text x="780" y="600" fill="#1B3B51" font-size="11">2. Empleador B · Dep. + Indep.</text>
+  <rect x="768" y="612" width="272" height="24" fill="#EDEFF2"/>
+  <text x="780" y="628" fill="#1B3B51" font-size="11">3. Empleador C · Dep. + Indep.</text>
+  <rect x="768" y="640" width="272" height="24" fill="#FFFFFF"/>
+  <text x="780" y="656" fill="#1B3B51" font-size="11">4. Empleador D · Dep. + Indep.</text>
+
+  <!-- Panel lateral derecho de Filtros (característico del SCG Población) -->
+  <rect x="1078" y="92" width="174" height="600" rx="10" fill="#003145"/>
+  <text x="1098" y="124" fill="#FF7500" font-size="13" font-weight="800">PANEL DE FILTROS</text>
+  <text x="1098" y="142" fill="#B3C0C9" font-size="10">Dinámico en las 3 vistas</text>
+
+  <g fill="#224459">
+    <rect x="1094" y="160" width="142" height="30" rx="5"/>
+    <rect x="1094" y="198" width="142" height="30" rx="5"/>
+    <rect x="1094" y="236" width="142" height="30" rx="5"/>
+    <rect x="1094" y="274" width="142" height="30" rx="5"/>
+    <rect x="1094" y="312" width="142" height="30" rx="5"/>
+    <rect x="1094" y="350" width="142" height="30" rx="5"/>
+    <rect x="1094" y="388" width="142" height="30" rx="5"/>
+    <rect x="1094" y="426" width="142" height="30" rx="5"/>
+    <rect x="1094" y="464" width="142" height="30" rx="5"/>
+    <rect x="1094" y="502" width="142" height="30" rx="5"/>
+    <rect x="1094" y="540" width="142" height="30" rx="5"/>
+    <rect x="1094" y="578" width="142" height="30" rx="5"/>
+    <rect x="1094" y="616" width="142" height="30" rx="5"/>
+  </g>
+  <g fill="#FFFFFF" font-size="11" font-weight="600">
+    <text x="1106" y="179">Año / Mes / Corte</text>
+    <text x="1106" y="217">Estado Empresa</text>
+    <text x="1106" y="255">Ámbito / Secretarías</text>
+    <text x="1106" y="293">Sucursal</text>
+    <text x="1106" y="331">Depto. y Municipio</text>
+    <text x="1106" y="369">Tamaño de Empresa</text>
+    <text x="1106" y="407">Clase de Riesgo</text>
+    <text x="1106" y="445">Sector Económico</text>
+    <text x="1106" y="483">Actividad Económica</text>
+    <text x="1106" y="521">NIT / Razón Social</text>
+    <text x="1106" y="559">Rango de Edad</text>
+    <text x="1106" y="597">Sexo</text>
+    <text x="1106" y="635">Teletrabajo</text>
+  </g>
+  <rect x="1094" y="654" width="142" height="24" rx="5" fill="#FF7500"/>
+  <text x="1165" y="670" fill="#FFFFFF" font-size="10" font-weight="700" text-anchor="middle">Acceso vía GIMI (GCP)</text>
+</svg>

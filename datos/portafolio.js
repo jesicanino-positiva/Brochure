@@ -8,14 +8,15 @@ window.PORTAFOLIO_POSITIVA = [
     id: "scg",
     grupo: "salin",
     responsable: "Salin",
-    producto: "SCG",
-    descripcion: "Modelo y tablero de seguimiento integral para el control de gestión organizacional.",
-    utilidad: "Facilita a la Alta Dirección monitorear el desempeño operativo y estratégico con indicadores consolidados.",
-    periodicidad: "Por definir (ej. Mensual)",
-    datos: "Por completar — Fuentes corporativas de gestión e indicadores clave.",
-    usuarios: "Por completar — Vicepresidencias y Gerencias de control.",
-    imagen: "./secciones/salin/imagenes/scg_tablero.png",
-    ficha: "./secciones/salin/README.md"
+    producto: "Tablero SCG Población",
+    descripcion: "Tablero del Sistema de Control Gerencial (SCG) que centraliza en tres vistas (Empleadores afiliados, Relaciones laborales e Independientes voluntarios) la información oficial de empresas afiliadas/desafiliadas, secretarías de gobierno, trabajadores activos (dependientes, independientes obligatorios Dec. 723 y voluntarios Dec. 1563) y recaudo.",
+    utilidad: "Permite a la Alta Dirección monitorear crecimiento o pérdida de clientes, concentración geográfica y por top 10 de empleadores, perfil de riesgo asegurado (tamaño × clase de riesgo I–V), focalización de P&P según perfil sociodemográfico/teletrabajo y comportamiento del recaudo promedio de 12 meses.",
+    periodicidad: "Mensual (actualización el 5.º día hábil de cada mes; recaudo con rezago de 2 meses)",
+    datos: "GRAL_MA_EMPRESA, AFI_WF_NOVEDAD_EMPRESA (tipos 50 y 51), IG_GRAL_MV_RELACION_LABORAL, IG_GRAL_MA_PERSONA, IG_SCG_MA_POLIZAS, Modelo Recaudo, Modelo Inventario Empresas (PyP) y Modelo MUSA.",
+    usuarios: "Alta Dirección, Vicepresidencias, Sucursales, Gerencia de Afiliaciones, Promoción y Prevención (P&P), Oficina de Estrategia y Desarrollo y OTI (acceso vía GIMI con usuario GCP previa solicitud en ARANDA).",
+    imagen: "./secciones/salin/imagenes/scg_tablero.svg",
+    ficha: "./secciones/salin/README.md",
+    guia: "./secciones/salin/scg-poblacion.html"
   },
   {
     id: "fraude",
