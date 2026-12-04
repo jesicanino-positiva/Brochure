@@ -21,3 +21,6 @@ desktop.ini
 
 # Excepcion: capturas temporales del editor (van despues para que sigan ignoradas)
 *.tmp.png
+
+# PDF generado (se regenera con herramientas/generar_pdf.py)
+Brochure_Gerencial_Positiva.pdf

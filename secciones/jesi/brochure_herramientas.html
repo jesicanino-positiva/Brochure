@@ -586,13 +586,16 @@
       .sheet {
         max-width: none;
         width: 100%;
-        height: 100vh;
+        min-height: 100vh;
         margin: 0;
         box-shadow: none;
         border-radius: 0;
+        overflow: visible;
+        grid-template-columns: repeat(3, 1fr) !important;
         page-break-after: always;
+        zoom: 0.84;
       }
-      .panel { min-height: 0; height: 100vh; padding: 24px 20px; }
+      .panel { min-height: 0; height: auto; padding: 18px 16px; }
       * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
   </style>

@@ -50,3 +50,22 @@ Detalle completo y guía de redacción ejecutiva en [`docs/plan/responsabilidade
 2. Guardar la captura de cada tablero en `secciones/<tu-nombre>/imagenes/<nombre>_tablero.png` (resolución recomendada `1920×1080` o `16:9`, sin datos sensibles expuestos si no corresponde y cumpliendo el [Manual de Visualización](./docs/marca/Manual_de_Visualizacion.md)).
 3. Actualizar la ficha correspondiente en [`index.html`](./index.html) para que los nuevos Vicepresidentes puedan navegar el resumen gerencial completo con su imagen del tablero.
 4. Antes de divulgación oficial externa, gestionar el **Visto Bueno** con la Gerencia de Mercadeo y Comunicaciones (`yefferson.bonilla@positiva.gov.co`, `olver.lopez@positiva.gov.co`).
+
+---
+
+## Versión PDF (para compartir en OneDrive / SharePoint)
+
+`Brochure_Gerencial_Positiva.pdf` reúne en un solo archivo la página principal y las 9 guías, con marcadores por sección. Las pestañas y filtros no funcionan en un PDF, por eso **cada ficha enlaza a su guía interactiva**:
+
+- Los enlaces son relativos: funcionan cuando el PDF se abre **desde la carpeta del brochure** (sincronizada con OneDrive o descargada completa), junto a `index.html` y `secciones/`. Abierto desde la vista web de SharePoint/OneDrive, los enlaces no abren las guías.
+- Para regenerarlo después de cambiar el contenido (requiere Microsoft Edge y `pip install pypdf`):
+
+  ```
+  python herramientas/generar_pdf.py
+  ```
+
+- Cuando TI publique el brochure en un servidor interno, regenerarlo con la dirección definitiva para que los enlaces funcionen desde cualquier lugar:
+
+  ```
+  python herramientas/generar_pdf.py --base-url https://<servidor>/brochure/
+  ```
