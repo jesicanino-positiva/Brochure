@@ -6,12 +6,12 @@ Los enlaces del PDF abren las guias interactivas (HTML):
   - con --base-url https://servidor/brochure/: apuntan al sitio publicado por TI.
 
 Uso:  python herramientas/generar_pdf.py [--base-url URL] [--salida archivo.pdf]
-Requiere Microsoft Edge (o Chrome) y el paquete pypdf.
+Requiere Microsoft Edge (o Chrome) y los paquetes pypdf y playwright
+(pip install pypdf playwright; usa el Edge instalado, no descarga navegadores).
 """
 import argparse
-import os
+import io
 import shutil
-import subprocess
 import sys
 import tempfile
 from pathlib import Path
@@ -19,6 +19,11 @@ from urllib.parse import unquote, urlsplit
 
 from pypdf import PdfReader, PdfWriter
 from pypdf.generic import ArrayObject, NameObject, TextStringObject
+
+try:
+    from playwright.sync_api import sync_playwright
+except ImportError:
+    sys.exit("Falta el paquete playwright: pip install playwright")
 
 RAIZ = Path(__file__).resolve().parent.parent
 
@@ -36,17 +41,19 @@ PAGINAS = [
     ("secciones/nidia/guia_ejecutiva_bsc_atel.html", "Gestión Estratégica · GIMI, ATEL y BSC"),
 ]
 
-NAVEGADORES = [
-    r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
-    r"C:\Program Files\Microsoft\Edge\Application\msedge.exe",
-    r"C:\Program Files\Google\Chrome\Application\chrome.exe",
-]
+# Escalas que se prueban en las guias (como "Escala" en el dialogo de imprimir).
+# A menor escala la hoja vertical recibe el diseno de escritorio (dos columnas)
+# en vez del movil; se elige la que use menos hojas, y ante empate la mayor.
+ESCALAS_GUIA = (0.78, 0.74, 0.70)
+ESCALA_FIJA = {"index.html": 1.0, "brochure_herramientas.html": 1.0}
 
 
-def navegador():
-    for ruta in NAVEGADORES:
-        if os.path.exists(ruta):
-            return ruta
+def abrir_navegador(pw):
+    for canal in ("msedge", "chrome"):
+        try:
+            return pw.chromium.launch(channel=canal)
+        except Exception:
+            continue
     sys.exit("No se encontró Microsoft Edge ni Google Chrome.")
 
 
@@ -59,6 +66,50 @@ ABRIR_DESPLEGABLES = (
 )
 
 
+# Ajustes de impresion solo para el PDF (las paginas web no cambian):
+# fichas horizontales en la pagina principal y guias mas compactas, sin hojas
+# casi vacias.
+CSS_INDEX = """<style>@media print{
+@page{size:letter landscape;margin:7mm}
+html{font-size:10px}
+.hero{padding:18px 0 !important}
+.main-content{padding-top:12px !important}
+.kpi-grid{margin-bottom:12px !important}
+footer{display:none !important}
+.exec-list{display:block !important}
+.exec-card{margin-bottom:8px;overflow:visible !important;display:grid !important;grid-template-columns:1.9fr 1fr !important;break-inside:avoid;page-break-inside:avoid}
+.exec-card__body{padding:10px 14px;gap:6px}
+.exec-card__head{padding-bottom:6px}
+.exec-meta-grid{grid-template-columns:repeat(6,1fr) !important;gap:6px 14px}
+.exec-meta-grid .field{grid-column:span 2 !important}
+.exec-meta-grid .field:nth-child(1),.exec-meta-grid .field:nth-child(2){grid-column:span 3 !important}
+.exec-card__visual{padding:8px 10px;border-left:1px solid #E1E5EA;justify-content:flex-start !important}
+.exec-card__visual .field{width:100%;margin-top:4px}
+.exec-card__caption a[href$=".md"]{display:none}
+}</style>
+<script>document.addEventListener('DOMContentLoaded',function(){
+document.querySelectorAll('.exec-card').forEach(function(c){
+var f=c.querySelectorAll('.exec-meta-grid .field')[5];
+if(f){c.querySelector('.exec-card__visual').appendChild(f);}});});</script>"""
+CSS_GUIA = """<style>@media print{
+footer{display:none !important}
+h1,h2,h3,h4{break-after:avoid;page-break-after:avoid}
+img,figure,tr{break-inside:avoid}
+}</style>
+<script>
+// Los bloques marcados "no partir" que ocupan mas de media hoja saltan a la
+// siguiente y dejan la anterior casi vacia: a esos se les permite partirse.
+window.addEventListener('load',function(){
+document.querySelectorAll('body *').forEach(function(e){
+var b=getComputedStyle(e).breakInside;
+if((b==='avoid'||b==='avoid-page')&&e.offsetHeight>480){e.style.breakInside='auto';}});});
+</script>"""
+CSS_POR_PAGINA = {
+    "index.html": CSS_INDEX,
+    "brochure_herramientas.html": "",  # el triptico ya tiene su propia escala
+}
+
+
 def copia_para_imprimir(html, carpeta):
     """Copia temporal con los desplegables (<details>) abiertos.
 
@@ -66,7 +117,8 @@ def copia_para_imprimir(html, carpeta):
     sigan resolviendo contra la carpeta real del brochure.
     """
     texto = html.read_text(encoding="utf-8")
-    extra = '<base href="%s">%s' % (html.as_uri(), ABRIR_DESPLEGABLES)
+    extra = '<base href="%s">%s%s' % (
+        html.as_uri(), ABRIR_DESPLEGABLES, CSS_POR_PAGINA.get(html.name, CSS_GUIA))
     i = texto.lower().find("<head>")
     if i < 0:
         return html
@@ -76,17 +128,30 @@ def copia_para_imprimir(html, carpeta):
     return copia
 
 
-def imprimir(exe, html, pdf, perfil):
-    html = copia_para_imprimir(html, pdf.parent)
-    cmd = [
-        exe, "--headless=new", "--disable-gpu", "--no-first-run",
-        "--user-data-dir=" + perfil, "--no-pdf-header-footer",
-        "--run-all-compositor-stages-before-draw", "--virtual-time-budget=15000",
-        "--print-to-pdf=" + str(pdf), html.as_uri(),
-    ]
-    subprocess.run(cmd, check=True, capture_output=True, timeout=180)
-    if not pdf.exists() or pdf.stat().st_size == 0:
-        sys.exit("No se pudo imprimir " + str(html))
+def imprimir(pagina_web, html, pdf):
+    """Imprime html en pdf y devuelve el numero de hojas."""
+    copia = copia_para_imprimir(html, pdf.parent)
+    pagina_web.goto(copia.as_uri(), wait_until="load")
+    pagina_web.wait_for_timeout(1500)  # graficos y fuentes
+    escalas = (ESCALA_FIJA[html.name],) if html.name in ESCALA_FIJA else ESCALAS_GUIA
+    mejor = None
+    for escala in escalas:
+        datos = pagina_web.pdf(
+            format="Letter", scale=escala, print_background=True,
+            prefer_css_page_size=True,
+            margin={"top": "10mm", "bottom": "10mm", "left": "10mm", "right": "10mm"})
+        hojas = len(PdfReader(io.BytesIO(datos)).pages)
+        if mejor is None or hojas < mejor[0]:
+            mejor = (hojas, datos)
+    pdf.write_bytes(mejor[1])
+
+
+def hoja_vacia(pagina):
+    """Hoja sin texto ni imagenes (sobrante al final de algunas guias)."""
+    if pagina.extract_text().strip():
+        return False
+    recursos = pagina.get("/Resources") or {}
+    return not recursos.get("/XObject")
 
 
 def destino(uri, base_url):
@@ -111,9 +176,10 @@ def main():
     ap.add_argument("--salida", default=str(RAIZ / "Brochure_Gerencial_Positiva.pdf"))
     args = ap.parse_args()
 
-    exe = navegador()
     tmp = Path(tempfile.mkdtemp(prefix="brochure_pdf_"))
-    perfil = tmp / "perfil"
+    pw = sync_playwright().start()
+    navegador = abrir_navegador(pw)
+    pagina_web = navegador.new_page()
     writer = PdfWriter()
     enlaces = {"interactivos": 0, "web": 0, "quitados": 0}
     try:
@@ -121,9 +187,11 @@ def main():
             html = RAIZ / archivo
             pdf = tmp / ("%02d.pdf" % i)
             print("Imprimiendo", archivo)
-            imprimir(exe, html, pdf, str(perfil))
+            imprimir(pagina_web, html, pdf)
             inicio = len(writer.pages)
             for pagina in PdfReader(str(pdf)).pages:
+                if hoja_vacia(pagina):
+                    continue
                 anotaciones = pagina.get("/Annots")
                 if anotaciones:
                     nuevas = []
@@ -153,6 +221,8 @@ def main():
         with open(args.salida, "wb") as f:
             writer.write(f)
     finally:
+        navegador.close()
+        pw.stop()
         shutil.rmtree(tmp, ignore_errors=True)
     print("PDF:", args.salida, "·", len(writer.pages), "páginas ·",
           enlaces["interactivos"], "enlaces a guías interactivas ·",
