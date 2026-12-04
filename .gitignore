@@ -24,6 +24,8 @@ desktop.ini
 
 # PDF generado (se regenera con herramientas/generar_pdf.py)
 Brochure_Gerencial_Positiva.pdf
+Brochure_Gerencial_Positiva_Resumen.pdf
+Brochure_Gerencial_Positiva_Guias.pdf
 
 # Cache de Python
 __pycache__/

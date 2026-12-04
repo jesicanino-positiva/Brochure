@@ -170,6 +170,22 @@ def destino(uri, base_url):
     return (base_url.rstrip("/") + "/" if base_url else "") + rel + frag
 
 
+def escribir(ruta, partes, sufijo):
+    """Escribe un PDF con las secciones dadas, con un marcador por seccion."""
+    writer = PdfWriter()
+    for marcador, hojas in partes:
+        inicio = len(writer.pages)
+        for hoja in hojas:
+            writer.add_page(hoja)
+        writer.add_outline_item(marcador, inicio)
+    writer.add_metadata({"/Title": "Brochure Gerencial — Positiva Compañía de Seguros" + sufijo,
+                         "/Author": "Oficina de Estrategia y Desarrollo"})
+    writer.page_mode = "/UseOutlines"
+    with open(ruta, "wb") as f:
+        writer.write(f)
+    return len(writer.pages)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--base-url", default="", help="URL donde TI publique el brochure")
@@ -180,7 +196,7 @@ def main():
     pw = sync_playwright().start()
     navegador = abrir_navegador(pw)
     pagina_web = navegador.new_page()
-    writer = PdfWriter()
+    secciones = []  # (marcador, hojas)
     enlaces = {"interactivos": 0, "web": 0, "quitados": 0}
     try:
         for i, (archivo, marcador) in enumerate(PAGINAS):
@@ -188,7 +204,7 @@ def main():
             pdf = tmp / ("%02d.pdf" % i)
             print("Imprimiendo", archivo)
             imprimir(pagina_web, html, pdf)
-            inicio = len(writer.pages)
+            hojas = []
             for pagina in PdfReader(str(pdf)).pages:
                 if hoja_vacia(pagina):
                     continue
@@ -213,19 +229,23 @@ def main():
                             enlaces["web"] += 1
                         nuevas.append(ref)
                     pagina[NameObject("/Annots")] = ArrayObject(nuevas)
-                writer.add_page(pagina)
-            writer.add_outline_item(marcador, inicio)
-        writer.add_metadata({"/Title": "Brochure Gerencial — Positiva Compañía de Seguros",
-                             "/Author": "Oficina de Estrategia y Desarrollo"})
-        writer.page_mode = "/UseOutlines"
-        with open(args.salida, "wb") as f:
-            writer.write(f)
+                hojas.append(pagina)
+            secciones.append((marcador, hojas))
+        completo = Path(args.salida)
+        base = completo.with_suffix("")
+        salidas = [
+            (completo, secciones, ""),
+            (Path(str(base) + "_Resumen.pdf"), secciones[:1], " · Resumen"),
+            (Path(str(base) + "_Guias.pdf"), secciones[1:], " · Guías interactivas"),
+        ]
+        for ruta, partes, sufijo in salidas:
+            total = escribir(ruta, partes, sufijo)
+            print("PDF:", ruta.name, "·", total, "páginas")
     finally:
         navegador.close()
         pw.stop()
         shutil.rmtree(tmp, ignore_errors=True)
-    print("PDF:", args.salida, "·", len(writer.pages), "páginas ·",
-          enlaces["interactivos"], "enlaces a guías interactivas ·",
+    print("Enlaces:", enlaces["interactivos"], "enlaces a guías interactivas ·",
           enlaces["web"], "enlaces web ·", enlaces["quitados"], "enlaces a fichas MD quitados")
 
 

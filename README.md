@@ -55,7 +55,7 @@ Detalle completo y guía de redacción ejecutiva en [`docs/plan/responsabilidade
 
 ## Versión PDF (para compartir en OneDrive / SharePoint)
 
-`Brochure_Gerencial_Positiva.pdf` reúne en un solo archivo la página principal y las 9 guías, con marcadores por sección. Las pestañas y filtros no funcionan en un PDF, por eso **cada ficha enlaza a su guía interactiva**:
+El generador crea tres PDF, con marcadores por sección: `Brochure_Gerencial_Positiva.pdf` (completo: página principal + 9 guías), `Brochure_Gerencial_Positiva_Resumen.pdf` (solo la página principal) y `Brochure_Gerencial_Positiva_Guias.pdf` (solo las 9 guías). Las pestañas y filtros no funcionan en un PDF, por eso **cada ficha enlaza a su guía interactiva**:
 
 - Los enlaces son relativos: funcionan cuando el PDF se abre **desde la carpeta del brochure** (sincronizada con OneDrive o descargada completa), junto a `index.html` y `secciones/`. Abierto desde la vista web de SharePoint/OneDrive, los enlaces no abren las guías.
 - Para regenerarlo después de cambiar el contenido (requiere Microsoft Edge y `pip install pypdf playwright`; usa el Edge instalado):
